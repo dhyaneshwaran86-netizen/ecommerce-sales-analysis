@@ -1,0 +1,1216 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,Gender,Age,City,State,Category,Sub_Category,Product,Quantity,Unit_Price,Discount,Sales,Profit,Payment_Mode,Customer_Segment
+ORD-10001,2025-01-09,CUST-1074,Customer 257,Male,38,Mysuru,Karnataka,Electronics,Mobiles,Smartphone Y,4,22000,0.15,75797.19,28345.03,Net Banking,Consumer
+ORD-10002,2025-01-14,CUST-1244,Customer 142,Female,25,Ahmedabad,Gujarat,Office Supplies,Stationery,Premium Pens,1,300,0.15,264.28,66.12,Credit Card,Consumer
+ORD-10003,2025-03-16,CUST-1217,Customer 16,Male,26,Kolkata,West Bengal,Electronics,Accessories,Keyboard,6,3200,0.15,15045.18,3507.54,Credit Card,Consumer
+ORD-10004,2025-11-03,CUST-1183,Customer 291,Other,32,Mumbai,Maharashtra,Furniture,Chairs,Office Chair,1,8500,0.15,7608.78,2325.65,UPI,Small Business
+ORD-10005,2025-03-21,CUST-1233,Customer 43,Male,50,Ahmedabad,Gujarat,Electronics,Accessories,Wireless Mouse,5,1200,0.1,5345.01,1574.11,UPI,Corporate
+ORD-10006,2025-09-01,CUST-1274,Customer 179,Male,21,Delhi,Delhi,Furniture,Tables,Study Table,1,7500,0.05,7307.36,2399.82,UPI,Consumer
+ORD-10007,2025-05-09,CUST-1160,Customer 202,Male,28,Coimbatore,Tamil Nadu,Appliances,Home,Room Heater,5,3200,0.05,15699.37,2873.47,UPI,Consumer
+ORD-10008,2025-08-26,CUST-1116,Customer 268,Male,34,Surat,Gujarat,Furniture,Chairs,Visitor Chair,7,4500,0.0,30935.77,5322.25,Cash,Corporate
+ORD-10009,2025-05-04,CUST-1154,Customer 207,Male,34,Delhi,Delhi,Appliances,Home,Room Heater,1,3200,0.1,2981.74,513.47,Net Banking,Consumer
+ORD-10010,2025-06-08,CUST-1287,Customer 138,Female,30,Hyderabad,Telangana,Appliances,Home,Air Purifier,7,14500,0.05,93758.18,35562.49,Debit Card,Consumer
+ORD-10011,2025-06-18,CUST-1047,Customer 87,Male,26,Nagpur,Maharashtra,Electronics,Mobiles,Smartphone Y,6,22000,0.1,126491.87,28398.16,UPI,Corporate
+ORD-10012,2025-11-03,CUST-1001,Customer 45,Male,46,Kolkata,West Bengal,Electronics,Accessories,Keyboard,1,3200,0.05,3158.78,1059.14,,Small Business
+ORD-10013,2025-11-11,CUST-1210,Customer 40,Female,28,Bengaluru,Karnataka,Appliances,Kitchen,Electric Kettle,7,2200,0.05,14480.47,4474.22,UPI,Consumer
+ORD-10014,2025-09-05,CUST-1199,Customer 190,Male,36,Delhi,Delhi,Furniture,Tables,Office Desk,2,14500,0.1,27273.71,6333.59,Debit Card,Corporate
+ORD-10015,2025-07-09,CUST-1037,Customer 1,Male,36,Pune,Maharashtra,Appliances,Kitchen,Mixer Grinder,4,4200,0.15,14834.46,4011.13,UPI,Small Business
+ORD-10016,2025-03-31,CUST-1125,Customer 257,Male,28,Delhi,Delhi,Furniture,Chairs,Office Chair,1,8500,0.15,7053.0,2521.97,Debit Card,Consumer
+ORD-10017,2025-09-09,CUST-1088,Customer 251,Male,37,Surat,Gujarat,Appliances,Home,Room Heater,6,3200,0.1,16895.11,4614.75,Cash,Consumer
+ORD-10018,2025-11-17,CUST-1178,Customer 266,Female,31,Bengaluru,Karnataka,Furniture,Chairs,Office Chair,2,8500,0.15,14242.89,4014.24,Debit Card,Corporate
+ORD-10019,2025-06-06,CUST-1102,Customer 213,Male,51,Bengaluru,Karnataka,Furniture,Tables,Office Desk,1,14500,0.0,13461.13,4437.96,Net Banking,Consumer
+ORD-10020,2025-11-09,CUST-1210,Customer 56,Female,37,Bengaluru,Karnataka,Appliances,Kitchen,Mixer Grinder,5,4200,0.15,18214.32,3331.55,UPI,Corporate
+ORD-10021,2025-10-03,CUST-1026,Customer 16,Male,26,Tiruppur,Tamil Nadu,Furniture,Tables,Conference Table,3,28000,0.1,71889.6,26511.63,Debit Card,Small Business
+ORD-10022,2025-03-09,CUST-1015,Customer 166,Male,27,Chennai,Tamil Nadu,Electronics,Mobiles,Smartphone Z,7,18000,0.05,122343.65,46219.83,Net Banking,Small Business
+ORD-10023,2025-01-29,CUST-1059,Customer 267,Male,43,Kochi,Kerala,Furniture,Chairs,Office Chair,7,8500,0.1,49876.67,15306.32,Debit Card,Consumer
+ORD-10024,2025-05-27,CUST-1062,Customer 183,Male,36,Ahmedabad,Gujarat,Electronics,Mobiles,Smartphone Z,4,18000,0.1,61119.55,9106.4,Cash,Corporate
+ORD-10025,2025-04-25,CUST-1051,Customer 137,Female,29,Nagpur,Maharashtra,Office Supplies,Paper,Photo Paper,2,500,0.05,975.79,275.54,Debit Card,Consumer
+ORD-10026,2025-12-26,CUST-1112,Customer 82,Female,30,Hyderabad,Telangana,Electronics,Laptops,Business Laptop,1,58000,0.0,57531.5,13557.55,Cash,Corporate
+ORD-10027,2025-10-24,CUST-1096,Customer 239,Male,37,Delhi,Delhi,Office Supplies,Stationery,Notebook Pack,3,450,0.1,1248.38,395.25,Net Banking,Corporate
+ORD-10028,2025-07-19,CUST-1001,Customer 27,Male,25,Bengaluru,Karnataka,Electronics,Laptops,Laptop Air,2,52000,0.0,97780.82,33561.58,Credit Card,Consumer
+ORD-10029,2025-01-11,CUST-1106,Customer 186,Female,33,Surat,Gujarat,Electronics,Accessories,Wireless Mouse,7,1200,0.1,7868.11,2475.26,UPI,Corporate
+ORD-10030,2025-11-09,CUST-1291,Customer 225,Male,52,Coimbatore,Tamil Nadu,Electronics,Accessories,USB Hub,4,1800,0.0,6664.71,1490.21,Credit Card,Small Business
+ORD-10031,2025-02-21,CUST-1070,Customer 165,Female,46,Kolkata,West Bengal,Electronics,Laptops,Laptop Pro,3,65000,0.05,177861.87,55372.98,UPI,Corporate
+ORD-10032,2025-01-22,CUST-1183,Customer 148,Female,28,Mumbai,Maharashtra,Office Supplies,Stationery,Premium Pens,3,300,0.15,813.49,178.54,Cash,Consumer
+ORD-10033,2025-11-29,CUST-1273,Customer 221,Male,47,Mysuru,Karnataka,Electronics,Accessories,Keyboard,7,3200,0.1,18966.66,5277.22,Cash,Corporate
+ORD-10034,2025-02-26,CUST-1165,Customer 103,Female,31,Delhi,Delhi,Office Supplies,Paper,Photo Paper,5,500,0.05,2471.9,762.28,Credit Card,Small Business
+ORD-10035,2025-12-21,CUST-1187,Customer 162,Male,33,Pune,Maharashtra,Electronics,Laptops,Business Laptop,3,58000,0.1,156643.75,48786.12,,Consumer
+ORD-10036,2025-11-12,CUST-1215,Customer 287,Female,50,Kolkata,West Bengal,Electronics,Laptops,Laptop Air,2,52000,0.1,88550.12,13042.37,Net Banking,Consumer
+ORD-10037,2025-02-12,CUST-1243,Customer 209,Male,35,Surat,Gujarat,Furniture,Tables,Conference Table,2,28000,0.0,56179.87,18156.4,UPI,Consumer
+ORD-10038,2025-04-07,CUST-1186,Customer 281,Female,30,Mumbai,Maharashtra,Electronics,Laptops,Laptop Air,1,52000,0.1,49917.12,16090.43,Credit Card,Consumer
+ORD-10039,2025-10-21,CUST-1153,Customer 84,Male,29,Kolkata,West Bengal,Office Supplies,Paper,Photo Paper,5,500,0.0,2473.47,445.97,Cash,Consumer
+ORD-10040,2025-07-10,CUST-1171,Customer 39,Male,32,Ahmedabad,Gujarat,Appliances,Kitchen,Mixer Grinder,5,4200,0.1,20080.72,5409.24,Cash,Small Business
+ORD-10041,2025-04-21,CUST-1050,Customer 222,Female,56,Ahmedabad,Gujarat,Electronics,Laptops,Laptop Pro,1,65000,0.15,59067.28,21597.09,Debit Card,Consumer
+ORD-10042,2025-07-02,CUST-1022,Customer 194,Female,37,Hyderabad,Telangana,Office Supplies,Paper,A4 Paper Box,5,650,0.05,2867.72,689.02,UPI,Small Business
+ORD-10043,2025-02-04,CUST-1205,Customer 202,Female,34,Kochi,Kerala,Furniture,Chairs,Office Chair,1,8500,0.1,7140.13,2506.45,UPI,Consumer
+ORD-10044,2025-11-12,CUST-1098,Customer 222,Male,37,Delhi,Delhi,Office Supplies,Paper,Photo Paper,5,500,0.05,2438.55,698.18,UPI,Consumer
+ORD-10045,2025-07-22,CUST-1246,Customer 164,Male,46,Thiruvananthapuram,Kerala,Appliances,Kitchen,Air Fryer,5,6500,0.1,29943.62,9575.88,Cash,Consumer
+ORD-10046,2025-04-11,CUST-1239,Customer 148,Female,27,Surat,Gujarat,Office Supplies,Paper,A4 Paper Box,6,650,0.1,3386.97,683.53,UPI,Consumer
+ORD-10047,2025-07-15,CUST-1299,Customer 217,Female,26,Kolkata,West Bengal,Office Supplies,Stationery,Premium Pens,6,300,0.0,1934.58,567.72,Cash,Consumer
+ORD-10048,2025-04-27,CUST-1119,Customer 294,Female,38,Kolkata,West Bengal,Appliances,Home,Air Purifier,7,14500,0.1,87299.37,28716.74,Net Banking,Consumer
+ORD-10049,2025-01-02,CUST-1271,Customer 225,Male,31,Nagpur,Maharashtra,Office Supplies,Paper,Premium Paper,1,850,0.05,861.52,312.18,Credit Card,Consumer
+ORD-10050,2025-07-03,CUST-1141,Customer 151,Male,39,Delhi,Delhi,Appliances,Kitchen,Air Fryer,7,6500,0.2,38755.69,7321.6,Credit Card,Corporate
+ORD-10051,2025-10-12,CUST-1096,Customer 237,Male,29,Delhi,Delhi,Furniture,Tables,Study Table,5,7500,0.15,29899.25,11184.5,Cash,Corporate
+ORD-10052,2025-10-04,CUST-1291,Customer 112,Male,26,Thiruvananthapuram,Kerala,Appliances,Kitchen,Electric Kettle,3,2200,0.05,6039.49,990.05,Credit Card,Consumer
+ORD-10053,2025-01-24,CUST-1010,Customer 83,Female,41,Kolkata,West Bengal,Office Supplies,Paper,A4 Paper Box,5,650,0.1,2932.06,1089.49,UPI,Corporate
+ORD-10054,2025-04-02,CUST-1007,Customer 106,Female,27,Madurai,Tamil Nadu,Furniture,Chairs,Ergonomic Chair,6,12500,0.15,61715.36,17000.45,Net Banking,Corporate
+ORD-10055,2025-01-14,CUST-1123,Customer 216,Female,50,Chennai,Tamil Nadu,Electronics,Accessories,USB Hub,4,1800,0.1,6585.2,1685.77,Net Banking,Corporate
+ORD-10056,2025-08-13,CUST-1222,Customer 257,Male,41,Hyderabad,Telangana,Appliances,Kitchen,Mixer Grinder,3,4200,0.1,12035.03,4436.28,Credit Card,Small Business
+ORD-10057,2025-12-12,CUST-1109,Customer 56,Male,18,Madurai,Tamil Nadu,Electronics,Laptops,Laptop Pro,6,65000,0.1,355707.95,112409.33,Debit Card,Corporate
+ORD-10058,2025-05-09,CUST-1207,Customer 207,Male,23,Madurai,Tamil Nadu,Electronics,Laptops,Laptop Pro,7,65000,0.1,383189.26,127134.97,Debit Card,Consumer
+ORD-10059,2025-11-21,CUST-1117,Customer 4,Male,22,Hyderabad,Telangana,Electronics,Accessories,Wireless Mouse,3,1200,0.15,2961.34,789.29,UPI,Small Business
+ORD-10060,2025-09-09,CUST-1037,Customer 187,Female,36,Hyderabad,Telangana,Office Supplies,Stationery,Notebook Pack,1,450,0.1,374.22,70.08,Debit Card,Small Business
+ORD-10061,2025-06-22,CUST-1296,Customer 3,Male,41,Tiruppur,Tamil Nadu,Electronics,Accessories,USB Hub,6,1800,0.05,10517.8,1641.47,UPI,Consumer
+ORD-10062,2025-12-14,CUST-1023,Customer 99,Female,21,Mysuru,Karnataka,Furniture,Chairs,Ergonomic Chair,5,12500,0.0,60103.95,9334.38,Net Banking,Corporate
+ORD-10063,2025-05-18,CUST-1084,Customer 209,Male,37,Mumbai,Maharashtra,Appliances,Kitchen,Mixer Grinder,6,4200,0.1,21698.62,5665.83,UPI,Small Business
+ORD-10064,2025-02-16,CUST-1069,Customer 148,Male,35,Mumbai,Maharashtra,Appliances,Home,Room Heater,1,3200,0.2,2595.28,984.52,Net Banking,Consumer
+ORD-10065,2025-03-18,CUST-1155,Customer 41,Male,32,Pune,Maharashtra,Furniture,Tables,Conference Table,3,28000,0.0,81890.66,25373.25,UPI,Small Business
+ORD-10066,2025-08-15,CUST-1203,Customer 162,Male,35,Surat,Gujarat,Office Supplies,Stationery,Premium Pens,4,300,0.15,1086.47,290.6,Cash,Small Business
+ORD-10067,2025-08-30,CUST-1257,Customer 84,Female,56,Hyderabad,Telangana,Electronics,Accessories,USB Hub,5,1800,0.0,8457.44,2243.65,Credit Card,Consumer
+ORD-10068,2025-10-18,CUST-1259,Customer 215,Male,29,Delhi,Delhi,Office Supplies,Stationery,Premium Pens,2,300,0.1,569.38,135.16,Net Banking,Consumer
+ORD-10069,2025-09-19,CUST-1255,Customer 74,Male,18,Kolkata,West Bengal,Electronics,Laptops,Laptop Air,3,52000,0.1,131366.96,43962.3,Cash,Consumer
+ORD-10070,2025-06-05,CUST-1295,Customer 229,Female,30,Kochi,Kerala,Furniture,Tables,Study Table,1,7500,0.05,7575.53,2727.86,Credit Card,Consumer
+ORD-10071,2025-08-18,CUST-1253,Customer 14,Male,23,Bengaluru,Karnataka,Office Supplies,Paper,A4 Paper Box,3,650,0.1,1739.85,363.76,Cash,Small Business
+ORD-10072,2025-06-11,CUST-1050,Customer 238,Male,31,Hyderabad,Telangana,Office Supplies,Paper,Photo Paper,4,500,0.15,1825.23,571.3,UPI,Consumer
+ORD-10073,2025-03-22,CUST-1040,Customer 278,Male,35,Kolkata,West Bengal,Office Supplies,Paper,A4 Paper Box,1,650,0.1,557.41,125.77,Credit Card,Consumer
+ORD-10074,2025-01-23,CUST-1258,Customer 211,Male,32,Madurai,Tamil Nadu,Electronics,Laptops,Laptop Pro,5,65000,0.05,300144.98,90898.42,Cash,Corporate
+ORD-10075,2025-03-22,CUST-1033,Customer 30,Female,42,Hyderabad,Telangana,Electronics,Accessories,Keyboard,2,3200,0.05,6255.6,1664.19,Cash,Consumer
+ORD-10076,2025-03-25,CUST-1122,Customer 205,Male,36,Nagpur,Maharashtra,Electronics,Accessories,Wireless Mouse,2,1200,0.1,2120.58,510.34,Debit Card,Consumer
+ORD-10077,2025-05-09,CUST-1118,Customer 284,Male,44,,Tamil Nadu,Electronics,Mobiles,Smartphone Y,2,22000,0.05,42478.62,15564.79,Debit Card,Corporate
+ORD-10078,2025-11-23,CUST-1285,Customer 7,Male,28,Kolkata,West Bengal,Appliances,Home,Vacuum Cleaner,6,8500,0.05,49041.35,15741.11,Cash,Small Business
+ORD-10079,2025-11-04,CUST-1120,Customer 282,Female,31,Kolkata,West Bengal,Electronics,Laptops,Laptop Pro,3,65000,0.05,184895.78,35055.22,Net Banking,Consumer
+ORD-10080,2025-09-15,CUST-1031,Customer 128,Male,30,Pune,Maharashtra,Furniture,Chairs,Visitor Chair,3,4500,0.1,12810.69,4867.71,Credit Card,Corporate
+ORD-10081,2025-03-25,CUST-1167,Customer 41,Female,30,Kolkata,West Bengal,Appliances,Kitchen,Air Fryer,2,6500,0.05,11597.31,3688.96,Credit Card,Consumer
+ORD-10082,2025-10-08,CUST-1194,Customer 72,Male,37,Mumbai,Maharashtra,Electronics,Mobiles,Smartphone Z,3,18000,0.1,51248.21,15800.08,Debit Card,Consumer
+ORD-10083,2025-10-29,CUST-1090,Customer 274,Male,35,Madurai,Tamil Nadu,Furniture,Tables,Office Desk,7,14500,0.05,100433.32,36713.43,UPI,Consumer
+ORD-10084,2025-08-20,CUST-1010,Customer 179,Male,40,Surat,Gujarat,Electronics,Accessories,Keyboard,7,3200,0.0,21732.29,6562.12,UPI,Small Business
+ORD-10085,2025-09-26,CUST-1276,Customer 158,Female,36,Delhi,Delhi,Furniture,Chairs,Visitor Chair,3,4500,0.05,13277.47,4365.88,Cash,Corporate
+ORD-10086,2025-01-12,CUST-1007,Customer 216,Female,30,Mumbai,Maharashtra,Electronics,Accessories,Keyboard,7,3200,0.15,18078.36,6147.03,UPI,Consumer
+ORD-10087,2025-12-22,CUST-1162,Customer 52,Male,18,Nagpur,Maharashtra,Electronics,Accessories,Wireless Mouse,2,1200,0.2,1874.42,297.22,Net Banking,Small Business
+ORD-10088,2025-12-23,CUST-1143,Customer 221,Male,29,Delhi,Delhi,Appliances,Home,Vacuum Cleaner,2,8500,0.2,13926.65,5190.86,Debit Card,Consumer
+ORD-10089,2025-08-10,CUST-1206,Customer 275,Female,62,Hyderabad,Telangana,Furniture,Tables,Study Table,7,7500,0.05,53589.53,10961.87,Credit Card,Corporate
+ORD-10090,2025-11-18,CUST-1107,Customer 193,Female,28,Kochi,Kerala,Electronics,Accessories,Wireless Mouse,6,1200,0.15,5862.3,935.4,UPI,Small Business
+ORD-10091,2025-08-26,CUST-1080,Customer 199,Male,20,Kolkata,West Bengal,Office Supplies,Stationery,Notebook Pack,2,450,0.1,760.33,204.52,Credit Card,Corporate
+ORD-10092,2025-10-11,CUST-1281,Customer 130,Female,25,Bengaluru,Karnataka,Appliances,Kitchen,Electric Kettle,6,2200,0.15,10449.2,3659.61,UPI,Consumer
+ORD-10093,2025-01-01,CUST-1119,Customer 52,Male,51,Coimbatore,Tamil Nadu,Appliances,Kitchen,Mixer Grinder,2,4200,0.05,8579.49,1408.22,Debit Card,Consumer
+ORD-10094,2025-03-28,CUST-1278,Customer 25,Female,47,Nagpur,Maharashtra,Appliances,Home,Air Purifier,4,14500,0.2,46562.99,9101.53,Net Banking,Consumer
+ORD-10095,2025-11-04,CUST-1144,Customer 88,Female,25,Delhi,Delhi,Furniture,Tables,Conference Table,5,28000,0.0,131338.49,29953.05,UPI,Corporate
+ORD-10096,2025-07-31,CUST-1123,Customer 262,Female,27,Mumbai,Maharashtra,Electronics,Accessories,USB Hub,2,1800,0.15,3303.22,493.57,Cash,Corporate
+ORD-10097,2025-08-26,CUST-1269,Customer 149,Male,37,Pune,Maharashtra,Office Supplies,Paper,Photo Paper,4,500,0.0,1990.12,311.13,Cash,Consumer
+ORD-10098,2025-01-02,CUST-1087,Customer 186,Male,34,Delhi,Delhi,Electronics,Laptops,Laptop Pro,6,65000,0.1,376750.76,140478.74,Debit Card,Small Business
+ORD-10099,2025-08-23,CUST-1119,Customer 234,Other,44,Thiruvananthapuram,Kerala,Office Supplies,Stationery,Marker Set,7,550,0.05,3749.2,730.56,UPI,Corporate
+ORD-10100,2025-04-12,CUST-1240,Customer 286,Other,43,Delhi,Delhi,Electronics,Accessories,Keyboard,7,3200,0.05,20495.86,5997.76,Credit Card,Consumer
+ORD-10101,2025-10-07,CUST-1063,Customer 90,Female,18,Surat,Gujarat,Furniture,Chairs,Office Chair,4,8500,0.0,32863.93,5060.15,Cash,Corporate
+ORD-10102,2025-04-11,CUST-1015,Customer 207,Male,24,Delhi,Delhi,Furniture,Tables,Conference Table,4,28000,0.15,92285.93,13791.28,Net Banking,Corporate
+ORD-10103,2025-05-28,CUST-1026,Customer 147,Female,43,Delhi,Delhi,Electronics,Mobiles,Smartphone Z,1,18000,0.0,18737.08,6199.12,Cash,Small Business
+ORD-10104,2025-02-16,CUST-1010,Customer 266,Female,52,Kolkata,West Bengal,Office Supplies,Paper,Photo Paper,6,500,0.15,2574.1,876.76,Debit Card,Corporate
+ORD-10105,2025-05-23,CUST-1013,Customer 156,Male,33,Delhi,Delhi,Furniture,Chairs,Office Chair,5,8500,0.1,36309.66,7828.25,Debit Card,Consumer
+ORD-10106,2025-03-06,CUST-1008,Customer 181,Male,46,Pune,Maharashtra,Electronics,Accessories,USB Hub,1,1800,0.0,1660.45,407.45,Cash,Corporate
+ORD-10107,2025-10-11,CUST-1259,Customer 267,Female,45,Coimbatore,Tamil Nadu,Furniture,Tables,Conference Table,4,28000,0.0,113678.1,19055.1,Debit Card,Consumer
+ORD-10108,2025-06-17,CUST-1037,Customer 7,Male,20,Surat,Gujarat,Furniture,Tables,Office Desk,7,14500,0.0,108050.89,33948.51,Net Banking,Consumer
+ORD-10109,2025-10-04,CUST-1024,Customer 292,Female,30,Kolkata,West Bengal,Electronics,Laptops,Business Laptop,2,58000,0.1,96670.62,24034.76,Cash,Consumer
+ORD-10110,2025-03-30,CUST-1221,Customer 159,Male,41,Pune,Maharashtra,Office Supplies,Paper,Premium Paper,1,850,0.2,724.61,174.47,Net Banking,Consumer
+ORD-10111,2025-11-11,CUST-1005,Customer 109,Male,37,Bengaluru,Karnataka,Furniture,Tables,Study Table,3,7500,0.2,16767.55,6286.15,Net Banking,Consumer
+ORD-10112,2025-01-09,CUST-1274,Customer 249,Male,43,Kochi,Kerala,Electronics,Accessories,Wireless Mouse,3,1200,0.05,3275.93,579.27,Net Banking,Small Business
+ORD-10113,2025-01-10,CUST-1114,Customer 209,Male,37,Ahmedabad,Gujarat,Furniture,Tables,Conference Table,6,28000,0.1,162520.58,52263.92,Credit Card,Small Business
+ORD-10114,2025-01-31,CUST-1213,Customer 243,Female,23,Madurai,Tamil Nadu,Furniture,Chairs,Visitor Chair,6,4500,0.15,22035.36,3719.73,UPI,Consumer
+ORD-10115,2025-03-26,CUST-1274,Customer 258,Male,55,Thiruvananthapuram,Kerala,Furniture,Tables,Study Table,7,7500,0.05,47348.48,8372.27,Net Banking,Consumer
+ORD-10116,2025-04-15,CUST-1129,Customer 45,Female,22,Kochi,Kerala,Office Supplies,Stationery,Marker Set,5,550,0.1,2449.05,718.56,Cash,Small Business
+ORD-10117,2025-07-20,CUST-1013,Customer 271,Male,41,Kolkata,West Bengal,Appliances,Kitchen,Electric Kettle,5,2200,0.0,11569.23,4287.51,Cash,Corporate
+ORD-10118,2025-07-19,CUST-1253,Customer 6,Female,41,Delhi,Delhi,Appliances,Kitchen,Air Fryer,4,6500,0.15,22579.24,8207.39,Debit Card,Consumer
+ORD-10119,2025-12-17,CUST-1087,Customer 42,Male,42,Pune,Maharashtra,Electronics,Accessories,USB Hub,2,1800,0.15,3069.18,827.76,Net Banking,Consumer
+ORD-10120,2025-02-18,CUST-1299,Customer 56,Male,28,Kochi,Kerala,Electronics,Laptops,Laptop Air,2,52000,0.1,94581.02,24318.57,Net Banking,Consumer
+ORD-10121,2025-05-01,CUST-1233,Customer 297,Female,18,Mumbai,Maharashtra,Furniture,Chairs,Ergonomic Chair,7,12500,0.05,77091.91,27661.49,Debit Card,Corporate
+ORD-10122,2025-01-25,CUST-1090,Customer 104,Male,35,Surat,Gujarat,Office Supplies,Paper,Photo Paper,4,500,0.1,1934.61,531.68,Credit Card,Consumer
+ORD-10123,2025-11-06,CUST-1071,Customer 114,Female,37,Delhi,Delhi,Office Supplies,Paper,Premium Paper,2,850,0.05,1501.83,315.61,Debit Card,Consumer
+ORD-10124,2025-10-17,CUST-1185,Customer 185,Male,38,Kochi,Kerala,Office Supplies,Paper,Photo Paper,7,500,0.1,3258.26,1215.2,UPI,Consumer
+ORD-10125,2025-07-11,CUST-1151,Customer 97,Male,33,Ahmedabad,Gujarat,Office Supplies,Stationery,Notebook Pack,4,450,0.05,1637.12,465.46,UPI,Small Business
+ORD-10126,2025-07-29,CUST-1070,Customer 188,Female,35,Ahmedabad,Gujarat,Office Supplies,Stationery,Marker Set,3,550,0.05,1660.06,367.06,UPI,Consumer
+ORD-10127,2025-02-14,CUST-1002,Customer 22,Male,64,Hyderabad,Telangana,Furniture,Chairs,Visitor Chair,6,4500,0.0,26021.1,6741.3,Debit Card,Consumer
+ORD-10128,2025-10-06,CUST-1060,Customer 262,Female,27,Kolkata,West Bengal,Appliances,Kitchen,Mixer Grinder,7,4200,0.0,30773.56,4757.95,Debit Card,Consumer
+ORD-10129,2025-12-21,CUST-1292,Customer 156,Female,35,Thiruvananthapuram,Kerala,Office Supplies,Stationery,Notebook Pack,2,450,0.0,918.9,328.41,UPI,Small Business
+ORD-10130,2025-11-21,CUST-1042,Customer 51,Female,23,Thiruvananthapuram,Kerala,Furniture,Chairs,Visitor Chair,6,4500,0.2,20038.93,6467.26,UPI,Corporate
+ORD-10131,2025-11-14,CUST-1228,Customer 208,Male,38,Thiruvananthapuram,Kerala,Electronics,Mobiles,Smartphone Y,4,22000,0.1,84521.81,22611.05,Net Banking,Small Business
+ORD-10132,2025-07-12,CUST-1080,Customer 199,Female,25,Thiruvananthapuram,Kerala,Office Supplies,Stationery,Marker Set,4,550,0.1,1882.71,433.07,Net Banking,Small Business
+ORD-10133,2025-03-16,CUST-1298,Customer 13,Female,36,Delhi,Delhi,Electronics,Laptops,Laptop Air,3,52000,0.2,121368.2,29321.45,Cash,Corporate
+ORD-10134,2025-02-03,CUST-1172,Customer 47,Male,24,Madurai,Tamil Nadu,Appliances,Home,Room Heater,3,3200,0.0,9057.21,1634.13,Net Banking,Consumer
+ORD-10135,2025-08-09,CUST-1185,Customer 252,Male,32,Mumbai,Maharashtra,Electronics,Laptops,Laptop Air,5,52000,0.1,228571.65,60575.06,Credit Card,Consumer
+ORD-10136,2025-05-02,CUST-1140,Customer 88,Male,30,Tiruppur,Tamil Nadu,Office Supplies,Stationery,Premium Pens,3,300,0.05,872.72,202.49,UPI,Corporate
+ORD-10137,2025-07-07,CUST-1207,Customer 280,Female,39,Delhi,Delhi,Appliances,Home,Room Heater,3,3200,0.0,9075.53,1376.38,Credit Card,Small Business
+ORD-10138,2025-12-03,CUST-1050,Customer 71,Male,37,Hyderabad,Telangana,Appliances,Home,Room Heater,1,3200,0.05,3214.28,1092.36,Debit Card,Consumer
+ORD-10139,2025-03-25,CUST-1259,Customer 150,Male,31,Thiruvananthapuram,Kerala,Furniture,Tables,Study Table,5,7500,0.1,34793.82,12429.15,Net Banking,Consumer
+ORD-10140,2025-10-31,CUST-1076,Customer 157,Male,24,Kolkata,West Bengal,Appliances,Kitchen,Electric Kettle,2,2200,0.15,3883.48,1465.57,Debit Card,Consumer
+ORD-10141,2025-05-21,CUST-1237,Customer 166,Female,23,Hyderabad,Telangana,Furniture,Tables,Office Desk,4,14500,0.1,53833.16,15041.25,Cash,Small Business
+ORD-10142,2025-04-18,CUST-1182,Customer 161,Male,37,Kolkata,West Bengal,Appliances,Kitchen,Air Fryer,6,6500,0.15,34187.07,12232.5,Credit Card,Small Business
+ORD-10143,2025-07-07,CUST-1206,Customer 158,Male,31,Ahmedabad,Gujarat,Electronics,Mobiles,Smartphone X,3,28000,0.2,67672.01,15191.22,Net Banking,Consumer
+ORD-10144,2025-01-21,CUST-1116,Customer 270,Female,24,Thiruvananthapuram,Kerala,Electronics,Laptops,Laptop Air,5,52000,0.1,241774.25,70788.29,Net Banking,Corporate
+ORD-10145,2025-02-25,CUST-1298,Customer 120,Female,37,Surat,Gujarat,Office Supplies,Stationery,Marker Set,1,550,0.05,492.55,151.41,Debit Card,Small Business
+ORD-10146,2025-07-25,CUST-1112,Customer 142,Male,18,Nagpur,Maharashtra,Office Supplies,Paper,Premium Paper,3,850,0.05,2533.54,919.78,Cash,Consumer
+ORD-10147,2025-08-12,CUST-1188,Customer 221,Female,40,Bengaluru,Karnataka,Electronics,Laptops,Laptop Air,7,52000,0.15,319168.75,65077.19,Cash,Corporate
+ORD-10148,2025-09-15,CUST-1092,Customer 268,Female,31,Surat,Gujarat,Electronics,Accessories,USB Hub,6,1800,0.1,10430.65,2527.92,Net Banking,Consumer
+ORD-10149,2025-08-13,CUST-1290,Customer 130,Female,29,Kolkata,West Bengal,Electronics,Mobiles,Smartphone Z,4,18000,0.0,76952.46,22318.29,Cash,Small Business
+ORD-10150,2025-08-03,CUST-1275,Customer 106,Female,65,Kolkata,West Bengal,Furniture,Chairs,Office Chair,2,8500,0.15,13629.57,3563.11,Credit Card,Corporate
+ORD-10151,2025-04-14,CUST-1148,Customer 224,Female,39,Hyderabad,Telangana,Electronics,Mobiles,Smartphone Z,4,18000,0.1,69367.27,23616.36,Cash,Consumer
+ORD-10152,2025-04-26,CUST-1297,Customer 55,Male,18,Kolkata,West Bengal,Electronics,Laptops,Laptop Pro,5,65000,0.1,302315.92,83293.27,Credit Card,Corporate
+ORD-10153,2025-11-13,CUST-1207,Customer 295,Female,26,Kochi,Kerala,Appliances,Home,Vacuum Cleaner,6,8500,0.0,51447.08,17639.08,Cash,Corporate
+ORD-10154,2025-11-15,CUST-1266,Customer 68,Female,31,Nagpur,Maharashtra,Electronics,Mobiles,Smartphone Z,1,18000,0.05,18363.65,3782.04,Net Banking,Corporate
+ORD-10155,2025-12-28,CUST-1154,Customer 224,Male,31,Kochi,Kerala,Office Supplies,Stationery,Notebook Pack,2,450,0.0,931.1,347.75,Debit Card,Small Business
+ORD-10156,2025-02-06,CUST-1179,Customer 262,Female,37,Delhi,Delhi,Electronics,Mobiles,Smartphone Y,1,22000,0.05,21789.31,4468.26,Debit Card,Corporate
+ORD-10157,2025-06-21,CUST-1206,Customer 124,Male,26,Mysuru,Karnataka,Office Supplies,Stationery,Premium Pens,2,300,0.0,575.29,84.39,Credit Card,Corporate
+ORD-10158,2025-07-09,CUST-1101,Customer 297,Male,28,Kolkata,West Bengal,Furniture,Chairs,Office Chair,3,8500,0.15,20592.95,7600.92,UPI,Small Business
+ORD-10159,2025-07-11,CUST-1074,Customer 169,Female,34,Hyderabad,Telangana,Appliances,Kitchen,Air Fryer,6,6500,0.05,38250.1,5709.75,Credit Card,Consumer
+ORD-10160,2025-02-05,CUST-1067,Customer 29,Male,23,Surat,Gujarat,Electronics,Mobiles,Smartphone Z,7,18000,0.15,113993.27,26234.08,Net Banking,Corporate
+ORD-10161,2025-11-29,CUST-1294,Customer 23,Female,41,Hyderabad,Telangana,Electronics,Accessories,Wireless Mouse,5,1200,0.1,5416.87,760.27,Cash,Corporate
+ORD-10162,2025-11-14,CUST-1271,Customer 96,Male,26,Hyderabad,Telangana,Electronics,Laptops,Laptop Pro,4,65000,0.1,225186.42,84953.0,UPI,Consumer
+ORD-10163,2025-03-27,CUST-1284,Customer 104,Male,48,Kolkata,West Bengal,Appliances,Home,Room Heater,5,3200,0.05,14379.29,2911.72,Debit Card,Consumer
+ORD-10164,2025-07-24,CUST-1190,Customer 132,Female,24,Delhi,Delhi,Furniture,Chairs,Visitor Chair,3,4500,0.05,12763.17,3514.55,UPI,Corporate
+ORD-10165,2025-06-12,CUST-1056,Customer 213,Female,38,Kolkata,West Bengal,Electronics,Accessories,USB Hub,1,1800,0.1,1740.34,268.99,Cash,Corporate
+ORD-10166,2025-02-15,CUST-1250,Customer 271,Male,31,Hyderabad,Telangana,Office Supplies,Paper,Premium Paper,7,850,0.15,5023.29,1783.38,Cash,Corporate
+ORD-10167,2025-04-01,CUST-1051,Customer 17,Female,42,,Telangana,Office Supplies,Paper,Premium Paper,7,850,0.15,5191.26,1359.96,Net Banking,Small Business
+ORD-10168,2025-07-25,CUST-1247,Customer 295,Male,36,Surat,Gujarat,Electronics,Mobiles,Smartphone Z,3,18000,0.1,47836.93,10047.68,Debit Card,Consumer
+ORD-10169,2025-09-09,CUST-1233,Customer 82,Male,36,Surat,Gujarat,Furniture,Chairs,Ergonomic Chair,6,12500,0.1,66078.84,19621.82,UPI,Corporate
+ORD-10170,2025-09-26,CUST-1025,Customer 132,Male,41,Hyderabad,Telangana,Electronics,Laptops,Business Laptop,2,58000,0.05,115285.62,34057.11,Cash,Small Business
+ORD-10171,2025-07-16,CUST-1193,Customer 77,Male,32,Nagpur,Maharashtra,Appliances,Kitchen,Air Fryer,4,6500,0.05,22993.2,8719.5,Credit Card,Consumer
+ORD-10172,2025-08-13,CUST-1133,Customer 261,Male,33,Kochi,Kerala,Appliances,Kitchen,Electric Kettle,4,2200,0.1,8385.55,1532.34,Debit Card,Consumer
+ORD-10173,2025-03-23,CUST-1209,Customer 229,Female,44,Nagpur,Maharashtra,Office Supplies,Paper,Premium Paper,4,850,0.1,2842.78,1013.03,Debit Card,Consumer
+ORD-10174,2025-06-11,CUST-1124,Customer 95,Female,19,Hyderabad,Telangana,Electronics,Accessories,Wireless Mouse,7,1200,0.05,7438.99,2194.59,Net Banking,Consumer
+ORD-10175,2025-08-09,CUST-1197,Customer 180,Male,33,Kolkata,West Bengal,Office Supplies,Paper,Photo Paper,6,500,0.1,2907.1,947.68,Credit Card,Consumer
+ORD-10176,2025-06-01,CUST-1209,Customer 109,Female,18,Thiruvananthapuram,Kerala,Office Supplies,Paper,Premium Paper,7,850,0.0,5739.23,950.45,UPI,Consumer
+ORD-10177,2025-02-07,CUST-1161,Customer 286,Male,38,Mumbai,Maharashtra,Electronics,Mobiles,Smartphone X,3,28000,0.05,77174.24,17814.12,Credit Card,Consumer
+ORD-10178,2025-01-09,CUST-1120,Customer 227,Male,43,Nagpur,Maharashtra,Furniture,Chairs,Office Chair,4,8500,0.05,32576.15,7906.18,Net Banking,Corporate
+ORD-10179,2025-09-30,CUST-1286,Customer 115,Male,35,Hyderabad,Telangana,Electronics,Mobiles,Smartphone Y,7,22000,0.05,148289.2,22368.15,Net Banking,Small Business
+ORD-10180,2025-11-15,CUST-1220,Customer 55,Female,34,Hyderabad, Telangana ,Electronics,Mobiles,Smartphone Z,4,18000,0.1,61572.87,9878.92,Debit Card,Consumer
+ORD-10181,2025-11-05,CUST-1285,Customer 198,Female,50,Coimbatore,Tamil Nadu,Appliances,Home,Vacuum Cleaner,2,8500,0.05,15421.72,2963.41,Cash,Consumer
+ORD-10182,2025-08-02,CUST-1079,Customer 28,Male,40,Coimbatore,Tamil Nadu,Furniture,Chairs,Office Chair,1,8500,0.05,8211.61,2034.45,Cash,Small Business
+ORD-10183,2025-05-11,CUST-1060,Customer 45,Male,51,Bengaluru,Karnataka,Electronics,Accessories,Wireless Mouse,3,1200,0.05,3241.42,616.55,Debit Card,Corporate
+ORD-10184,2025-07-23,CUST-1292,Customer 245,Male,48,Nagpur,Maharashtra,Furniture,Tables,Study Table,4,7500,0.05,26408.52,6654.18,Cash,Corporate
+ORD-10185,2025-02-10,CUST-1118,Customer 184,Male,58,Kochi,Kerala,Furniture,Chairs,Ergonomic Chair,3,12500,0.1,33051.57,5244.36,Net Banking,Consumer
+ORD-10186,2025-01-16,CUST-1218,Customer 6,Male,43,Madurai,Tamil Nadu,Furniture,Chairs,Ergonomic Chair,2,12500,0.05,23494.28,4036.9,Credit Card,Small Business
+ORD-10187,2025-03-21,CUST-1278,Customer 178,Female,40,Delhi,Delhi,Furniture,Tables,Study Table,1,7500,0.05,6643.46,1988.34,Credit Card,Corporate
+ORD-10188,2025-01-30,CUST-1231,Customer 276,Male,29,Hyderabad,Telangana,Electronics,Accessories,Wireless Mouse,6,1200,0.05,7324.58,1977.03,Debit Card,Corporate
+ORD-10189,2025-07-15,CUST-1203,Customer 127,Male,39,Kochi,Kerala,Office Supplies,Stationery,Notebook Pack,5,450,0.05,2099.8,531.04,Debit Card,Small Business
+ORD-10190,2025-02-18,CUST-1063,Customer 215,Female,18,Kochi,Kerala,Appliances,Kitchen,Electric Kettle,7,2200,0.1,14910.44,3958.14,Net Banking,Consumer
+ORD-10191,2025-04-23,CUST-1182,Customer 214,Male,36,Pune,Maharashtra,Electronics,Laptops,Laptop Pro,3,65000,0.1,183585.54,61213.66,Net Banking,Corporate
+ORD-10192,2025-08-21,CUST-1288,Customer 265,Male,30,Pune,Maharashtra,Electronics,Mobiles,Smartphone Y,7,22000,0.1,140658.93,20907.39,Debit Card,Consumer
+ORD-10193,2025-08-03,CUST-1131,Customer 184,Female,18,Kolkata,West Bengal,Furniture,Tables,Office Desk,3,14500,0.1,41768.63,10870.93,Net Banking,Corporate
+ORD-10194,2025-01-19,CUST-1267,Customer 249,Female,44,Madurai,Tamil Nadu,Appliances,Kitchen,Air Fryer,4,6500,0.1,23535.15,4394.51,Credit Card,Consumer
+ORD-10195,2025-05-26,CUST-1179,Customer 208,Female,26,Surat,Gujarat,Furniture,Chairs,Office Chair,3,8500,0.1,22088.19,3284.42,Debit Card,Small Business
+ORD-10196,2025-07-05,CUST-1213,Customer 286,Male,34,Hyderabad,Telangana,Furniture,Tables,Conference Table,7,28000,0.15,177747.73,36890.08,Debit Card,Corporate
+ORD-10197,2025-01-01,CUST-1062,Customer 231,Male,18,Thiruvananthapuram,Kerala,Furniture,Chairs,Visitor Chair,6,4500,0.1,25143.6,4589.83,Net Banking,Consumer
+ORD-10198,2025-11-11,CUST-1051,Customer 32,Female,24,Chennai,Tamil Nadu,Office Supplies,Paper,Photo Paper,7,500,0.05,3254.13,521.75,UPI,Small Business
+ORD-10199,2025-02-24,CUST-1123,Customer 2,Female,29,Mumbai,Maharashtra,Furniture,Chairs,Visitor Chair,7,4500,0.05,28192.43,7452.72,Cash,Corporate
+ORD-10200,2025-03-26,CUST-1007,Customer 271,Male,46,Ahmedabad,Gujarat,Appliances,Kitchen,Mixer Grinder,7,4200,0.1,27539.09,4885.82,Cash,Small Business
+ORD-10201,2025-04-27,CUST-1100,Customer 168,Male,34,Pune,Maharashtra,Furniture,Tables,Conference Table,6,28000,0.05,147563.64,50651.24,Net Banking,Consumer
+ORD-10202,2025-03-03,CUST-1055,Customer 131,Male,25,Kochi,Kerala,Electronics,Laptops,Business Laptop,3,58000,0.0,170568.13,39092.71,Net Banking,Consumer
+ORD-10203,2025-01-28,CUST-1250,Customer 110,Male,31,Pune,Maharashtra,Furniture,Chairs,Office Chair,4,8500,0.0,35340.33,7762.59,Net Banking,Corporate
+ORD-10204,2025-09-25,CUST-1191,Customer 210,Female,38,Bengaluru,Karnataka,Furniture,Chairs,Ergonomic Chair,4,12500,0.0,51017.09,17636.43,Credit Card,Corporate
+ORD-10205,2025-09-06,CUST-1083,Customer 198,Male,18,Hyderabad,Telangana,Appliances,Home,Air Purifier,5,14500,0.05,68725.64,24662.33,Cash,Consumer
+ORD-10206,2025-05-18,CUST-1012,Customer 273,Female,34,Tiruppur,Tamil Nadu,Appliances,Kitchen,Electric Kettle,2,2200,0.1,4103.5,1326.89,Credit Card,Small Business
+ORD-10207,2025-12-29,CUST-1141,Customer 82,Male,18,Mysuru,Karnataka,Electronics,Mobiles,Smartphone X,6,28000,0.15,135154.89,45212.85,Credit Card,Small Business
+ORD-10208,2025-06-12,CUST-1117,Customer 196,Female,40,Mumbai,Maharashtra,Appliances,Home,Room Heater,2,3200,0.15,5845.72,1722.17,Net Banking,Consumer
+ORD-10209,2025-05-05,CUST-1211,Customer 210,Female,24,Kolkata, West Bengal ,Electronics,Accessories,Keyboard,6,3200,0.1,16615.95,5448.98,Net Banking,Corporate
+ORD-10210,2025-05-11,CUST-1183,Customer 67,Male,18,Bengaluru,Karnataka,Furniture,Chairs,Office Chair,1,8500,0.05,8613.99,3112.54,Credit Card,Small Business
+ORD-10211,2025-04-12,CUST-1212,Customer 172,Male,46,Kolkata,West Bengal,Appliances,Home,Air Purifier,4,14500,0.1,50647.28,13185.15,Net Banking,Corporate
+ORD-10212,2025-03-19,CUST-1052,Customer 28,Female,38,Kolkata,West Bengal,Electronics,Laptops,Laptop Pro,2,65000,0.05,124001.55,28734.0,Debit Card,Small Business
+ORD-10213,2025-03-31,CUST-1009,Customer 174,Female,41,Bengaluru,Karnataka,Furniture,Tables,Study Table,6,7500,0.0,46591.47,7912.68,Debit Card,Small Business
+ORD-10214,2025-08-07,CUST-1009,Customer 209,Female,22,Mysuru,Karnataka,Furniture,Tables,Office Desk,5,14500,0.0,69038.74,25572.82,Net Banking,Consumer
+ORD-10215,2025-03-13,CUST-1208,Customer 217,Male,25,Madurai,Tamil Nadu,Electronics,Laptops,Laptop Pro,5,65000,0.2,258479.59,78544.47,Credit Card,Consumer
+ORD-10216,2025-11-29,CUST-1158,Customer 212,Female,29,Coimbatore,Tamil Nadu,Appliances,Kitchen,Mixer Grinder,5,4200,0.0,21087.77,5011.17,Net Banking,Consumer
+ORD-10217,2025-08-11,CUST-1127,Customer 13,Male,22,Ahmedabad,Gujarat,Office Supplies,Stationery,Premium Pens,7,300,0.2,1588.58,322.2,Debit Card,Consumer
+ORD-10218,2025-06-20,CUST-1243,Customer 91,Male,25,Delhi,Delhi,Furniture,Chairs,Ergonomic Chair,6,12500,0.0,75509.81,11720.76,Debit Card,Small Business
+ORD-10219,2025-06-03,CUST-1177,Customer 113,Female,65,Tiruppur,Tamil Nadu,Office Supplies,Paper,Premium Paper,3,850,0.0,2488.48,883.95,UPI,Consumer
+ORD-10220,2025-12-19,CUST-1001,Customer 200,Female,31,Kolkata,West Bengal,Office Supplies,Stationery,Notebook Pack,2,450,0.0,969.74,156.64,Credit Card,Corporate
+ORD-10221,2025-11-23,CUST-1047,Customer 96,Female,32,Surat,Gujarat,Electronics,Laptops,Laptop Pro,5,65000,0.15,277205.1,91168.18,Credit Card,Small Business
+ORD-10222,2025-05-19,CUST-1011,Customer 38,Male,47,Pune,Maharashtra,Electronics,Accessories,Keyboard,2,3200,0.1,5605.23,808.51,UPI,Corporate
+ORD-10223,2025-07-07,CUST-1202,Customer 28,Male,18,Chennai,Tamil Nadu,Furniture,Tables,Study Table,1,7500,0.15,6517.59,1490.07,Debit Card,Small Business
+ORD-10224,2025-05-23,CUST-1171,Customer 3,Male,48,Nagpur,Maharashtra,Electronics,Laptops,Laptop Pro,4,65000,0.05,230706.57,41455.87,Cash,Consumer
+ORD-10225,2025-11-05,CUST-1060,Customer 168,Male,51,Hyderabad,Telangana,Office Supplies,Paper,Premium Paper,6,850,0.1,4655.84,682.21,Debit Card,Corporate
+ORD-10226,2025-08-21,CUST-1076,Customer 237,Male,37,Mumbai,Maharashtra,Office Supplies,Paper,Photo Paper,3,500,0.15,1312.72,265.34,Debit Card,Small Business
+ORD-10227,2025-09-16,CUST-1074,Customer 161,Male,34,Delhi,Delhi,Furniture,Chairs,Office Chair,7,8500,0.05,60926.72,10747.12,Net Banking,Small Business
+ORD-10228,2025-09-05,CUST-1201,Customer 78,Male,38,Nagpur,Maharashtra,Appliances,Home,Vacuum Cleaner,6,8500,0.1,44780.47,12649.63,Credit Card,Consumer
+ORD-10229,2025-01-01,CUST-1215,Customer 166,Male,45,Kolkata,West Bengal,Electronics,Accessories,Wireless Mouse,5,1200,0.0,6229.15,2312.4,Debit Card,Consumer
+ORD-10230,2025-08-10,CUST-1261,Customer 138,Male,38,Mysuru,Karnataka,Furniture,Chairs,Ergonomic Chair,4,12500,0.15,40475.04,14075.06,Debit Card,Corporate
+ORD-10231,2025-10-16,CUST-1235,Customer 49,Male,33,Kolkata,West Bengal,Electronics,Accessories,Wireless Mouse,7,1200,0.0,8160.21,2032.55,Debit Card,Consumer
+ORD-10232,2025-08-20,CUST-1287,Customer 126,Female,41,Kolkata,West Bengal,Office Supplies,Stationery,Premium Pens,1,300,0.1,287.83,105.49,Debit Card,Corporate
+ORD-10233,2025-08-05,CUST-1151,Customer 92,Male,31,Hyderabad,Telangana,Appliances,Kitchen,Air Fryer,4,6500,0.1,23086.74,5196.98,Debit Card,Consumer
+ORD-10234,2025-09-10,CUST-1011,Customer 222,Female,41,Delhi,Delhi,Office Supplies,Paper,Premium Paper,2,850,0.05,1675.27,276.47,Credit Card,Corporate
+ORD-10235,2025-10-01,CUST-1131,Customer 216,Female,22,Ahmedabad,Gujarat,Office Supplies,Stationery,Marker Set,1,550,0.0,508.66,124.58,Net Banking,Small Business
+ORD-10236,2025-06-27,CUST-1296,Customer 195,Male,28,Nagpur,Maharashtra,Office Supplies,Paper,A4 Paper Box,5,650,0.0,3259.85,866.57,UPI,Consumer
+ORD-10237,2025-05-25,CUST-1155,Customer 272,Male,22,Hyderabad,Telangana,Electronics,Accessories,Keyboard,5,3200,0.2,12164.8,4023.23,Net Banking,Corporate
+ORD-10238,2025-01-31,CUST-1152,Customer 125,Female,18,Kolkata,West Bengal,Office Supplies,Paper,Premium Paper,7,850,0.0,5705.05,1768.25,UPI,Consumer
+ORD-10239,2025-07-15,CUST-1154,Customer 60,Male,35,Surat,Gujarat,Office Supplies,Paper,Photo Paper,3,500,0.1,1449.89,391.34,Cash,Corporate
+ORD-10240,2025-05-26,CUST-1008,Customer 160,Female,29,Surat,Gujarat,Electronics,Laptops,Laptop Air,5,52000,0.05,233738.54,67371.18,Net Banking,Consumer
+ORD-10241,2025-04-03,CUST-1251,Customer 226,Male,31,Kolkata,West Bengal,Furniture,Chairs,Office Chair,4,8500,0.1,30550.48,4389.59,Debit Card,Consumer
+ORD-10242,2025-12-28,CUST-1216,Customer 9,Male,47,Mysuru,Karnataka,Electronics,Accessories,Wireless Mouse,6,1200,0.1,6460.77,1608.4,Debit Card,Small Business
+ORD-10243,2025-02-09,CUST-1149,Customer 27,Female,43,Tiruppur,Tamil Nadu,Electronics,Mobiles,Smartphone Y,7,22000,0.05,139439.48,27108.11,Cash,Consumer
+ORD-10244,2025-12-17,CUST-1282,Customer 171,Male,24,Delhi,Delhi,Office Supplies,Paper,A4 Paper Box,6,650,0.05,3557.03,946.64,UPI,Corporate
+ORD-10245,2025-09-09,CUST-1174,Customer 68,Male,29,Nagpur,Maharashtra,Appliances,Kitchen,Air Fryer,3,6500,0.1,17903.81,4454.46,Cash,Corporate
+ORD-10246,2025-11-13,CUST-1033,Customer 115,Female,41,Hyderabad,Telangana,Furniture,Chairs,Visitor Chair,1,4500,0.15,3997.99,592.86,Cash,Consumer
+ORD-10247,2025-08-20,CUST-1022,Customer 278,Male,35,Chennai,Tamil Nadu,Electronics,Mobiles,Smartphone X,6,28000,0.1,148691.49,34470.46,Cash,Small Business
+ORD-10248,2025-12-21,CUST-1211,Customer 115,Female,31,Bengaluru,Karnataka,Furniture,Tables,Conference Table,3,28000,0.1,79387.45,21481.45,Debit Card,Consumer
+ORD-10249,2025-08-17,CUST-1060,Customer 267,Female,34,Delhi,Delhi,Electronics,Mobiles,Smartphone Y,7,22000,0.0,159550.5,52675.65,Net Banking,Small Business
+ORD-10250,2025-02-15,CUST-1113,Customer 72,Male,19,Chennai,Tamil Nadu,Office Supplies,Paper,A4 Paper Box,4,650,0.0,2642.17,621.2,UPI,Consumer
+ORD-10251,2025-05-03,CUST-1092,Customer 63,Male,20,Hyderabad,Telangana,Office Supplies,Stationery,Premium Pens,3,300,0.05,909.29,275.39,Credit Card,Consumer
+ORD-10252,2025-10-02,CUST-1009,Customer 205,Male,32,Bengaluru,Karnataka,Furniture,Chairs,Ergonomic Chair,5,12500,0.15,54285.29,14514.84,Credit Card,Corporate
+ORD-10253,2025-06-01,CUST-1189,Customer 272,Male,65,Delhi,Delhi,Appliances,Home,Air Purifier,1,14500,0.2,12524.12,3059.23,Net Banking,Consumer
+ORD-10254,2025-06-22,CUST-1054,Customer 196,Male,42,Mysuru,Karnataka,Office Supplies,Stationery,Premium Pens,5,300,0.15,1301.96,439.88,Net Banking,Consumer
+ORD-10255,2025-11-09,CUST-1228,Customer 30,Male,21,Thiruvananthapuram,Kerala,Appliances,Kitchen,Mixer Grinder,4,4200,0.1,14155.05,2912.18,Cash,Consumer
+ORD-10256,2025-04-28,CUST-1216,Customer 186,Male,41,Mysuru,Karnataka,Office Supplies,Stationery,Marker Set,4,550,0.05,2151.51,334.8,Cash,Consumer
+ORD-10257,2025-08-13,CUST-1300,Customer 239,Female,36,Delhi,Delhi,Electronics,Mobiles,Smartphone Y,2,22000,0.1,41996.5,14849.28,Cash,Corporate
+ORD-10258,2025-03-31,CUST-1070,Customer 87,Female,28,Kolkata,West Bengal,Electronics,Laptops,Laptop Pro,1,65000,0.0,70066.34,13197.97,Cash,Small Business
+ORD-10259,2025-10-29,CUST-1061,Customer 112,Female,38,Kolkata,West Bengal,Electronics,Laptops,Laptop Air,5,52000,0.0,278106.66,65131.5,Debit Card,Consumer
+ORD-10260,2025-11-03,CUST-1213,Customer 99,Female,38,Hyderabad,Telangana,Office Supplies,Stationery,Notebook Pack,1,450,0.15,361.31,96.55,Cash,Small Business
+ORD-10261,2025-07-08,CUST-1072,Customer 190,Male,30,Nagpur,Maharashtra,Electronics,Laptops,Business Laptop,4,58000,0.15,209939.35,31319.0,Debit Card,Small Business
+ORD-10262,2025-04-20,CUST-1166,Customer 289,Male,26,Delhi,Delhi,Electronics,Mobiles,Smartphone Y,7,22000,0.15,135649.3,39216.7,Credit Card,Corporate
+ORD-10263,2025-11-29,CUST-1300,Customer 112,Male,33,Mysuru,Karnataka,Furniture,Tables,Office Desk,5,14500,0.05,70112.75,21243.88,Net Banking,Consumer
+ORD-10264,2025-12-01,CUST-1223,Customer 113,Male,41,Bengaluru,Karnataka,Appliances,Kitchen,Mixer Grinder,7,4200,0.15,25359.94,6391.75,Net Banking,Corporate
+ORD-10265,2025-06-02,CUST-1146,Customer 239,Male,32,Tiruppur,Tamil Nadu,Furniture,Chairs,Visitor Chair,3,4500,0.05,12077.76,2753.84,Debit Card,Consumer
+ORD-10266,2025-08-14,CUST-1234,Customer 56,Male,40,Bengaluru,Karnataka,Appliances,Kitchen,Air Fryer,5,6500,0.2,25539.55,4387.02,UPI,Consumer
+ORD-10267,2025-05-25,CUST-1091,Customer 43,Male,30,Tiruppur,Tamil Nadu,Electronics,Mobiles,Smartphone Y,4,22000,0.1,75848.43,25302.19,Net Banking,Small Business
+ORD-10268,2025-05-12,CUST-1285,Customer 298,Female,38,Kolkata,West Bengal,Appliances,Kitchen,Air Fryer,5,6500,0.1,31384.35,11535.9,Debit Card,Consumer
+ORD-10269,2025-03-31,CUST-1270,Customer 180,Male,24,Chennai,Tamil Nadu,Appliances,Home,Room Heater,4,3200,0.1,12436.97,3728.75,Credit Card,Consumer
+ORD-10270,2025-11-10,CUST-1274,Customer 51,Female,36,Pune,Maharashtra,Office Supplies,Stationery,Premium Pens,6,300,0.05,1836.67,506.98,Credit Card,Consumer
+ORD-10271,2025-04-15,CUST-1243,Customer 24,Male,34,Kolkata,West Bengal,Appliances,Home,Vacuum Cleaner,6,8500,0.0,52271.53,17070.12,Debit Card,Consumer
+ORD-10272,2025-04-06,CUST-1168,Customer 143,Male,18,Kochi,Kerala,Electronics,Mobiles,Smartphone Z,3,18000,0.15,42925.39,16147.0,Credit Card,Consumer
+ORD-10273,2025-11-02,CUST-1043,Customer 26,Male,52,Hyderabad,Telangana,Appliances,Kitchen,Electric Kettle,5,2200,0.1,10168.55,2218.82,Cash,Consumer
+ORD-10274,2025-06-24,CUST-1006,Customer 109,Female,18,Hyderabad,Telangana,Appliances,Kitchen,Mixer Grinder,6,4200,0.05,22607.01,7275.15,Cash,Small Business
+ORD-10275,2025-08-09,CUST-1220,Customer 209,Male,37,Bengaluru,Karnataka,Furniture,Tables,Conference Table,2,28000,0.1,54263.3,18334.31,Net Banking,Consumer
+ORD-10276,2025-04-22,CUST-1170,Customer 43,Female,35,Mysuru,Karnataka,Appliances,Kitchen,Mixer Grinder,2,4200,0.0,7956.24,1464.99,UPI,Corporate
+ORD-10277,2025-11-22,CUST-1260,customer 170,Male,40,Chennai,Tamil Nadu,Furniture,Chairs,Visitor Chair,1,4500,0.05,4029.38,984.31,Net Banking,Consumer
+ORD-10278,2025-10-11,CUST-1112,Customer 133,Male,43,Bengaluru,Karnataka,Appliances,Kitchen,Mixer Grinder,1,4200,0.05,4088.26,779.49,UPI,Small Business
+ORD-10279,2025-03-18,CUST-1246,Customer 104,Male,23,Kolkata,West Bengal,Appliances,Kitchen,Air Fryer,3,6500,0.05,17318.2,4072.93,UPI,Small Business
+ORD-10280,2025-05-03,CUST-1106,Customer 133,Male,38,Mumbai,Maharashtra,Electronics,Mobiles,Smartphone Y,3,22000,0.15,54279.14,14365.75,Cash,Small Business
+ORD-10281,2025-12-04,CUST-1132,Customer 116,Male,25,Kolkata,West Bengal,Furniture,Chairs,Visitor Chair,3,4500,0.1,11890.02,3110.57,Credit Card,Consumer
+ORD-10282,2025-08-01,CUST-1258,Customer 124,Male,39,Chennai,Tamil Nadu,Electronics,Laptops,Laptop Air,2,52000,0.15,92628.1,28254.24,Cash,Small Business
+ORD-10283,2025-04-12,CUST-1183,Customer 44,Male,27,Nagpur,Maharashtra,Electronics,Accessories,Keyboard,7,3200,0.05,22513.53,3609.7,Cash,Consumer
+ORD-10284,2025-08-29,CUST-1193,Customer 19,Male,27,Kolkata,West Bengal,Furniture,Tables,Conference Table,3,28000,0.05,81099.16,25227.37,Credit Card,Consumer
+ORD-10285,2025-03-29,CUST-1254,Customer 148,Male,20,Tiruppur,Tamil Nadu,Office Supplies,Stationery,Marker Set,4,550,0.2,1882.91,667.88,Net Banking,Consumer
+ORD-10286,2025-09-29,CUST-1122,Customer 63,Male,26,Kolkata,West Bengal,Office Supplies,Stationery,Notebook Pack,5,450,0.15,2049.06,430.25,Debit Card,Small Business
+ORD-10287,2025-05-06,CUST-1058,Customer 140,Other,25,Mumbai,Maharashtra,Office Supplies,Paper,A4 Paper Box,6,650,0.05,3614.9,1309.52,Debit Card,Consumer
+ORD-10288,2025-12-03,CUST-1068,Customer 152,Male,51,Kolkata,West Bengal,Appliances,Home,Room Heater,7,3200,0.05,21813.79,7230.97,UPI,Consumer
+ORD-10289,2025-08-23,CUST-1208,Customer 150,Male,29,Madurai,Tamil Nadu,Electronics,Mobiles,Smartphone Z,4,18000,0.0,77126.12,13153.85,Net Banking,Consumer
+ORD-10290,2025-07-25,CUST-1137,Customer 133,Female,26,Pune,Maharashtra,Electronics,Mobiles,Smartphone Z,3,18000,0.1,46294.12,9973.82,Net Banking,Consumer
+ORD-10291,2025-02-25,CUST-1111,Customer 122,Male,40,Tiruppur,Tamil Nadu,Appliances,Kitchen,Air Fryer,7,6500,0.1,38829.12,8743.68,Credit Card,Small Business
+ORD-10292,2025-01-19,CUST-1178,Customer 55,Male,22,Kochi,Kerala,Electronics,Accessories,USB Hub,3,1800,0.15,4643.14,1138.15,Cash,Corporate
+ORD-10293,2025-09-02,CUST-1058,Customer 297,Female,41,Kochi,Kerala,Electronics,Mobiles,Smartphone Z,2,18000,0.15,30186.84,9345.33,Credit Card,Consumer
+ORD-10294,2025-10-17,CUST-1071,Customer 213,Female,48,Ahmedabad,Gujarat,Furniture,Tables,Conference Table,4,28000,0.05,103072.13,23517.02,Debit Card,Corporate
+ORD-10295,2025-08-11,CUST-1219,Customer 240,Female,48,Bengaluru,Karnataka,Electronics,Mobiles,Smartphone X,6,28000,0.15,143060.76,41982.48,Credit Card,Consumer
+ORD-10296,2025-04-16,CUST-1220,Customer 194,Male,25,Kochi,Kerala,Electronics,Laptops,Laptop Pro,5,65000,0.05,289879.9,73681.7,Net Banking,Consumer
+ORD-10297,2025-11-29,CUST-1267,Customer 195,Male,18,Hyderabad,Telangana,Furniture,Chairs,Visitor Chair,7,4500,0.0,32753.3,7650.51,Credit Card,Corporate
+ORD-10298,2025-11-29,CUST-1096,Customer 29,Male,46,Hyderabad,Telangana,Office Supplies,Stationery,Premium Pens,5,300,0.15,1256.52,424.01,Debit Card,Corporate
+ORD-10299,2025-07-17,CUST-1194,Customer 257,Female,19,Surat,Gujarat,Furniture,Tables,Office Desk,4,14500,0.1,52487.11,10694.07,Cash,Corporate
+ORD-10300,2025-10-19,CUST-1004,Customer 186,Male,27,Hyderabad,Telangana,Appliances,Home,Air Purifier,6,14500,0.1,80300.51,18913.31,Credit Card,Small Business
+ORD-10301,2025-01-02,CUST-1092,Customer 176,Male,42,Tiruppur,Tamil Nadu,Electronics,Mobiles,Smartphone X,4,28000,0.1,94943.36,32443.8,Net Banking,Corporate
+ORD-10302,2025-03-07,CUST-1024,Customer 141,Female,27,Delhi,Delhi,Furniture,Chairs,Ergonomic Chair,3,12500,0.15,33364.22,7307.45,Debit Card,Consumer
+ORD-10303,2025-05-19,CUST-1270,Customer 86,Female,30,Kolkata,West Bengal,Electronics,Mobiles,Smartphone Z,6,18000,0.05,101897.4,35826.75,Net Banking,Corporate
+ORD-10304,2025-09-06,CUST-1249,Customer 227,Female,41,Chennai,Tamil Nadu,Furniture,Tables,Study Table,2,7500,0.05,14845.31,4351.12,Net Banking,Consumer
+ORD-10305,2025-10-21,CUST-1048,Customer 234,Female,28,Kolkata,West Bengal,Appliances,Home,Air Purifier,3,14500,0.1,40596.15,6479.77,Cash,Consumer
+ORD-10306,2025-05-30,CUST-1292,Customer 39,Male,26,Tiruppur,Tamil Nadu,Office Supplies,Stationery,Marker Set,7,550,0.1,3362.0,917.92,Net Banking,Small Business
+ORD-10307,2025-12-03,CUST-1132,Customer 70,Female,36,Delhi,Delhi,Office Supplies,Paper,Photo Paper,4,500,0.15,1791.22,250.93,Debit Card,Corporate
+ORD-10308,2025-06-09,CUST-1245,Customer 163,Male,39,Tiruppur,Tamil Nadu,Furniture,Chairs,Ergonomic Chair,6,12500,0.1,68701.58,13760.79,Credit Card,Corporate
+ORD-10309,2025-05-03,CUST-1220,Customer 217,Female,32,Thiruvananthapuram,Kerala,Furniture,Chairs,Office Chair,6,8500,0.05,44874.77,14045.44,Debit Card,Corporate
+ORD-10310,2025-03-01,CUST-1142,Customer 61,Male,35,Bengaluru,Karnataka,Electronics,Mobiles,Smartphone X,7,28000,0.1,186234.22,26099.26,Cash,Corporate
+ORD-10311,2025-12-05,CUST-1099,Customer 252,Female,27,Surat,Gujarat,Appliances,Kitchen,Mixer Grinder,7,4200,0.05,26195.37,8833.54,Net Banking,Consumer
+ORD-10312,2025-01-01,CUST-1156,Customer 20,Male,19,Pune,Maharashtra,Electronics,Accessories,USB Hub,2,1800,0.1,3335.47,801.71,Cash,Consumer
+ORD-10313,2025-03-11,CUST-1003,Customer 172,Female,31,Delhi,Delhi,Furniture,Tables,Conference Table,4,28000,0.15,93363.06,22258.1,UPI,Small Business
+ORD-10314,2025-04-01,CUST-1042,Customer 142,Male,50,Hyderabad,Telangana,Appliances,Home,Vacuum Cleaner,2,8500,0.0,16319.45,2601.46,UPI,Consumer
+ORD-10315,2025-02-05,CUST-1289,Customer 113,Male,31,Surat,Gujarat,Furniture,Tables,Conference Table,1,28000,0.05,27691.08,6494.6,Net Banking,Consumer
+ORD-10316,2025-07-03,CUST-1032,Customer 175,Female,28,Thiruvananthapuram,Kerala,Electronics,Mobiles,Smartphone Y,2,22000,0.05,42187.55,13538.23,Net Banking,Consumer
+ORD-10317,2025-11-19,CUST-1129,Customer 201,Male,37,Bengaluru,Karnataka,Electronics,Laptops,Laptop Air,7,52000,0.1,321298.13,92588.77,Debit Card,Corporate
+ORD-10318,2025-07-04,CUST-1262,Customer 27,Male,40,Hyderabad,Telangana,Electronics,Mobiles,Smartphone Z,5,18000,0.15,71952.85,21847.73,Cash,Consumer
+ORD-10319,2025-08-14,CUST-1133,Customer 226,Female,38,Thiruvananthapuram,Kerala,Electronics,Accessories,Keyboard,3,3200,0.1,8037.57,1612.36,Cash,Consumer
+ORD-10320,2025-04-01,CUST-1111,Customer 21,Male,31,Ahmedabad,Gujarat,Electronics,Accessories,Keyboard,4,3200,0.05,13048.54,4003.8,Cash,Consumer
+ORD-10321,2025-03-08,CUST-1277,Customer 49,Male,20,Delhi,Delhi,Electronics,Accessories,USB Hub,5,1800,0.1,7465.54,2037.03,Debit Card,Consumer
+ORD-10322,2025-03-31,CUST-1039,Customer 131,Female,46,Ahmedabad,Gujarat,Furniture,Tables,Office Desk,4,14500,0.0,54468.47,15161.91,Cash,Small Business
+ORD-10323,2025-11-06,CUST-1046,Customer 22,Other,20,Ahmedabad,Gujarat,Office Supplies,Stationery,Premium Pens,5,300,0.05,1390.97,370.3,Credit Card,Consumer
+ORD-10324,2025-02-27,CUST-1193,Customer 216,Male,35,Tiruppur,Tamil Nadu,Office Supplies,Stationery,Notebook Pack,4,450,0.1,1614.68,377.02,Debit Card,Consumer
+ORD-10325,2025-01-16,CUST-1011,Customer 7,Male,33,Bengaluru,Karnataka,Furniture,Tables,Study Table,5,7500,0.1,32223.97,6341.16,Net Banking,Small Business
+ORD-10326,2025-08-15,CUST-1228,Customer 278,Male,50,Chennai,Tamil Nadu,Electronics,Mobiles,Smartphone X,3,28000,0.05,85579.1,12620.97,Net Banking,Consumer
+ORD-10327,2025-05-12,CUST-1072,Customer 128,Male,37,Coimbatore,Tamil Nadu,Electronics,Laptops,Laptop Pro,5,65000,0.1,289017.34,43107.91,Credit Card,Consumer
+ORD-10328,2025-08-22,CUST-1027,Customer 251,Female,37,Hyderabad,Telangana,Electronics,Mobiles,Smartphone Y,7,22000,0.05,140706.02,41124.23,Debit Card,Corporate
+ORD-10329,2025-10-05,CUST-1096,Customer 265,Other,35,,Kerala,Office Supplies,Stationery,Notebook Pack,1,450,0.0,481.44,84.83,Debit Card,Corporate
+ORD-10330,2025-08-07,CUST-1106,Customer 42,Male,32,Thiruvananthapuram,Kerala,Electronics,Accessories,USB Hub,5,1800,0.15,7572.79,2273.23,Net Banking,Consumer
+ORD-10331,2025-04-13,CUST-1057,Customer 71,Female,18,Delhi,Delhi,Appliances,Home,Air Purifier,4,14500,0.1,52316.85,19268.47,Credit Card,Consumer
+ORD-10332,2025-06-27,CUST-1060,Customer 142,Male,22,Kochi,Kerala,Appliances,Home,Vacuum Cleaner,3,8500,0.2,21303.7,4899.5,Cash,Small Business
+ORD-10333,2025-07-26,CUST-1106,Customer 257,Male,22,Bengaluru,Karnataka,Electronics,Laptops,Business Laptop,1,58000,0.0,57576.74,20724.27,Credit Card,Corporate
+ORD-10334,2025-01-19,CUST-1212,Customer 284,Female,41,Delhi,Delhi,Electronics,Laptops,Laptop Pro,1,65000,0.15,57640.87,21530.89,Cash,Corporate
+ORD-10335,2025-02-18,CUST-1227,Customer 20,Male,39,Chennai,Tamil Nadu,Electronics,Mobiles,Smartphone X,4,28000,0.05,110493.69,39640.57,Cash,Corporate
+ORD-10336,2025-07-29,CUST-1106,Customer 45,Female,39,Mysuru,Karnataka,Electronics,Accessories,USB Hub,5,1800,0.05,8680.77,1449.43,Debit Card,Corporate
+ORD-10337,2025-04-09,CUST-1090,Customer 209,Female,36,Kochi,Kerala,Electronics,Accessories,Wireless Mouse,1,1200,0.0,1106.76,259.12,Credit Card,Consumer
+ORD-10338,2025-08-30,CUST-1004,Customer 219,Female,32,Kolkata,West Bengal,Electronics,Mobiles,Smartphone X,3,28000,0.15,67662.04,22709.6,Net Banking,Consumer
+ORD-10339,2025-01-06,CUST-1251,Customer 145,Male,42,Thiruvananthapuram,Kerala,Electronics,Mobiles,Smartphone Z,4,18000,0.0,71491.08,25322.17,Debit Card,Consumer
+ORD-10340,2025-02-13,CUST-1103,Customer 55,Female,43,Kolkata,West Bengal,Appliances,Home,Air Purifier,4,14500,0.1,52085.26,16290.35,Net Banking,Consumer
+ORD-10341,2025-12-23,CUST-1036,Customer 105,Male,28,Ahmedabad,Gujarat,Electronics,Mobiles,Smartphone Y,7,22000,0.2,129591.96,47912.45,Cash,Consumer
+ORD-10342,2025-05-28,CUST-1226,Customer 172,Male,49,Kochi,Kerala,Furniture,Chairs,Visitor Chair,3,4500,0.2,10262.96,1743.07,Credit Card,Consumer
+ORD-10343,2025-02-15,CUST-1203,Customer 141,Female,41,Kolkata,West Bengal,Furniture,Tables,Conference Table,6,28000,0.0,177325.45,53150.75,UPI,Small Business
+ORD-10344,2025-08-02,CUST-1290,Customer 279,Female,41,Nagpur,Maharashtra,Electronics,Mobiles,Smartphone Z,5,18000,0.1,74707.94,14107.43,Credit Card,Consumer
+ORD-10345,2025-01-08,CUST-1091,Customer 92,Female,24,Delhi,Delhi,Electronics,Accessories,USB Hub,3,1800,0.1,4619.94,1385.92,Cash,Small Business
+ORD-10346,2025-11-20,CUST-1068,Customer 198,Male,27,Kolkata,West Bengal,Electronics,Laptops,Business Laptop,5,58000,0.1,260284.7,75865.48,Debit Card,Small Business
+ORD-10347,2025-10-09,CUST-1258,Customer 267,Female,25,Delhi,Delhi,Appliances,Kitchen,Mixer Grinder,1,4200,0.15,3293.47,490.67,Net Banking,Corporate
+ORD-10348,2025-11-03,CUST-1200,Customer 238,Female,38,Thiruvananthapuram,Kerala,Electronics,Mobiles,Smartphone Y,6,22000,0.05,130058.87,35826.64,Debit Card,Corporate
+ORD-10349,2025-12-26,CUST-1009,Customer 296,Male,42,Hyderabad,Telangana,Electronics,Accessories,Keyboard,5,3200,0.05,14624.15,4622.23,UPI,Consumer
+ORD-10350,2025-09-28,CUST-1167,Customer 182,Female,18,Ahmedabad,Gujarat,Appliances,Home,Vacuum Cleaner,3,8500,0.0,24440.91,5794.38,Debit Card,Consumer
+ORD-10351,2025-12-03,CUST-1131,Customer 136,Female,38,Surat,Gujarat,Electronics,Mobiles,Smartphone Y,6,22000,0.2,101759.56,28076.85,Cash,Small Business
+ORD-10352,2025-12-06,CUST-1271,Customer 87,Female,52,Kolkata,West Bengal,Office Supplies,Stationery,Marker Set,3,550,0.0,1708.12,352.52,UPI,Consumer
+ORD-10353,2025-09-15,CUST-1051,Customer 182,Male,40,Kolkata,West Bengal,Electronics,Laptops,Business Laptop,4,58000,0.05,224941.47,35743.69,Net Banking,Consumer
+ORD-10354,2025-04-07,CUST-1004,Customer 28,Female,34,Thiruvananthapuram,Kerala,Electronics,Laptops,Laptop Air,5,52000,0.05,246769.33,93369.64,Credit Card,Consumer
+ORD-10355,2025-12-24,CUST-1229,Customer 13,Male,38,Ahmedabad,Gujarat,Electronics,Laptops,Business Laptop,2,58000,0.0,108045.91,15327.26,UPI,Small Business
+ORD-10356,2025-06-14,CUST-1138,Customer 286,Male,24,Ahmedabad,Gujarat,Electronics,Laptops,Business Laptop,1,58000,0.1,50220.45,9914.83,Credit Card,Corporate
+ORD-10357,2025-03-29,CUST-1287,Customer 258,Male,31,Mysuru,Karnataka,Furniture,Tables,Study Table,4,7500,0.1,28133.37,7413.83,Net Banking,Corporate
+ORD-10358,2025-11-03,CUST-1143,Customer 31,Female,54,Hyderabad,Telangana,Furniture,Tables,Conference Table,2,28000,0.1,53708.48,11603.24,Debit Card,Consumer
+ORD-10359,2025-01-01,CUST-1134,Customer 234,Male,26,,Tamil Nadu,Furniture,Tables,Study Table,1,7500,0.0,7376.29,2647.56,UPI,Small Business
+ORD-10360,2025-11-10,CUST-1181,Customer 25,Female,35,Tiruppur,Tamil Nadu,Office Supplies,Paper,Premium Paper,6,850,0.05,5214.35,765.58,Debit Card,Small Business
+ORD-10361,2025-02-04,CUST-1061,Customer 81,Female,38,Delhi,Delhi,Furniture,Tables,Office Desk,3,14500,0.0,46742.74,15914.95,Net Banking,Consumer
+ORD-10362,2025-04-02,CUST-1059,Customer 7,Male,22,Pune,Maharashtra,Office Supplies,Stationery,Marker Set,4,550,0.0,2283.25,417.95,Cash,Consumer
+ORD-10363,2025-06-03,CUST-1115,Customer 39,Male,33,Pune,Maharashtra,Office Supplies,Paper,A4 Paper Box,7,650,0.05,4296.24,1477.18,Debit Card,Small Business
+ORD-10364,2025-08-15,CUST-1239,Customer 218,Male,33,Hyderabad,Telangana,Appliances,Kitchen,Electric Kettle,2,2200,0.0,4203.81,771.41,Debit Card,Consumer
+ORD-10365,2025-04-28,CUST-1035,Customer 26,Male,24,Thiruvananthapuram,Kerala,Appliances,Kitchen,Mixer Grinder,2,4200,0.2,6618.23,2179.3,Debit Card,Corporate
+ORD-10366,2025-06-01,CUST-1031,Customer 94,Female,30,Delhi,Delhi,Furniture,Tables,Conference Table,6,28000,0.15,144209.55,38767.8,Credit Card,Consumer
+ORD-10367,2025-08-08,CUST-1275,Customer 143,Female,40,Bengaluru,Karnataka,Appliances,Kitchen,Air Fryer,7,6500,0.15,35641.1,8986.44,Cash,Consumer
+ORD-10368,2025-03-29,CUST-1082,Customer 250,Male,18,Kolkata,West Bengal,Furniture,Chairs,Visitor Chair,6,4500,0.05,24666.14,9289.72,Debit Card,Small Business
+ORD-10369,2025-04-25,CUST-1291,Customer 202,Other,32,Delhi,Delhi,Office Supplies,Stationery,Marker Set,4,550,0.2,1732.36,590.67,Credit Card,Corporate
+ORD-10370,2025-01-01,CUST-1192,Customer 59,Male,21,Coimbatore,Tamil Nadu,Electronics,Laptops,Business Laptop,4,58000,0.05,217592.51,66111.85,Net Banking,Corporate
+ORD-10371,2025-05-18,CUST-1126,Customer 8,Male,24,Hyderabad,Telangana,Electronics,Accessories,Keyboard,4,3200,0.2,10310.2,2606.75,Credit Card,Corporate
+ORD-10372,2025-07-15,CUST-1184,Customer 198,Female,26,Pune,Maharashtra,Appliances,Home,Room Heater,7,3200,0.05,20649.49,5534.41,UPI,Corporate
+ORD-10373,2025-12-04,CUST-1248,Customer 91,Male,40,Ahmedabad,Gujarat,Electronics,Mobiles,Smartphone Z,1,18000,0.1,15332.72,5362.95,Cash,Small Business
+ORD-10374,2025-06-24,CUST-1083,Customer 287,Female,40,Ahmedabad,Gujarat,Electronics,Mobiles,Smartphone Z,3,18000,0.1,49478.66,8804.98,Credit Card,Small Business
+ORD-10375,2025-09-13,CUST-1043,Customer 123,Female,34,Bengaluru,Karnataka,Appliances,Kitchen,Mixer Grinder,3,4200,0.1,11675.63,2759.19,Cash,Consumer
+ORD-10376,2025-04-08,CUST-1088,Customer 123,Male,24,Kolkata,West Bengal,Electronics,Accessories,USB Hub,6,1800,0.05,9489.08,2470.39,Cash,Consumer
+ORD-10377,2025-07-08,CUST-1251,Customer 226,Female,27,Hyderabad,Telangana,Electronics,Mobiles,Smartphone X,5,28000,0.15,121064.17,27427.7,Credit Card,Consumer
+ORD-10378,2025-08-17,CUST-1128,Customer 225,Male,32,Delhi,Delhi,Electronics,Accessories,Keyboard,4,3200,0.05,11434.24,4110.81,Cash,Consumer
+ORD-10379,2025-04-13,CUST-1023,Customer 77,Female,36,Delhi,Delhi,Electronics,Mobiles,Smartphone X,3,28000,0.05,81081.27,25988.73,Cash,Consumer
+ORD-10380,2025-07-26,CUST-1138,Customer 235,Female,48,Kolkata,West Bengal,Furniture,Chairs,Office Chair,6,8500,0.2,39432.84,6377.4,Net Banking,Consumer
+ORD-10381,2025-03-02,CUST-1126,Customer 142,Female,46,Kolkata,West Bengal,Furniture,Chairs,Ergonomic Chair,4,12500,0.05,46352.47,6909.28,Cash,Small Business
+ORD-10382,2025-12-04,CUST-1145,Customer 74,Male,33,Nagpur,Maharashtra,Furniture,Tables,Study Table,5,7500,0.15,32654.94,11813.61,Credit Card,Consumer
+ORD-10383,2025-02-18,CUST-1049,Customer 181,Female,18,Nagpur,Maharashtra,Office Supplies,Stationery,Notebook Pack,3,450,0.1,1275.51,396.22,Cash,Corporate
+ORD-10384,2025-10-14,CUST-1112,Customer 30,Female,18,Hyderabad,Telangana,Furniture,Chairs,Visitor Chair,5,4500,0.15,19503.03,4334.76,Net Banking,Corporate
+ORD-10385,2025-12-23,CUST-1212,Customer 197,Male,50,Pune,Maharashtra,Electronics,Laptops,Laptop Air,2,52000,0.05,96411.51,24653.39,Debit Card,Corporate
+ORD-10386,2025-09-22,CUST-1127,Customer 235,Male,33,Hyderabad,Telangana,Office Supplies,Stationery,Premium Pens,1,300,0.15,266.68,75.65,Net Banking,Consumer
+ORD-10387,2025-02-27,CUST-1060,Customer 223,Male,28,Delhi,Delhi,Furniture,Tables,Office Desk,5,14500,0.05,69439.21,10027.82,Credit Card,Consumer
+ORD-10388,2025-07-06,CUST-1250,Customer 6,Male,37,Nagpur,Maharashtra,Office Supplies,Stationery,Notebook Pack,5,450,0.0,2263.07,737.09,Cash,Consumer
+ORD-10389,2025-04-13,CUST-1074,Customer 280,Male,18,Delhi,Delhi,Appliances,Home,Room Heater,3,3200,0.1,9234.34,3164.47,Cash,Corporate
+ORD-10390,2025-02-24,CUST-1070,Customer 97,Female,18,Kolkata,West Bengal,Appliances,Home,Air Purifier,7,14500,0.05,90668.32,18930.51,Net Banking,Consumer
+ORD-10391,2025-03-03,CUST-1234,Customer 242,Female,20,Hyderabad,Telangana,Appliances,Kitchen,Mixer Grinder,3,4200,0.1,12078.83,2408.11,Cash,Corporate
+ORD-10392,2025-06-10,CUST-1014,Customer 94,Male,22,Madurai,Tamil Nadu,Office Supplies,Stationery,Marker Set,6,550,0.0,3121.41,1160.48,Net Banking,Corporate
+ORD-10393,2025-04-18,CUST-1141,Customer 16,Male,44,Surat,Gujarat,Electronics,Mobiles,Smartphone Z,2,18000,0.2,31012.6,10079.65,Credit Card,Consumer
+ORD-10394,2025-06-05,CUST-1169,Customer 173,Male,48,Thiruvananthapuram,Kerala,Electronics,Laptops,Laptop Pro,3,65000,0.15,160674.9,26600.05,UPI,Small Business
+ORD-10395,2025-05-17,CUST-1221,Customer 235,Male,53,Nagpur,Maharashtra,Electronics,Mobiles,Smartphone X,6,28000,0.05,158900.75,51133.38,Cash,Corporate
+ORD-10396,2025-07-04,CUST-1055,Customer 289,Male,32,Hyderabad,Telangana,Appliances,Kitchen,Mixer Grinder,4,4200,0.1,15493.85,5712.49,UPI,Small Business
+ORD-10397,2025-06-25,CUST-1179,Customer 253,Female,33,Surat,Gujarat,Furniture,Tables,Office Desk,7,14500,0.2,75912.81,12526.85,Credit Card,Corporate
+ORD-10398,2025-10-12,CUST-1179,Customer 290,Male,27,Pune,Maharashtra,Office Supplies,Stationery,Marker Set,5,550,0.0,2844.55,506.53,UPI,Consumer
+ORD-10399,2025-08-24,CUST-1040,Customer 288,Male,18,Ahmedabad,Gujarat,Electronics,Mobiles,Smartphone Z,3,18000,0.15,45784.06,16880.36,Credit Card,Corporate
+ORD-10400,2025-09-14,CUST-1049,Customer 53,Male,36,Delhi,Delhi,Appliances,Kitchen,Mixer Grinder,7,4200,0.1,26352.81,7202.17,Credit Card,Corporate
+ORD-10401,2025-10-04,CUST-1063,Customer 18,Male,35,Kochi,Kerala,Office Supplies,Stationery,Notebook Pack,2,450,0.1,774.23,290.13,Debit Card,Small Business
+ORD-10402,2025-10-26,CUST-1235,Customer 11,Male,32,Mysuru,Karnataka,Furniture,Chairs,Visitor Chair,3,4500,0.05,13647.18,1937.46,Cash,Corporate
+ORD-10403,2025-11-24,CUST-1063,Customer 157,Female,34,Delhi,Delhi,Appliances,Home,Vacuum Cleaner,7,8500,0.05,55848.22,9759.68,Net Banking,Corporate
+ORD-10404,2025-04-10,CUST-1243,Customer 165,Male,29,Coimbatore,Tamil Nadu,Furniture,Tables,Study Table,2,7500,0.1,14319.09,4307.3,UPI,Consumer
+ORD-10405,2025-09-03,CUST-1206,Customer 273,Female,18,Delhi,Delhi,Furniture,Chairs,Visitor Chair,2,4500,0.0,8592.27,3248.87,UPI,Corporate
+ORD-10406,2025-11-05,CUST-1178,Customer 125,Female,43,Mysuru,Karnataka,Electronics,Laptops,Business Laptop,7,58000,0.1,375570.94,73638.51,Net Banking,Consumer
+ORD-10407,2025-08-30,CUST-1267,Customer 230,Male,61,Ahmedabad,Gujarat,Electronics,Laptops,Laptop Pro,1,65000,0.1,54246.94,8227.92,Cash,Small Business
+ORD-10408,2025-06-28,CUST-1042,Customer 81,Female,31,Mysuru,Karnataka,Electronics,Accessories,Wireless Mouse,4,1200,0.1,4321.08,1447.24,Net Banking,Consumer
+ORD-10409,2025-04-10,CUST-1155,Customer 245,Female,39,Nagpur,Maharashtra,Electronics,Laptops,Laptop Pro,3,65000,0.0,204558.71,54073.33,Cash,Consumer
+ORD-10410,2025-09-06,CUST-1134,Customer 215,Male,27,Nagpur,Maharashtra,Furniture,Chairs,Visitor Chair,7,4500,0.05,30921.67,9704.33,Cash,Consumer
+ORD-10411,2025-04-24,CUST-1241,Customer 228,Male,44,Delhi,Delhi,Office Supplies,Stationery,Marker Set,3,550,0.15,1482.26,307.57,UPI,Consumer
+ORD-10412,2025-06-27,CUST-1225,Customer 179,Male,18,Delhi,Delhi,Electronics,Laptops,Laptop Air,6,52000,0.1,276787.58,65289.93,Credit Card,Small Business
+ORD-10413,2025-05-03,CUST-1058,Customer 125,Male,41,Kolkata,West Bengal,Electronics,Laptops,Laptop Pro,6,65000,0.1,326989.33,76468.89,Credit Card,Small Business
+ORD-10414,2025-05-21,CUST-1011,Customer 100,Female,55,Kolkata,West Bengal,Appliances,Home,Room Heater,4,3200,0.1,10760.93,3169.56,UPI,Consumer
+ORD-10415,2025-09-08,CUST-1095,Customer 119,Female,31,Mysuru,Karnataka,Appliances,Home,Vacuum Cleaner,7,8500,0.1,50279.06,14462.33,Net Banking,Consumer
+ORD-10416,2025-11-05,CUST-1141,Customer 208,Male,35,Thiruvananthapuram,Kerala,Electronics,Laptops,Laptop Pro,3,65000,0.15,167107.75,29630.92,Credit Card,Consumer
+ORD-10417,2025-11-23,CUST-1156,Customer 118,Male,30,Delhi,Delhi,Office Supplies,Paper,Premium Paper,3,850,0.05,2609.91,962.92,Debit Card,Corporate
+ORD-10418,2025-09-30,CUST-1115,Customer 198,Female,37,Delhi,Delhi,Furniture,Tables,Office Desk,5,14500,0.05,74307.62,13015.04,Debit Card,Small Business
+ORD-10419,2025-09-07,CUST-1125,Customer 204,Female,38,Kolkata,West Bengal,Office Supplies,Paper,Photo Paper,1,500,0.05,506.85,121.01,Credit Card,Consumer
+ORD-10420,2025-10-13,CUST-1222,Customer 273,Male,45,Kolkata,West Bengal,Electronics,Laptops,Laptop Air,3,52000,0.05,155909.2,40050.18,Credit Card,Consumer
+ORD-10421,2025-02-05,CUST-1280,Customer 166,Female,18,Chennai,Tamil Nadu,Furniture,Tables,Office Desk,1,14500,0.15,11640.85,2363.89,UPI,Small Business
+ORD-10422,2025-08-02,CUST-1042,Customer 155,Male,42,Surat,Gujarat,Appliances,Kitchen,Air Fryer,2,6500,0.0,12843.75,2974.19,Credit Card,Corporate
+ORD-10423,2025-02-12,CUST-1001,Customer 25,Female,21,Delhi,Delhi,Appliances,Kitchen,Mixer Grinder,7,4200,0.2,24337.81,4621.97,Net Banking,Consumer
+ORD-10424,2025-11-06,CUST-1226,Customer 262,Male,40,Nagpur,Maharashtra,Furniture,Tables,Conference Table,4,28000,0.1,99863.42,35133.59,UPI,Consumer
+ORD-10425,2025-04-04,CUST-1007,Customer 101,Male,22,Chennai,Tamil Nadu,Appliances,Kitchen,Air Fryer,5,6500,0.05,30051.02,7563.0,Net Banking,Consumer
+ORD-10426,2025-04-17,CUST-1237,Customer 102,Male,28,Delhi,Delhi,Furniture,Chairs,Visitor Chair,7,4500,0.2,23818.09,5418.42,Net Banking,Corporate
+ORD-10427,2025-11-25,CUST-1290,Customer 143,Male,52,Chennai,Tamil Nadu,Office Supplies,Stationery,Premium Pens,5,300,0.0,1453.51,480.17,UPI,Consumer
+ORD-10428,2025-05-15,CUST-1298,Customer 44,Female,49,Hyderabad,Telangana,Office Supplies,Paper,A4 Paper Box,7,650,0.1,4304.59,800.76,Credit Card,Consumer
+ORD-10429,2025-01-31,CUST-1150,Customer 126,Male,18,Delhi,Delhi,Appliances,Home,Room Heater,6,3200,0.1,18449.94,3701.68,Credit Card,Small Business
+ORD-10430,2025-03-04,CUST-1183,Customer 290,Male,40,Hyderabad,Telangana,Furniture,Chairs,Office Chair,2,8500,0.15,15132.14,3463.9,UPI,Small Business
+ORD-10431,2025-05-31,CUST-1044,Customer 189,Female,18,Hyderabad,Telangana,Furniture,Tables,Conference Table,7,28000,0.2,166522.32,56316.84,Debit Card,Consumer
+ORD-10432,2025-04-03,CUST-1217,Customer 257,Male,42,Hyderabad,Telangana,Electronics,Mobiles,Smartphone Y,6,22000,0.1,126277.93,32246.17,Cash,Small Business
+ORD-10433,2025-06-20,CUST-1156,Customer 151,Male,35,Pune,Maharashtra,Furniture,Tables,Conference Table,2,28000,0.0,55989.19,9729.85,Net Banking,Consumer
+ORD-10434,2025-03-21,CUST-1158,Customer 8,Other,41,Kochi,Kerala,Office Supplies,Stationery,Notebook Pack,5,450,0.1,2044.33,639.62,Cash,Consumer
+ORD-10435,2025-07-26,CUST-1183,Customer 55,Male,56,Thiruvananthapuram,Kerala,Electronics,Mobiles,Smartphone Z,4,18000,0.05,64008.1,11298.64,Cash,Consumer
+ORD-10436,2025-10-29,CUST-1278,Customer 164,Male,50,Surat,Gujarat,Electronics,Accessories,Keyboard,2,3200,0.05,5932.58,1823.08,Credit Card,Consumer
+ORD-10437,2025-05-13,CUST-1249,Customer 7,Female,43,Kochi,Kerala,Appliances,Kitchen,Electric Kettle,7,2200,0.05,14304.42,3091.57,Debit Card,Small Business
+ORD-10438,2025-04-08,CUST-1249,Customer 294,Male,32,Mumbai,Maharashtra,Electronics,Mobiles,Smartphone Y,7,22000,0.15,127890.06,45661.54,Credit Card,Corporate
+ORD-10439,2025-02-28,CUST-1206,Customer 171,Male,34,Mysuru,Karnataka,Office Supplies,Stationery,Premium Pens,2,300,0.05,594.13,117.58,UPI,Small Business
+ORD-10440,2025-12-01,CUST-1090,Customer 176,Male,33,Delhi,Delhi,Electronics,Accessories,Keyboard,5,3200,0.05,15751.64,2936.8,Net Banking,Corporate
+ORD-10441,2025-02-21,CUST-1061,Customer 178,Female,32,Tiruppur,Tamil Nadu,Electronics,Accessories,USB Hub,7,1800,0.1,11992.16,3287.26,Debit Card,Corporate
+ORD-10442,2025-10-13,CUST-1135,Customer 152,Male,48,Thiruvananthapuram,Kerala,Electronics,Accessories,USB Hub,5,1800,0.15,7724.83,2116.25,Credit Card,Corporate
+ORD-10443,2025-12-24,CUST-1119,Customer 124,Other,26,Thiruvananthapuram,Kerala,Electronics,Mobiles,Smartphone Y,3,22000,0.0,67950.19,25814.98,Credit Card,Corporate
+ORD-10444,2025-01-07,CUST-1183,Customer 33,Female,34,Kolkata,West Bengal,Appliances,Home,Vacuum Cleaner,2,8500,0.1,16501.56,5116.87,Cash,Small Business
+ORD-10445,2025-09-12,CUST-1251,Customer 296,Male,32,Ahmedabad,Gujarat,Office Supplies,Stationery,Notebook Pack,5,450,0.15,1807.61,419.24,Net Banking,Consumer
+ORD-10446,2025-01-15,CUST-1085,Customer 282,Female,37,Ahmedabad,Gujarat,Office Supplies,Stationery,Premium Pens,6,300,0.15,1444.75,431.16,Cash,Corporate
+ORD-10447,2025-01-14,CUST-1250,Customer 112,Female,42,Thiruvananthapuram,Kerala,Appliances,Home,Room Heater,6,3200,0.2,15664.41,3901.11,Cash,Consumer
+ORD-10448,2025-12-03,CUST-1173,Customer 120,Female,49,Thiruvananthapuram,Kerala,Appliances,Kitchen,Air Fryer,2,6500,0.2,10220.4,3660.16,Net Banking,Corporate
+ORD-10449,2025-05-04,CUST-1022,Customer 256,Female,44,Thiruvananthapuram,Kerala,Furniture,Chairs,Visitor Chair,7,4500,0.1,26244.16,8985.29,Debit Card,Small Business
+ORD-10450,2025-07-07,CUST-1071,Customer 119,Female,38,Kolkata,West Bengal,Office Supplies,Stationery,Marker Set,4,550,0.0,2324.59,594.6,UPI,Consumer
+ORD-10451,2025-04-24,CUST-1266,Customer 166,Female,39,Hyderabad,Telangana,Office Supplies,Stationery,Premium Pens,6,300,0.05,1610.31,341.58,Debit Card,Consumer
+ORD-10452,2025-07-31,CUST-1271,Customer 1,Male,49,Madurai,Tamil Nadu,Electronics,Accessories,Keyboard,5,3200,0.15,14550.21,2812.04,Cash,Small Business
+ORD-10453,2025-04-09,CUST-1272,Customer 84,Female,25,Bengaluru,Karnataka,Appliances,Kitchen,Electric Kettle,6,2200,0.1,10979.81,3866.72,Cash,Consumer
+ORD-10454,2025-11-04,CUST-1282,Customer 50,Male,25,Chennai,Tamil Nadu,Appliances,Home,Vacuum Cleaner,6,8500,0.0,51504.59,16022.43,Cash,Small Business
+ORD-10455,2025-07-19,CUST-1074,Customer 291,Female,43,Delhi,Delhi,Furniture,Chairs,Ergonomic Chair,3,12500,0.05,38209.51,13716.9,UPI,Corporate
+ORD-10456,2025-01-10,CUST-1229,Customer 209,Male,39,Kochi,Kerala,Furniture,Chairs,Office Chair,2,8500,0.1,14531.87,4085.0,UPI,Corporate
+ORD-10457,2025-08-11,CUST-1056,Customer 130,Male,18,Kolkata,West Bengal,Electronics,Mobiles,Smartphone X,5,28000,0.0,135934.13,33933.4,Credit Card,Consumer
+ORD-10458,2025-08-26,CUST-1073,Customer 106,Female,39,Tiruppur,Tamil Nadu,Electronics,Laptops,Business Laptop,1,58000,0.0,55183.07,16334.18,Credit Card,Consumer
+ORD-10459,2025-01-21,CUST-1089,customer 12,Male,37,Delhi,Delhi,Furniture,Chairs,Office Chair,1,8500,0.0,8293.1,2032.01,Debit Card,Small Business
+ORD-10460,2025-01-24,CUST-1044,Customer 31,Male,30,Delhi,Delhi,Electronics,Accessories,Keyboard,3,3200,0.05,9621.73,1500.37,Credit Card,Small Business
+ORD-10461,2025-10-12,CUST-1019,Customer 10,Male,18,Thiruvananthapuram,Kerala,Office Supplies,Paper,Photo Paper,3,500,0.05,1327.48,187.57,UPI,Consumer
+ORD-10462,2025-08-20,CUST-1266,Customer 253,Female,50,Mysuru,Karnataka,Office Supplies,Paper,Photo Paper,6,500,0.0,2892.77,471.82,Cash,Corporate
+ORD-10463,2025-12-15,CUST-1198,Customer 162,Male,37,Kolkata,West Bengal,Appliances,Kitchen,Mixer Grinder,2,4200,0.1,7254.55,1093.38,Credit Card,Small Business
+ORD-10464,2025-04-14,CUST-1183,Customer 76,Female,40,Delhi,Delhi,Electronics,Accessories,Keyboard,4,3200,0.1,12149.3,2852.84,Credit Card,Corporate
+ORD-10465,2025-06-22,CUST-1182,Customer 148,Female,31,Pune,Maharashtra,Electronics,Mobiles,Smartphone Y,5,22000,0.0,115789.48,23637.67,Cash,Consumer
+ORD-10466,2025-08-09,CUST-1171,Customer 85,Male,37,Kochi,Kerala,Electronics,Laptops,Business Laptop,3,58000,0.1,151587.17,43530.35,Net Banking,Consumer
+ORD-10467,2025-07-16,CUST-1140,Customer 258,Male,27,Kolkata,West Bengal,Furniture,Tables,Study Table,4,7500,0.1,26114.7,9146.96,Debit Card,Consumer
+ORD-10468,2025-12-17,CUST-1185,Customer 298,Female,32,Kolkata,West Bengal,Furniture,Tables,Conference Table,5,28000,0.05,132446.68,28863.48,Cash,Small Business
+ORD-10469,2025-07-09,CUST-1204,Customer 70,Male,35,Nagpur,Maharashtra,Furniture,Tables,Study Table,1,7500,0.15,6708.95,1789.5,Net Banking,Consumer
+ORD-10470,2025-03-31,CUST-1009,Customer 18,Female,39,Bengaluru,Karnataka,Electronics,Accessories,USB Hub,4,1800,0.05,6590.39,2447.53,UPI,Consumer
+ORD-10471,2025-03-05,CUST-1107,Customer 88,Female,51,Delhi,Delhi,Electronics,Laptops,Laptop Pro,2,65000,0.2,99421.29,25892.68,Cash,Consumer
+ORD-10472,2025-03-24,CUST-1267,Customer 293,Male,46,Delhi,Delhi,Office Supplies,Paper,Photo Paper,6,500,0.0,2804.41,585.4,Net Banking,Small Business
+ORD-10473,2025-07-31,CUST-1288,Customer 49,Other,30,Delhi,Delhi,Office Supplies,Paper,A4 Paper Box,7,650,0.1,3774.21,1142.62,Net Banking,Small Business
+ORD-10474,2025-11-22,CUST-1237,Customer 119,Male,28,Bengaluru,Karnataka,Office Supplies,Paper,A4 Paper Box,6,650,0.15,3218.61,909.4,Credit Card,Consumer
+ORD-10475,2025-06-09,CUST-1259,Customer 36,Male,38,Nagpur,Maharashtra,Office Supplies,Stationery,Notebook Pack,3,450,0.15,1128.06,373.87,Debit Card,Small Business
+ORD-10476,2025-09-22,CUST-1289,Customer 300,Male,30,Ahmedabad,Gujarat,Office Supplies,Paper,A4 Paper Box,4,650,0.1,2407.02,872.15,Cash,Consumer
+ORD-10477,2025-06-05,CUST-1169,Customer 134,Male,49,Mumbai,Maharashtra,Electronics,Laptops,Laptop Air,2,52000,0.05,98257.84,32191.87,UPI,Corporate
+ORD-10478,2025-04-17,CUST-1285,Customer 261,Male,35,Bengaluru,Karnataka,Furniture,Chairs,Ergonomic Chair,3,12500,0.1,35285.49,5347.67,Net Banking,Consumer
+ORD-10479,2025-04-27,CUST-1002,Customer 33,Female,51,Coimbatore,Tamil Nadu,Electronics,Laptops,Laptop Air,2,52000,0.05,101345.37,23314.71,Credit Card,Corporate
+ORD-10480,2025-01-03,CUST-1248,Customer 97,Male,43,Kochi,Kerala,Appliances,Kitchen,Electric Kettle,2,2200,0.05,4311.03,1143.24,Credit Card,Small Business
+ORD-10481,2025-04-10,CUST-1243,Customer 24,Male,33,Delhi,Delhi,Appliances,Kitchen,Mixer Grinder,5,4200,0.1,20294.86,3100.29,UPI,Corporate
+ORD-10482,2025-05-31,CUST-1159,Customer 49,Male,32,Bengaluru,Karnataka,Furniture,Chairs,Office Chair,1,8500,0.0,8940.74,3189.75,UPI,Consumer
+ORD-10483,2025-08-08,CUST-1069,Customer 3,Female,32,Hyderabad,Telangana,Furniture,Chairs,Visitor Chair,5,4500,0.1,21236.26,6252.43,Cash,Small Business
+ORD-10484,2025-10-13,CUST-1249,Customer 297,Male,40,Delhi,Delhi,Electronics,Accessories,Wireless Mouse,5,1200,0.1,5041.82,1721.84,Credit Card,Consumer
+ORD-10485,2025-05-03,CUST-1052,Customer 225,Female,34,Ahmedabad,Gujarat,Furniture,Tables,Conference Table,4,28000,0.05,106051.17,24202.18,Net Banking,Small Business
+ORD-10486,2025-01-24,CUST-1174,Customer 40,Male,31,Pune,Maharashtra,Appliances,Home,Air Purifier,1,14500,0.15,11869.05,2128.72,Net Banking,Small Business
+ORD-10487,2025-09-22,CUST-1062,Customer 91,Male,43,Hyderabad,Telangana,Electronics,Laptops,Business Laptop,4,58000,0.1,195690.32,41036.74,Credit Card,Consumer
+ORD-10488,2025-06-09,CUST-1134,Customer 14,Male,33,Ahmedabad,Gujarat,Office Supplies,Paper,Premium Paper,1,850,0.05,782.23,198.89,Net Banking,Consumer
+ORD-10489,2025-10-07,CUST-1265,Customer 80,Female,23,Delhi,Delhi,Electronics,Accessories,Keyboard,6,3200,0.1,16600.37,3037.54,Credit Card,Corporate
+ORD-10490,2025-07-30,CUST-1276,Customer 118,Male,42,Delhi,Delhi,Furniture,Tables,Conference Table,1,28000,0.1,23668.3,5620.23,UPI,Consumer
+ORD-10491,2025-11-30,CUST-1275,Customer 176,Male,21,Nagpur,Maharashtra,Office Supplies,Paper,A4 Paper Box,5,650,0.0,3174.27,515.56,Cash,Corporate
+ORD-10492,2025-05-17,CUST-1123,Customer 68,Male,37,Kolkata,West Bengal,Appliances,Home,Air Purifier,4,14500,0.1,54010.03,9799.27,Net Banking,Consumer
+ORD-10493,2025-01-01,CUST-1007,Customer 223,Male,51,Kolkata,West Bengal,Electronics,Laptops,Laptop Air,5,52000,0.05,241644.94,55156.01,UPI,Small Business
+ORD-10494,2025-11-10,CUST-1281,Customer 288,Other,38,Kolkata,West Bengal,Furniture,Chairs,Visitor Chair,5,4500,0.15,18385.5,4872.16,Net Banking,Consumer
+ORD-10495,2025-11-19,CUST-1069,Customer 142,Male,35,Madurai,Tamil Nadu,Electronics,Laptops,Laptop Pro,5,65000,0.1,300591.99,105210.87,Net Banking,Corporate
+ORD-10496,2025-11-07,CUST-1159,Customer 209,Male,26,Hyderabad,Telangana,Office Supplies,Stationery,Notebook Pack,2,450,0.1,814.76,123.46,Cash,Consumer
+ORD-10497,2025-04-30,CUST-1152,Customer 217,Female,31,Delhi,Delhi,Office Supplies,Stationery,Premium Pens,4,300,0.1,1068.37,353.63,Net Banking,Consumer
+ORD-10498,2025-05-27,CUST-1238,Customer 235,Male,18,Hyderabad,Telangana,Electronics,Accessories,Keyboard,4,3200,0.2,10281.9,2952.27,Cash,Corporate
+ORD-10499,2025-01-10,CUST-1164,Customer 54,Male,44,Kolkata,West Bengal,Appliances,Home,Room Heater,4,3200,0.1,10803.66,3050.95,Net Banking,Small Business
+ORD-10500,2025-10-07,CUST-1068,Customer 272,Female,28,Tiruppur,Tamil Nadu,Office Supplies,Paper,A4 Paper Box,5,650,0.05,2970.85,666.29,Net Banking,Small Business
+ORD-10501,2025-06-25,CUST-1180,Customer 283,Male,27,Kolkata,West Bengal,Appliances,Home,Vacuum Cleaner,3,8500,0.05,25519.5,4710.01,UPI,Consumer
+ORD-10502,2025-01-25,CUST-1033,Customer 154,Other,25,,Tamil Nadu,Electronics,Accessories,Keyboard,3,3200,0.15,8144.91,1302.65,Credit Card,Consumer
+ORD-10503,2025-09-24,CUST-1157,Customer 251,Male,49,Hyderabad,Telangana,Office Supplies,Stationery,Notebook Pack,6,450,0.1,2324.84,703.83,Debit Card,Consumer
+ORD-10504,2025-02-27,CUST-1102,Customer 275,Male,33,Kolkata,West Bengal,Furniture,Chairs,Visitor Chair,5,4500,0.0,20867.34,3716.41,Debit Card,Consumer
+ORD-10505,2025-03-14,CUST-1230,Customer 74,Female,42,Bengaluru,Karnataka,Electronics,Mobiles,Smartphone Z,5,18000,0.05,85532.32,30408.48,Net Banking,Corporate
+ORD-10506,2025-10-20,CUST-1103,Customer 248,Male,30,Thiruvananthapuram,Kerala,Furniture,Chairs,Ergonomic Chair,1,12500,0.2,10342.31,3054.17,UPI,Corporate
+ORD-10507,2025-07-13,CUST-1070,Customer 16,Male,40,Mumbai,Maharashtra,Appliances,Kitchen,Electric Kettle,1,2200,0.0,2193.55,800.31,Credit Card,Consumer
+ORD-10508,2025-04-15,CUST-1151,Customer 121,Female,34,Hyderabad,Telangana,Furniture,Tables,Conference Table,3,28000,0.15,67547.57,11477.55,Net Banking,Corporate
+ORD-10509,2025-01-24,CUST-1239,Customer 246,Female,31,Hyderabad,Telangana,Office Supplies,Paper,A4 Paper Box,6,650,0.1,3539.26,1173.27,UPI,Consumer
+ORD-10510,2025-10-20,CUST-1231,Customer 120,Male,33,Nagpur,Maharashtra,Electronics,Accessories,Wireless Mouse,1,1200,0.1,1147.23,331.76,Credit Card,Consumer
+ORD-10511,2025-05-10,CUST-1136,Customer 98,Female,37,Delhi,Delhi,Electronics,Mobiles,Smartphone Z,1,18000,0.1,16653.5,4165.42,UPI,Consumer
+ORD-10512,2025-05-22,CUST-1218,Customer 276,Female,31,Mysuru,Karnataka,Office Supplies,Paper,Premium Paper,5,850,0.0,4144.14,608.98,Net Banking,Consumer
+ORD-10513,2025-12-27,CUST-1240,Customer 99,Female,40,Delhi,Delhi,Electronics,Laptops,Laptop Pro,4,65000,0.1,249452.7,46002.6,Net Banking,Consumer
+ORD-10514,2025-06-18,CUST-1281,Customer 192,Male,33,Bengaluru,Karnataka,Electronics,Accessories,USB Hub,2,1800,0.1,3354.26,1095.32,Net Banking,Consumer
+ORD-10515,2025-03-04,CUST-1058,Customer 241,Male,53,Ahmedabad,Gujarat,Appliances,Kitchen,Electric Kettle,4,2200,0.2,7433.11,1175.31,Cash,Small Business
+ORD-10516,2025-11-23,CUST-1045,Customer 228,Female,23,Tiruppur,Tamil Nadu,Office Supplies,Stationery,Marker Set,4,550,0.0,2351.46,765.09,Net Banking,Small Business
+ORD-10517,2025-08-18,CUST-1041,Customer 223,Female,34,Kolkata,West Bengal,Furniture,Tables,Conference Table,7,28000,0.1,168097.57,53751.16,Net Banking,Corporate
+ORD-10518,2025-10-16,CUST-1001,Customer 279,Female,44,Madurai,Tamil Nadu,Office Supplies,Stationery,Notebook Pack,6,450,0.15,2232.85,813.12,Net Banking,Consumer
+ORD-10519,2025-12-30,CUST-1205,Customer 64,Female,25,,Maharashtra,Furniture,Tables,Office Desk,4,14500,0.15,45721.35,9204.51,Credit Card,Consumer
+ORD-10520,2025-10-13,CUST-1204,customer 74,Female,24,Hyderabad,Telangana,Appliances,Kitchen,Electric Kettle,4,2200,0.1,8137.36,2691.34,Cash,Small Business
+ORD-10521,2025-03-04,CUST-1022,Customer 238,Male,40,Ahmedabad,Gujarat,Electronics,Laptops,Laptop Pro,3,65000,0.0,180611.52,50526.62,Credit Card,Consumer
+ORD-10522,2025-01-04,CUST-1229,Customer 257,Female,18,Hyderabad,Telangana,Electronics,Accessories,Wireless Mouse,2,1200,0.05,2137.21,755.33,Net Banking,Corporate
+ORD-10523,2025-04-16,CUST-1286,Customer 21,Male,25,Hyderabad,Telangana,Electronics,Laptops,Laptop Air,5,52000,0.05,253353.52,85888.19,Cash,Consumer
+ORD-10524,2025-02-17,CUST-1235,Customer 293,Male,29,Bengaluru,Karnataka,Appliances,Home,Room Heater,3,3200,0.1,8398.28,3124.89,Credit Card,Small Business
+ORD-10525,2025-05-16,CUST-1051,Customer 183,Male,31,Chennai,Tamil Nadu,Furniture,Chairs,Ergonomic Chair,3,12500,0.15,34160.03,8492.74,Net Banking,Corporate
+ORD-10526,2025-01-16,CUST-1105,Customer 127,Male,35,Hyderabad,Telangana,Office Supplies,Paper,A4 Paper Box,2,650,0.0,1342.84,501.87,Credit Card,Consumer
+ORD-10527,2025-12-15,CUST-1012,Customer 238,Female,41,Kochi,Kerala,Furniture,Tables,Study Table,5,7500,0.05,36386.12,12081.8,Net Banking,Consumer
+ORD-10528,2025-12-18,CUST-1281,Customer 51,Male,28,Ahmedabad,Gujarat,Office Supplies,Stationery,Premium Pens,6,300,0.15,1477.07,318.57,Debit Card,Consumer
+ORD-10529,2025-05-30,CUST-1051,Customer 18,Female,28,Delhi,Delhi,Furniture,Tables,Study Table,6,7500,0.1,38603.29,11839.0,UPI,Corporate
+ORD-10530,2025-07-06,CUST-1101,Customer 252,Male,27,Surat,Gujarat,Furniture,Chairs,Visitor Chair,3,4500,0.05,12122.34,1734.64,UPI,Corporate
+ORD-10531,2025-12-16,CUST-1075,Customer 281,Female,31,Delhi,Delhi,Furniture,Tables,Conference Table,2,28000,0.1,46594.33,15889.54,Credit Card,Consumer
+ORD-10532,2025-11-29,CUST-1177,Customer 231,Female,36,Tiruppur,Tamil Nadu,Electronics,Accessories,Wireless Mouse,3,1200,0.05,3161.41,991.49,Debit Card,Consumer
+ORD-10533,2025-07-03,CUST-1158,Customer 55,Male,30,Bengaluru,Karnataka,Furniture,Tables,Office Desk,3,14500,0.05,41208.99,10322.11,Credit Card,Small Business
+ORD-10534,2025-10-11,CUST-1075,Customer 276,Male,42,Surat,Gujarat,Electronics,Accessories,Wireless Mouse,6,1200,0.15,6335.66,2265.84,Cash,Corporate
+ORD-10535,2025-03-30,CUST-1271,Customer 79,Female,18,Kochi,Kerala,Appliances,Kitchen,Mixer Grinder,4,4200,0.05,16117.97,2744.01,Credit Card,Corporate
+ORD-10536,2025-11-26,CUST-1131,Customer 126,Female,21,Hyderabad,Telangana,Appliances,Kitchen,Air Fryer,4,6500,0.05,24191.05,9122.86,Cash,Corporate
+ORD-10537,2025-09-27,CUST-1010,Customer 186,Female,18,Nagpur,Maharashtra,Appliances,Kitchen,Electric Kettle,7,2200,0.1,13693.82,3594.52,Debit Card,Consumer
+ORD-10538,2025-01-01,CUST-1235,Customer 46,Female,33,Mysuru,Karnataka,Office Supplies,Paper,Premium Paper,4,850,0.05,3371.76,791.85,Cash,Corporate
+ORD-10539,2025-02-01,CUST-1109,Customer 130,Female,18,Kochi,Kerala,Electronics,Laptops,Laptop Pro,5,65000,0.1,293085.97,100115.77,UPI,Corporate
+ORD-10540,2025-02-14,CUST-1224,Customer 185,Male,31,Madurai,Tamil Nadu,Office Supplies,Paper,A4 Paper Box,6,650,0.05,3730.06,862.38,Debit Card,Corporate
+ORD-10541,2025-02-04,CUST-1240,Customer 34,Male,35,Thiruvananthapuram,Kerala,Furniture,Chairs,Ergonomic Chair,1,12500,0.0,12331.76,3792.88,Net Banking,Consumer
+ORD-10542,2025-07-10,CUST-1249,Customer 37,Male,37,Mysuru,Karnataka,Electronics,Mobiles,Smartphone X,3,28000,0.05,81624.91,22064.57,Credit Card,Consumer
+ORD-10543,2025-01-21,CUST-1109,Customer 234,Male,18,Kolkata,West Bengal,Electronics,Accessories,Wireless Mouse,1,1200,0.1,1041.41,392.83,Cash,Small Business
+ORD-10544,2025-12-24,CUST-1090,Customer 60,Female,40,Ahmedabad,Gujarat,Furniture,Chairs,Ergonomic Chair,1,12500,0.05,12626.59,4109.45,UPI,Consumer
+ORD-10545,2025-03-05,CUST-1254,Customer 207,Female,28,Kolkata,West Bengal,Office Supplies,Stationery,Premium Pens,3,300,0.0,841.69,246.52,Credit Card,Consumer
+ORD-10546,2025-01-05,CUST-1152,Customer 268,Female,31,Tiruppur,Tamil Nadu,Electronics,Mobiles,Smartphone Z,3,18000,0.15,43351.04,12483.11,Net Banking,Consumer
+ORD-10547,2025-07-17,CUST-1246,Customer 60,Male,36,Delhi,Delhi,Furniture,Tables,Study Table,7,7500,0.05,49003.2,14986.17,Credit Card,Corporate
+ORD-10548,2025-05-22,CUST-1287,Customer 75,Female,27,Ahmedabad,Gujarat,Office Supplies,Paper,Premium Paper,2,850,0.1,1424.94,508.63,UPI,Small Business
+ORD-10549,2025-07-04,CUST-1280,Customer 299,Male,33,Coimbatore,Tamil Nadu,Furniture,Tables,Office Desk,3,14500,0.0,45652.77,7256.27,Debit Card,Consumer
+ORD-10550,2025-01-31,CUST-1093,Customer 281,Female,31,Ahmedabad,Gujarat,Electronics,Laptops,Laptop Pro,4,65000,0.05,248589.09,91874.97,Debit Card,Small Business
+ORD-10551,2025-02-02,CUST-1148,Customer 273,Male,23,Delhi,Delhi,Appliances,Home,Air Purifier,6,14500,0.05,82030.18,21741.39,UPI,Small Business
+ORD-10552,2025-08-12,CUST-1118,Customer 82,Male,52,Mysuru,Karnataka,Office Supplies,Stationery,Premium Pens,5,300,0.1,1317.64,249.62,Cash,Consumer
+ORD-10553,2025-03-01,CUST-1181,Customer 21,Female,56,Coimbatore,Tamil Nadu,Electronics,Laptops,Business Laptop,4,58000,0.0,241265.12,37839.34,Credit Card,Small Business
+ORD-10554,2025-02-07,CUST-1240,Customer 121,Female,31,Kolkata,West Bengal,Furniture,Chairs,Visitor Chair,4,4500,0.15,15816.33,2472.05,Debit Card,Corporate
+ORD-10555,2025-09-17,CUST-1187,Customer 231,Male,54,Delhi,Delhi,Appliances,Home,Air Purifier,6,14500,0.05,88630.77,19912.53,Net Banking,Corporate
+ORD-10556,2025-11-29,CUST-1147,Customer 274,Female,45,Madurai,Tamil Nadu,Electronics,Laptops,Business Laptop,4,58000,0.0,243345.33,83888.35,Net Banking,Corporate
+ORD-10557,2025-06-21,CUST-1035,Customer 109,Female,18,Ahmedabad,Gujarat,Appliances,Kitchen,Air Fryer,4,6500,0.1,23650.21,7582.18,UPI,Consumer
+ORD-10558,2025-11-28,CUST-1121,Customer 156,Male,38,Mysuru,Karnataka,Appliances,Home,Room Heater,3,3200,0.1,8964.02,2843.2,Debit Card,Corporate
+ORD-10559,2025-12-25,CUST-1123,Customer 121,Female,35,Madurai,Tamil Nadu,Appliances,Home,Air Purifier,3,14500,0.15,34697.62,10421.91,UPI,Corporate
+ORD-10560,2025-12-10,CUST-1211,Customer 298,Male,27,Bengaluru,Karnataka,Electronics,Laptops,Laptop Air,7,52000,0.2,297103.99,100893.07,Net Banking,Corporate
+ORD-10561,2025-01-29,CUST-1055,Customer 60,Female,27,Mysuru,Karnataka,Appliances,Home,Room Heater,5,3200,0.05,16175.42,5168.68,Net Banking,Consumer
+ORD-10562,2025-03-05,CUST-1103,Customer 17,Female,38,Hyderabad,Telangana,Electronics,Accessories,Keyboard,6,3200,0.1,18179.81,2844.25,Credit Card,Consumer
+ORD-10563,2025-08-08,CUST-1130,Customer 222,Female,42,Hyderabad,Telangana,Appliances,Kitchen,Mixer Grinder,4,4200,0.05,16989.16,3244.06,Debit Card,Consumer
+ORD-10564,2025-10-24,CUST-1174,Customer 224,Female,25,Kochi,Kerala,Furniture,Tables,Study Table,5,7500,0.05,33397.76,9479.74,UPI,Corporate
+ORD-10565,2025-08-16,CUST-1148,Customer 59,Female,25,Kochi,Kerala,Office Supplies,Paper,Photo Paper,7,500,0.1,3326.13,1115.54,Debit Card,Consumer
+ORD-10566,2025-07-15,CUST-1043,Customer 11,Female,46,Ahmedabad,Gujarat,Electronics,Mobiles,Smartphone X,6,28000,0.1,147836.11,25045.96,Net Banking,Consumer
+ORD-10567,2025-08-08,CUST-1167,Customer 123,Male,30,Kolkata,West Bengal,Electronics,Accessories,Wireless Mouse,4,1200,0.1,4456.97,1304.7,Cash,Corporate
+ORD-10568,2025-10-27,CUST-1285,Customer 147,Female,47,Hyderabad,Telangana,Appliances,Home,Vacuum Cleaner,4,8500,0.1,30643.56,11476.21,UPI,Small Business
+ORD-10569,2025-01-01,CUST-1069,Customer 249,Female,35,Bengaluru,Karnataka,Appliances,Kitchen,Mixer Grinder,7,4200,0.1,26945.57,7954.85,Debit Card,Consumer
+ORD-10570,2025-03-19,CUST-1117,Customer 23,Female,50,Pune,Maharashtra,Electronics,Mobiles,Smartphone X,3,28000,0.05,78105.37,24747.17,UPI,Corporate
+ORD-10571,2025-11-11,CUST-1121,Customer 183,Male,40,Madurai,Tamil Nadu,Office Supplies,Stationery,Marker Set,6,550,0.1,2795.22,527.26,Cash,Corporate
+ORD-10572,2025-09-19,CUST-1234,Customer 299,Male,41,Kolkata,West Bengal,Furniture,Tables,Conference Table,1,28000,0.1,27071.62,9490.15,Net Banking,Consumer
+ORD-10573,2025-02-27,CUST-1103,Customer 36,Female,41,Pune,Maharashtra,Electronics,Laptops,Business Laptop,6,58000,0.05,329469.8,108536.91,Net Banking,Corporate
+ORD-10574,2025-09-01,CUST-1037,Customer 249,Female,24,Surat,Gujarat,Electronics,Mobiles,Smartphone Z,3,18000,0.0,50172.94,10237.86,Cash,Consumer
+ORD-10575,2025-04-08,CUST-1115,Customer 290,Female,41,Hyderabad,Telangana,Electronics,Laptops,Business Laptop,1,58000,0.05,53592.58,15007.69,Debit Card,Consumer
+ORD-10576,2025-12-05,CUST-1110,Customer 185,Male,46,Nagpur,Maharashtra,Office Supplies,Paper,A4 Paper Box,1,650,0.0,691.23,109.07,Debit Card,Consumer
+ORD-10577,2025-10-12,CUST-1129,Customer 280,Male,30,Hyderabad,Telangana,Appliances,Kitchen,Electric Kettle,4,2200,0.05,7851.79,2129.4,Net Banking,Corporate
+ORD-10578,2025-05-27,CUST-1142,Customer 202,Male,41,Kochi,Kerala,Electronics,Mobiles,Smartphone Y,1,22000,0.2,16667.88,4235.14,Debit Card,Corporate
+ORD-10579,2025-11-01,CUST-1060,Customer 59,Male,29,Kochi,Kerala,Office Supplies,Paper,Premium Paper,2,850,0.15,1525.86,466.86,Cash,Consumer
+ORD-10580,2025-02-22,CUST-1008,Customer 97,Female,18,Tiruppur,Tamil Nadu,Office Supplies,Stationery,Marker Set,5,550,0.2,2334.22,364.52,Credit Card,Consumer
+ORD-10581,2025-04-03,CUST-1016,Customer 243,Female,27,Nagpur,Maharashtra,Electronics,Accessories,Wireless Mouse,1,1200,0.0,1139.46,262.16,UPI,Corporate
+ORD-10582,2025-11-26,CUST-1094,Customer 107,Female,27,Mumbai,Maharashtra,Furniture,Tables,Study Table,4,7500,0.05,26671.03,3918.65,Credit Card,Small Business
+ORD-10583,2025-04-18,CUST-1258,Customer 112,Female,27,Mumbai,Maharashtra,Furniture,Tables,Office Desk,5,14500,0.15,59815.48,22677.65,Cash,Small Business
+ORD-10584,2025-07-20,CUST-1153,Customer 172,Male,41,Pune,Maharashtra,Electronics,Accessories,Wireless Mouse,4,1200,0.15,4388.57,951.84,Cash,Corporate
+ORD-10585,2025-04-23,CUST-1179,Customer 242,Female,41,Mumbai,Maharashtra,Electronics,Laptops,Laptop Pro,4,65000,0.1,234023.31,55396.08,Debit Card,Small Business
+ORD-10586,2025-10-07,CUST-1045,Customer 36,Female,18,Pune,Maharashtra,Appliances,Kitchen,Mixer Grinder,7,4200,0.05,28538.02,4385.8,Cash,Corporate
+ORD-10587,2025-11-29,CUST-1255,Customer 159,Female,20,Thiruvananthapuram,Kerala,Electronics,Accessories,Wireless Mouse,4,1200,0.05,4235.06,1609.07,Debit Card,Consumer
+ORD-10588,2025-11-14,CUST-1250,Customer 88,Female,21,Mumbai,Maharashtra,Furniture,Chairs,Visitor Chair,3,4500,0.1,12157.89,2429.23,Debit Card,Consumer
+ORD-10589,2025-04-18,CUST-1288,Customer 235,Female,40,Mysuru,Karnataka,Electronics,Accessories,USB Hub,2,1800,0.05,3467.98,1240.14,Net Banking,Corporate
+ORD-10590,2025-11-15,CUST-1268,Customer 169,Male,28,Kolkata,West Bengal,Electronics,Laptops,Laptop Pro,3,65000,0.15,165371.02,47630.76,Credit Card,Corporate
+ORD-10591,2025-03-13,CUST-1260,Customer 85,Female,29,Ahmedabad,Gujarat,Office Supplies,Paper,Photo Paper,1,500,0.1,426.96,67.6,Cash,Consumer
+ORD-10592,2025-02-26,CUST-1131,Customer 24,Male,23,Pune,Maharashtra,Office Supplies,Paper,Photo Paper,5,500,0.05,2497.62,768.93,Cash,Corporate
+ORD-10593,2025-11-18,CUST-1267,Customer 252,Male,36,Bengaluru,Karnataka,Office Supplies,Paper,Photo Paper,4,500,0.1,1787.96,323.97,,Consumer
+ORD-10594,2025-01-27,CUST-1177,Customer 120,Male,45,Mumbai,Maharashtra,Office Supplies,Paper,Premium Paper,3,850,0.0,2602.93,978.76,Debit Card,Corporate
+ORD-10595,2025-02-27,CUST-1240,Customer 45,Female,33,Ahmedabad,Gujarat,Appliances,Kitchen,Electric Kettle,3,2200,0.05,5903.51,1051.51,Debit Card,Corporate
+ORD-10596,2025-04-08,CUST-1019,Customer 218,Male,37,Kolkata,West Bengal,Office Supplies,Paper,Premium Paper,7,850,0.2,5083.7,1655.7,Net Banking,Small Business
+ORD-10597,2025-01-29,CUST-1245,Customer 255,Female,39,Pune,Maharashtra,Office Supplies,Paper,A4 Paper Box,3,650,0.15,1612.29,566.61,Net Banking,Corporate
+ORD-10598,2025-10-09,CUST-1297,Customer 76,Male,24,Ahmedabad,Gujarat,Office Supplies,Stationery,Notebook Pack,7,450,0.1,2650.04,719.0,Credit Card,Consumer
+ORD-10599,2025-06-13,CUST-1285,Customer 284,Male,32,Kolkata,West Bengal,Furniture,Chairs,Visitor Chair,3,4500,0.0,14126.24,4322.58,Debit Card,Corporate
+ORD-10600,2025-05-05,CUST-1226,Customer 62,Male,37,Mysuru,Karnataka,Furniture,Chairs,Office Chair,6,8500,0.15,40239.65,12799.12,UPI,Consumer
+ORD-10601,2025-01-22,CUST-1006,Customer 268,Male,33,Hyderabad,Telangana,Electronics,Laptops,Laptop Air,5,52000,0.1,251693.47,83705.38,Net Banking,Corporate
+ORD-10602,2025-09-13,CUST-1243,Customer 70,Female,29,Hyderabad,Telangana,Electronics,Accessories,USB Hub,5,1800,0.1,7508.59,1858.72,Net Banking,Consumer
+ORD-10603,2025-01-09,CUST-1273,Customer 239,Female,26,Kolkata,West Bengal,Office Supplies,Paper,A4 Paper Box,5,650,0.2,2487.73,411.36,Credit Card,Consumer
+ORD-10604,2025-09-29,CUST-1012,Customer 239,Female,32,Delhi,Delhi,Electronics,Laptops,Laptop Pro,2,65000,0.15,109908.16,22039.83,Cash,Consumer
+ORD-10605,2025-07-21,CUST-1198,Customer 97,Female,28,Thiruvananthapuram,Kerala,Furniture,Chairs,Ergonomic Chair,4,12500,0.0,51709.02,15398.04,UPI,Corporate
+ORD-10606,2025-05-21,CUST-1126,Customer 243,Other,32,Hyderabad,Telangana,Electronics,Mobiles,Smartphone X,6,28000,0.1,147092.46,42325.51,Net Banking,Corporate
+ORD-10607,2025-05-17,CUST-1171,Customer 292,Male,51,Tiruppur,Tamil Nadu,Furniture,Chairs,Ergonomic Chair,5,12500,0.05,55299.52,20884.46,Credit Card,Corporate
+ORD-10608,2025-08-13,CUST-1271,Customer 292,Female,18,Delhi,Delhi,Furniture,Chairs,Ergonomic Chair,7,12500,0.05,87420.97,13308.97,UPI,Consumer
+ORD-10609,2025-06-09,CUST-1147,Customer 78,Male,20,Kochi,Kerala,Furniture,Chairs,Visitor Chair,5,4500,0.05,20113.27,6875.9,Net Banking,Consumer
+ORD-10610,2025-01-17,CUST-1258,Customer 26,Male,24,Delhi,Delhi,Electronics,Mobiles,Smartphone X,2,28000,0.1,53323.46,9701.28,Cash,Consumer
+ORD-10611,2025-07-06,CUST-1104,Customer 13,Female,28,Kolkata,West Bengal,Furniture,Tables,Office Desk,7,14500,0.05,92505.13,18131.96,Credit Card,Small Business
+ORD-10612,2025-07-26,CUST-1109,Customer 12,Male,53,Thiruvananthapuram,Kerala,Office Supplies,Paper,Premium Paper,2,850,0.15,1529.71,474.88,Credit Card,Consumer
+ORD-10613,2025-11-05,CUST-1024,Customer 235,Male,43,Pune,Maharashtra,Furniture,Chairs,Ergonomic Chair,2,12500,0.0,26063.34,9607.61,Net Banking,Corporate
+ORD-10614,2025-06-13,CUST-1226,Customer 284,Male,44,Mumbai,Maharashtra,Furniture,Tables,Office Desk,1,14500,0.0,14711.31,3524.4,Cash,Corporate
+ORD-10615,2025-12-31,CUST-1198,Customer 29,Male,33,Kochi,Kerala,Electronics,Mobiles,Smartphone Z,2,18000,0.15,31774.1,8240.54,Cash,Consumer
+ORD-10616,2025-09-17,CUST-1014,Customer 173,Female,27,Kolkata,West Bengal,Furniture,Tables,Conference Table,2,28000,0.15,44350.85,8336.03,,Corporate
+ORD-10617,2025-09-13,CUST-1087,Customer 193,Male,23,Bengaluru,Karnataka,Appliances,Home,Vacuum Cleaner,4,8500,0.1,31438.8,10197.97,Credit Card,Small Business
+ORD-10618,2025-12-16,CUST-1021,Customer 43,Female,18,Pune,Maharashtra,Furniture,Chairs,Ergonomic Chair,2,12500,0.15,19813.86,2955.96,Net Banking,Consumer
+ORD-10619,2025-04-18,CUST-1083,Customer 102,Male,35,Kochi,Kerala,Office Supplies,Paper,Photo Paper,3,500,0.1,1277.21,218.92,UPI,Corporate
+ORD-10620,2025-10-25,CUST-1259,Customer 244,Female,31,Delhi,Delhi,Furniture,Chairs,Ergonomic Chair,2,12500,0.2,21135.17,4724.55,Net Banking,Corporate
+ORD-10621,2025-08-04,CUST-1149,Customer 254,Female,30,Surat,Gujarat,Furniture,Chairs,Visitor Chair,1,4500,0.0,4580.49,1672.77,Credit Card,Small Business
+ORD-10622,2025-09-30,CUST-1199,Customer 133,Female,23,Kolkata,West Bengal,Furniture,Tables,Study Table,4,7500,0.0,28646.12,10722.99,UPI,Consumer
+ORD-10623,2025-09-29,CUST-1236,Customer 152,Male,34,Coimbatore,Tamil Nadu,Electronics,Laptops,Laptop Air,4,52000,0.05,184258.57,44174.14,Credit Card,Small Business
+ORD-10624,2025-08-22,CUST-1214,Customer 25,Female,34,Hyderabad,Telangana,Appliances,Kitchen,Electric Kettle,4,2200,0.0,9057.86,1568.09,Credit Card,Small Business
+ORD-10625,2025-06-30,CUST-1125,Customer 78,Other,22,Kochi,Kerala,Electronics,Accessories,USB Hub,1,1800,0.1,1591.8,470.35,Credit Card,Consumer
+ORD-10626,2025-08-22,CUST-1065,Customer 69,Female,30,Hyderabad,Telangana,Electronics,Accessories,USB Hub,7,1800,0.05,12367.65,3686.3,Credit Card,Consumer
+ORD-10627,2025-01-05,CUST-1140,Customer 211,Male,40,Chennai,Tamil Nadu,Furniture,Tables,Office Desk,2,14500,0.1,24684.26,5694.32,Credit Card,Corporate
+ORD-10628,2025-06-12,CUST-1252,Customer 207,Male,23,Bengaluru,Karnataka,Furniture,Chairs,Office Chair,6,8500,0.05,45735.98,8716.15,Cash,Consumer
+ORD-10629,2025-07-10,CUST-1235,Customer 40,Male,39,Hyderabad,Telangana,Office Supplies,Stationery,Marker Set,2,550,0.05,1020.45,291.19,UPI,Corporate
+ORD-10630,2025-10-22,CUST-1169,Customer 86,Male,38,Pune,Maharashtra,Furniture,Tables,Office Desk,2,14500,0.1,25718.33,9045.13,Net Banking,Consumer
+ORD-10631,2025-11-13,CUST-1193,Customer 230,Male,40,Nagpur,Maharashtra,Electronics,Mobiles,Smartphone Y,1,22000,0.05,19490.58,3923.76,Debit Card,Consumer
+ORD-10632,2025-07-21,CUST-1110,Customer 226,Female,30,Hyderabad,Telangana,Appliances,Home,Room Heater,6,3200,0.1,17938.11,5113.68,Credit Card,Small Business
+ORD-10633,2025-01-15,CUST-1190,Customer 72,Male,32,Delhi,Delhi,Electronics,Laptops,Laptop Air,1,52000,0.1,47064.27,11738.13,Cash,Small Business
+ORD-10634,2025-02-22,CUST-1277,Customer 45,Female,32,Mysuru,Karnataka,Office Supplies,Stationery,Notebook Pack,4,450,0.15,1584.97,418.06,UPI,Corporate
+ORD-10635,2025-11-21,CUST-1164,Customer 262,Female,18,Delhi,Delhi,Office Supplies,Paper,A4 Paper Box,5,650,0.1,3143.76,597.42,Net Banking,Corporate
+ORD-10636,2025-05-01,CUST-1081,Customer 150,Female,31,Pune,Maharashtra,Electronics,Laptops,Laptop Air,1,52000,0.05,49482.98,7110.4,Debit Card,Consumer
+ORD-10637,2025-09-25,CUST-1091,Customer 193,Male,20,Mumbai,Maharashtra,Electronics,Laptops,Laptop Pro,3,65000,0.0,207507.62,49497.94,Cash,Corporate
+ORD-10638,2025-07-25,CUST-1048,Customer 43,Male,18,Delhi,Delhi,Electronics,Mobiles,Smartphone X,1,28000,0.1,27021.62,6659.71,UPI,Consumer
+ORD-10639,2025-02-17,CUST-1230,Customer 165,Female,38,Kochi,Kerala,Electronics,Accessories,Keyboard,4,3200,0.15,10019.22,2753.98,Net Banking,Consumer
+ORD-10640,2025-04-30,CUST-1076,Customer 126,Male,37,Nagpur,Maharashtra,Electronics,Accessories,Keyboard,1,3200,0.15,2644.99,476.28,Cash,Consumer
+ORD-10641,2025-06-02,CUST-1025,Customer 72,Female,34,Mumbai,Maharashtra,Electronics,Accessories,USB Hub,6,1800,0.05,11080.56,2637.1,UPI,Corporate
+ORD-10642,2025-04-07,CUST-1041,Customer 170,Male,23,Kochi,Kerala,Furniture,Tables,Office Desk,2,14500,0.05,25433.04,9343.65,Debit Card,Consumer
+ORD-10643,2025-01-26,CUST-1186,Customer 209,Male,34,Hyderabad,Telangana,Office Supplies,Paper,Premium Paper,2,850,0.05,1519.96,348.76,Credit Card,Small Business
+ORD-10644,2025-11-17,CUST-1030,Customer 219,Male,44,Ahmedabad,Gujarat,Furniture,Chairs,Visitor Chair,7,4500,0.1,29064.6,7821.13,Credit Card,Corporate
+ORD-10645,2025-04-20,CUST-1095,Customer 115,Male,30,Tiruppur,Tamil Nadu,Office Supplies,Stationery,Premium Pens,4,300,0.05,1202.86,231.5,Credit Card,Corporate
+ORD-10646,2025-09-19,CUST-1034,Customer 71,Female,44,Hyderabad,Telangana,Office Supplies,Stationery,Notebook Pack,5,450,0.05,2010.65,316.53,Net Banking,Corporate
+ORD-10647,2025-12-10,CUST-1237,Customer 16,Male,33,Bengaluru,Karnataka,Furniture,Chairs,Visitor Chair,3,4500,0.0,13188.87,3565.11,UPI,Corporate
+ORD-10648,2025-10-04,CUST-1238,Customer 63,Female,30,Coimbatore,Tamil Nadu,Office Supplies,Paper,Premium Paper,7,850,0.15,4875.82,1559.14,UPI,Small Business
+ORD-10649,2025-10-09,CUST-1284,Customer 5,Female,46,Mysuru,Karnataka,Furniture,Tables,Conference Table,6,28000,0.05,159805.73,28414.41,Cash,Corporate
+ORD-10650,2025-07-22,CUST-1282,Customer 113,Male,47,Mumbai,Maharashtra,Furniture,Chairs,Visitor Chair,1,4500,0.1,4094.87,648.66,Credit Card,Corporate
+ORD-10651,2025-08-13,CUST-1038,Customer 287,Male,18,Bengaluru,Karnataka,Electronics,Laptops,Laptop Pro,2,65000,0.1,109162.5,38670.4,Net Banking,Corporate
+ORD-10652,2025-01-02,CUST-1061,Customer 82,Female,47,Kochi,Kerala,Appliances,Home,Vacuum Cleaner,4,8500,0.1,31579.66,7522.92,Credit Card,Corporate
+ORD-10653,2025-01-15,CUST-1191,Customer 162,Male,34,Kolkata,West Bengal,Electronics,Accessories,Wireless Mouse,6,1200,0.15,5951.1,1491.99,Net Banking,Consumer
+ORD-10654,2025-09-18,CUST-1260,Customer 198,Male,43,Madurai,Tamil Nadu,Electronics,Mobiles,Smartphone Y,2,22000,0.1,41055.28,13938.88,Debit Card,Consumer
+ORD-10655,2025-02-06,CUST-1205,Customer 52,Female,34,Bengaluru,Karnataka,Furniture,Chairs,Ergonomic Chair,6,12500,0.0,77718.3,17856.31,Cash,Consumer
+ORD-10656,2025-12-12,CUST-1158,Customer 247,Male,29,Hyderabad,Telangana,Furniture,Tables,Conference Table,2,28000,0.0,58077.06,9698.98,UPI,Corporate
+ORD-10657,2025-09-25,CUST-1012,Customer 245,Male,18,Ahmedabad,Gujarat,Furniture,Tables,Study Table,6,7500,0.0,41765.33,11515.77,UPI,Consumer
+ORD-10658,2025-07-31,CUST-1012,Customer 229,Female,18,Kolkata,West Bengal,Office Supplies,Paper,Photo Paper,5,500,0.0,2569.47,415.54,Cash,Corporate
+ORD-10659,2025-09-29,CUST-1183,Customer 224,Male,34,Chennai,Tamil Nadu,Electronics,Laptops,Laptop Pro,3,65000,0.0,197009.6,27878.48,Credit Card,Small Business
+ORD-10660,2025-08-12,CUST-1063,Customer 104,Female,18,Kolkata,West Bengal,Furniture,Tables,Conference Table,7,28000,0.15,174339.68,44550.34,Cash,Consumer
+ORD-10661,2025-10-26,CUST-1155,Customer 57,Female,39,Pune,Maharashtra,Office Supplies,Paper,A4 Paper Box,5,650,0.2,2412.86,494.93,Debit Card,Small Business
+ORD-10662,2025-07-12,CUST-1125,Customer 211,Male,34,Mumbai,Maharashtra,Electronics,Laptops,Laptop Air,1,52000,0.05,50699.56,10538.72,Net Banking,Consumer
+ORD-10663,2025-05-19,CUST-1049,Customer 27,Female,40,Kolkata,West Bengal,Office Supplies,Stationery,Marker Set,1,550,0.1,465.24,97.17,Cash,Consumer
+ORD-10664,2025-02-07,CUST-1117,Customer 144,Female,43,Delhi,Delhi,Electronics,Mobiles,Smartphone Y,5,22000,0.05,98772.47,35440.49,Credit Card,Consumer
+ORD-10665,2025-11-06,CUST-1022,Customer 240,Male,38,Surat,Gujarat,Electronics,Accessories,Wireless Mouse,6,1200,0.05,6543.01,2031.89,Debit Card,Consumer
+ORD-10666,2025-10-19,CUST-1095,Customer 191,Male,36,Delhi,Delhi,Appliances,Home,Air Purifier,3,14500,0.05,44173.38,8722.07,Net Banking,Small Business
+ORD-10667,2025-04-15,CUST-1242,Customer 192,Female,47,Kochi,Kerala,Office Supplies,Paper,Premium Paper,1,850,0.1,803.13,133.29,Credit Card,Corporate
+ORD-10668,2025-06-29,CUST-1071,Customer 282,Male,26,Mysuru,Karnataka,Electronics,Laptops,Business Laptop,1,58000,0.05,50882.29,16622.85,UPI,Small Business
+ORD-10669,2025-04-16,CUST-1255,Customer 247,Female,32,Chennai,Tamil Nadu,Appliances,Home,Vacuum Cleaner,4,8500,0.05,30126.21,10987.83,Debit Card,Corporate
+ORD-10670,2025-06-07,CUST-1144,Customer 73,Female,47,Surat,Gujarat,Furniture,Chairs,Ergonomic Chair,6,12500,0.05,66968.37,24675.87,Debit Card,Consumer
+ORD-10671,2025-01-04,CUST-1199,Customer 44,Male,28,Nagpur,Maharashtra,Furniture,Tables,Office Desk,4,14500,0.0,60945.5,10889.75,Cash,Corporate
+ORD-10672,2025-12-15,CUST-1170,Customer 60,Female,54,Kolkata,West Bengal,Electronics,Mobiles,Smartphone Y,4,22000,0.15,75366.57,26887.48,Debit Card,Small Business
+ORD-10673,2025-04-11,CUST-1046,Customer 164,Female,34,Delhi,Delhi,Electronics,Mobiles,Smartphone X,5,28000,0.1,123149.87,33350.41,UPI,Consumer
+ORD-10674,2025-08-24,CUST-1129,Customer 267,Female,18,Surat,Gujarat,Electronics,Mobiles,Smartphone X,6,28000,0.1,156175.98,59268.33,Debit Card,Consumer
+ORD-10675,2025-08-14,CUST-1253,Customer 278,Male,48,Bengaluru,Karnataka,Office Supplies,Stationery,Notebook Pack,1,450,0.1,375.57,86.01,Debit Card,Consumer
+ORD-10676,2025-08-12,CUST-1162,Customer 83,Female,37,Kolkata,West Bengal,Electronics,Mobiles,Smartphone X,3,28000,0.0,78169.73,11421.58,Debit Card,Consumer
+ORD-10677,2025-04-03,CUST-1076,Customer 205,Female,29,Hyderabad,Telangana,Office Supplies,Paper,Premium Paper,6,850,0.05,4710.6,839.2,Cash,Corporate
+ORD-10678,2025-01-14,CUST-1221,Customer 99,Female,31,Hyderabad,Telangana,Furniture,Tables,Conference Table,6,28000,0.05,148205.04,51374.36,Net Banking,Consumer
+ORD-10679,2025-04-22,CUST-1046,Customer 277,Female,18,Delhi,Delhi,Appliances,Kitchen,Electric Kettle,3,2200,0.1,6049.03,2091.89,Net Banking,Consumer
+ORD-10680,2025-05-25,CUST-1203,Customer 289,Female,24,Pune,Maharashtra,Furniture,Tables,Conference Table,3,28000,0.05,86177.39,18441.02,Net Banking,Corporate
+ORD-10681,2025-08-10,CUST-1248,Customer 115,Female,45,Ahmedabad,Gujarat,Furniture,Tables,Study Table,3,7500,0.2,19353.67,4275.12,UPI,Consumer
+ORD-10682,2025-07-03,CUST-1007,Customer 229,Male,33,Bengaluru,Karnataka,Electronics,Laptops,Business Laptop,3,58000,0.1,155079.81,37566.06,Credit Card,Small Business
+ORD-10683,2025-12-26,CUST-1160,Customer 206,Male,39,Kolkata,West Bengal,Electronics,Mobiles,Smartphone Y,3,22000,0.05,65449.09,17669.7,Net Banking,Consumer
+ORD-10684,2025-06-08,CUST-1040,Customer 293,Male,30,Pune,Maharashtra,Electronics,Laptops,Laptop Air,5,52000,0.15,222024.03,65647.79,UPI,Corporate
+ORD-10685,2025-03-17,CUST-1234,Customer 51,Female,51,Hyderabad,Telangana,Furniture,Chairs,Visitor Chair,2,4500,0.05,8227.99,2435.14,Net Banking,Corporate
+ORD-10686,2025-02-11,CUST-1212,Customer 260,Male,18,Mysuru,Karnataka,Electronics,Mobiles,Smartphone X,1,28000,0.2,24017.82,8803.16,Debit Card,Consumer
+ORD-10687,2025-02-19,CUST-1091,Customer 265,Female,44,Madurai,Tamil Nadu,Office Supplies,Stationery,Premium Pens,6,300,0.1,1562.02,391.36,UPI,Small Business
+ORD-10688,2025-07-14,CUST-1216,Customer 99,Male,34,Nagpur,Maharashtra,Office Supplies,Stationery,Premium Pens,3,300,0.1,796.9,213.47,Debit Card,Consumer
+ORD-10689,2025-01-11,CUST-1253,Customer 16,Male,40,Delhi,Delhi,Electronics,Mobiles,Smartphone Z,3,18000,0.05,48297.98,16643.67,Credit Card,Corporate
+ORD-10690,2025-07-21,CUST-1016,Customer 68,Male,32,Hyderabad,Telangana,Furniture,Chairs,Visitor Chair,6,4500,0.05,23933.62,5382.12,Debit Card,Consumer
+ORD-10691,2025-05-06,CUST-1048,Customer 273,Male,26,Kolkata,West Bengal,Electronics,Laptops,Business Laptop,3,58000,0.05,155555.86,26919.56,Cash,Consumer
+ORD-10692,2025-11-28,CUST-1223,Customer 90,Male,24,Delhi,Delhi,Furniture,Tables,Study Table,2,7500,0.05,14105.46,4022.9,Net Banking,Small Business
+ORD-10693,2025-03-01,CUST-1221,Customer 239,Female,44,Tiruppur,Tamil Nadu,Office Supplies,Paper,Photo Paper,2,500,0.0,996.52,230.2,UPI,Corporate
+ORD-10694,2025-10-01,CUST-1040,Customer 223,Male,38,Madurai,Tamil Nadu,Appliances,Home,Vacuum Cleaner,1,8500,0.1,7904.87,1843.33,Cash,Corporate
+ORD-10695,2025-08-17,CUST-1079,Customer 79,Female,36,Kolkata,West Bengal,Furniture,Chairs,Office Chair,1,8500,0.15,7533.64,1728.98,Debit Card,Consumer
+ORD-10696,2025-06-10,CUST-1063,Customer 231,Female,23,Kochi,Kerala,Office Supplies,Stationery,Premium Pens,2,300,0.05,554.63,171.87,Cash,Corporate
+ORD-10697,2025-01-09,CUST-1115,Customer 157,Male,34,Kolkata, West Bengal ,Electronics,Mobiles,Smartphone X,1,28000,0.05,27133.12,4611.27,UPI,Consumer
+ORD-10698,2025-08-28,CUST-1180,Customer 177,Male,30,Kolkata,West Bengal,Appliances,Home,Air Purifier,1,14500,0.05,14101.72,5085.05,UPI,Small Business
+ORD-10699,2025-09-10,CUST-1039,Customer 259,Female,36,Mumbai,Maharashtra,Appliances,Kitchen,Mixer Grinder,5,4200,0.1,19816.83,5517.95,Debit Card,Consumer
+ORD-10700,2025-12-09,CUST-1062,Customer 238,Male,44,Kolkata,West Bengal,Electronics,Mobiles,Smartphone Y,3,22000,0.15,60175.32,11107.46,Cash,Consumer
+ORD-10701,2025-10-03,CUST-1182,Customer 4,Male,31,Kolkata,West Bengal,Electronics,Mobiles,Smartphone X,4,28000,0.05,101268.96,23552.36,Net Banking,Small Business
+ORD-10702,2025-06-28,CUST-1099,Customer 95,Female,35,Hyderabad,Telangana,Electronics,Laptops,Business Laptop,2,58000,0.0,115956.77,39998.9,Debit Card,Consumer
+ORD-10703,2025-03-23,CUST-1073,Customer 96,Male,29,Kochi,Kerala,Electronics,Mobiles,Smartphone Y,2,22000,0.15,34769.35,9776.12,UPI,Consumer
+ORD-10704,2025-08-16,CUST-1176,Customer 243,Male,34,Kolkata,West Bengal,Office Supplies,Paper,Premium Paper,3,850,0.05,2344.91,777.58,UPI,Consumer
+ORD-10705,2025-02-22,CUST-1129,Customer 29,Female,36,Delhi,Delhi,Furniture,Chairs,Ergonomic Chair,2,12500,0.15,21127.02,6740.6,Debit Card,Small Business
+ORD-10706,2025-10-29,CUST-1090,Customer 177,Female,26,Delhi,Delhi,Furniture,Tables,Office Desk,4,14500,0.0,56967.95,19787.0,Net Banking,Small Business
+ORD-10707,2025-03-01,CUST-1129,Customer 133,Male,42,Hyderabad,Telangana,Appliances,Home,Air Purifier,2,14500,0.1,27874.77,6642.86,Credit Card,Small Business
+ORD-10708,2025-12-01,CUST-1166,Customer 89,Male,42,Surat,Gujarat,Electronics,Laptops,Business Laptop,3,58000,0.15,141160.81,28770.02,Debit Card,Consumer
+ORD-10709,2025-09-07,CUST-1028,Customer 297,Male,18,Nagpur,Maharashtra,Electronics,Mobiles,Smartphone Y,4,22000,0.1,75816.55,20560.65,Debit Card,Small Business
+ORD-10710,2025-06-06,CUST-1070,Customer 178,Male,23,Ahmedabad,Gujarat,Furniture,Tables,Study Table,6,7500,0.1,39038.72,6634.74,Cash,Consumer
+ORD-10711,2025-04-07,CUST-1227,Customer 170,Male,40,Bengaluru,Karnataka,Electronics,Accessories,USB Hub,1,1800,0.0,1729.26,271.82,Debit Card,Small Business
+ORD-10712,2025-02-04,CUST-1278,Customer 200,Male,24,Mumbai,Maharashtra,Appliances,Kitchen,Air Fryer,4,6500,0.1,25090.58,9206.83,UPI,Consumer
+ORD-10713,2025-12-26,CUST-1166,Customer 50,Male,33,Kolkata,West Bengal,Electronics,Laptops,Laptop Pro,4,65000,0.15,204106.8,72727.75,Cash,Small Business
+ORD-10714,2025-08-05,CUST-1059,Customer 148,Female,19,Surat,Gujarat,Electronics,Mobiles,Smartphone Y,2,22000,0.1,40517.03,10766.5,Net Banking,Consumer
+ORD-10715,2025-09-16,CUST-1078,Customer 252,Female,37,Hyderabad,Telangana,Furniture,Tables,Conference Table,3,28000,0.1,71819.23,25308.73,Net Banking,Corporate
+ORD-10716,2025-05-13,CUST-1016,Customer 292,Other,34,Surat,Gujarat,Electronics,Accessories,Keyboard,2,3200,0.0,6226.21,1763.18,Net Banking,Small Business
+ORD-10717,2025-07-19,CUST-1066,Customer 152,Male,25,Kolkata,West Bengal,Appliances,Home,Air Purifier,5,14500,0.05,67501.77,13333.23,UPI,Corporate
+ORD-10718,2025-04-08,CUST-1223,Customer 34,Male,27,Coimbatore,Tamil Nadu,Electronics,Mobiles,Smartphone Z,1,18000,0.2,13250.52,3448.31,UPI,Corporate
+ORD-10719,2025-08-30,CUST-1057,Customer 145,Female,52,Pune,Maharashtra,Office Supplies,Stationery,Marker Set,3,550,0.0,1632.51,590.98,Net Banking,Small Business
+ORD-10720,2025-09-03,CUST-1140,Customer 80,Female,32,Surat,Gujarat,Office Supplies,Paper,Photo Paper,6,500,0.05,2857.93,669.55,Net Banking,Consumer
+ORD-10721,2025-02-24,CUST-1282,Customer 58,Female,36,Hyderabad,Telangana,Office Supplies,Stationery,Notebook Pack,1,450,0.05,417.21,130.17,Cash,Small Business
+ORD-10722,2025-04-10,CUST-1236,Customer 201,Female,50,Kochi,Kerala,Office Supplies,Paper,A4 Paper Box,7,650,0.1,3784.53,1234.64,Credit Card,Consumer
+ORD-10723,2025-10-25,CUST-1243,Customer 286,Male,50,Kolkata,West Bengal,Electronics,Accessories,Keyboard,3,3200,0.1,9181.31,1359.25,Credit Card,Consumer
+ORD-10724,2025-04-16,CUST-1154,Customer 37,Male,28,Kolkata,West Bengal,Electronics,Laptops,Laptop Air,1,52000,0.1,47335.01,15127.41,UPI,Consumer
+ORD-10725,2025-10-16,CUST-1229,Customer 273,Male,37,Nagpur,Maharashtra,Appliances,Home,Vacuum Cleaner,4,8500,0.05,32537.53,6220.86,Cash,Corporate
+ORD-10726,2025-12-20,CUST-1051,Customer 111,Female,45,Kolkata,West Bengal,Electronics,Accessories,USB Hub,1,1800,0.05,1591.24,445.15,UPI,Corporate
+ORD-10727,2025-12-12,CUST-1158,Customer 109,Female,36,Coimbatore,Tamil Nadu,Furniture,Tables,Study Table,3,7500,0.15,19920.8,4710.66,Net Banking,Small Business
+ORD-10728,2025-05-31,CUST-1133,Customer 204,Female,29,Bengaluru,Karnataka,Electronics,Accessories,Keyboard,2,3200,0.2,5374.96,1431.24,Cash,Consumer
+ORD-10729,2025-05-27,CUST-1241,Customer 16,Male,32,Hyderabad,Telangana,Furniture,Chairs,Ergonomic Chair,4,12500,0.05,47456.31,12603.71,Credit Card,Consumer
+ORD-10730,2025-04-08,CUST-1257,Customer 160,Female,22,Hyderabad,Telangana,Furniture,Tables,Office Desk,7,14500,0.0,107066.31,32460.32,UPI,Consumer
+ORD-10731,2025-03-13,CUST-1190,Customer 156,Male,48,Surat,Gujarat,Office Supplies,Paper,Premium Paper,4,850,0.15,2911.19,456.35,Debit Card,Small Business
+ORD-10732,2025-10-13,CUST-1137,Customer 250,Male,40,Thiruvananthapuram,Kerala,Appliances,Home,Air Purifier,5,14500,0.05,67492.53,20365.25,Cash,Corporate
+ORD-10733,2025-11-20,CUST-1225,Customer 203,Female,35,Surat,Gujarat,Furniture,Chairs,Office Chair,6,8500,0.1,47657.89,13576.25,Credit Card,Small Business
+ORD-10734,2025-01-19,CUST-1013,Customer 207,Female,20,Delhi,Delhi,Appliances,Kitchen,Electric Kettle,5,2200,0.0,11319.36,4258.51,UPI,Consumer
+ORD-10735,2025-05-31,CUST-1124,Customer 111,Male,18,Hyderabad,Telangana,Office Supplies,Stationery,Premium Pens,1,300,0.1,274.12,79.56,Net Banking,Consumer
+ORD-10736,2025-10-16,CUST-1144,Customer 26,Female,40,Kochi,Kerala,Furniture,Tables,Study Table,2,7500,0.2,12644.7,1911.69,Debit Card,Consumer
+ORD-10737,2025-02-03,CUST-1249,Customer 5,Male,33,Bengaluru,Karnataka,Appliances,Kitchen,Mixer Grinder,5,4200,0.1,20236.32,6757.6,Net Banking,Consumer
+ORD-10738,2025-07-25,CUST-1086,Customer 97,Male,25,Mysuru,Karnataka,Electronics,Accessories,USB Hub,2,1800,0.05,3666.84,953.62,Debit Card,Small Business
+ORD-10739,2025-07-03,CUST-1008,Customer 247,Male,47,Surat,Gujarat,Furniture,Tables,Conference Table,5,28000,0.1,131773.2,20397.26,Cash,Consumer
+ORD-10740,2025-07-07,CUST-1122,Customer 38,Male,18,Thiruvananthapuram,Kerala,Electronics,Accessories,USB Hub,2,1800,0.1,3454.56,800.8,Cash,Consumer
+ORD-10741,2025-07-05,CUST-1178,Customer 31,Female,35,Nagpur,Maharashtra,Furniture,Tables,Conference Table,6,28000,0.05,153252.1,30004.33,Credit Card,Consumer
+ORD-10742,2025-01-20,CUST-1164,Customer 161,Male,46,Ahmedabad,Gujarat,Electronics,Accessories,USB Hub,6,1800,0.0,10206.55,2521.61,Credit Card,Consumer
+ORD-10743,2025-08-24,CUST-1101,Customer 22,Female,49,Nagpur,Maharashtra,Appliances,Home,Room Heater,6,3200,0.1,16710.72,3390.03,Credit Card,Small Business
+ORD-10744,2025-08-31,CUST-1122,Customer 106,Male,55,Surat,Gujarat,Furniture,Tables,Conference Table,1,28000,0.0,29114.56,9306.76,Net Banking,Corporate
+ORD-10745,2025-05-02,CUST-1250,Customer 96,Female,39,Thiruvananthapuram,Kerala,Electronics,Mobiles,Smartphone Z,7,18000,0.05,112613.91,36185.14,Net Banking,Small Business
+ORD-10746,2025-08-06,CUST-1213,Customer 40,Female,36,Thiruvananthapuram,Kerala,Furniture,Chairs,Office Chair,6,8500,0.05,48041.82,15172.62,Net Banking,Small Business
+ORD-10747,2025-03-30,CUST-1109,Customer 82,Female,55,Hyderabad,Telangana,Appliances,Home,Room Heater,4,3200,0.1,11442.8,4276.12,Net Banking,Corporate
+ORD-10748,2025-07-01,CUST-1245,Customer 40,Female,51,,Delhi,Electronics,Accessories,Wireless Mouse,2,1200,0.05,2364.22,384.9,Cash,Consumer
+ORD-10749,2025-10-19,CUST-1284,Customer 97,Male,38,Kolkata,West Bengal,Electronics,Accessories,USB Hub,4,1800,0.05,7298.05,2429.77,Cash,Consumer
+ORD-10750,2025-06-14,CUST-1124,Customer 38,Male,18,Delhi,Delhi,Office Supplies,Stationery,Notebook Pack,5,450,0.2,1866.62,312.03,Debit Card,Small Business
+ORD-10751,2025-06-02,CUST-1047,Customer 212,Female,30,Mumbai,Maharashtra,Furniture,Tables,Conference Table,7,28000,0.1,163294.1,57018.15,Debit Card,Corporate
+ORD-10752,2025-01-11,CUST-1251,Customer 227,Male,34,Hyderabad,Telangana,Appliances,Home,Room Heater,7,3200,0.2,16732.75,4028.43,Credit Card,Consumer
+ORD-10753,2025-04-18,CUST-1041,Customer 270,Male,34,Kochi,Kerala,Furniture,Chairs,Visitor Chair,5,4500,0.1,20958.26,5322.28,UPI,Small Business
+ORD-10754,2025-03-08,CUST-1217,Customer 29,Male,26,Mysuru,Karnataka,Office Supplies,Paper,Photo Paper,3,500,0.0,1458.02,209.67,Debit Card,Consumer
+ORD-10755,2025-06-13,CUST-1287,Customer 174,Female,22,Kochi,Kerala,Office Supplies,Stationery,Notebook Pack,3,450,0.05,1377.88,372.31,Cash,Consumer
+ORD-10756,2025-04-29,CUST-1062,Customer 274,Female,26,Mysuru,Karnataka,Furniture,Tables,Office Desk,3,14500,0.0,41170.6,11620.19,UPI,Consumer
+ORD-10757,2025-02-20,CUST-1060,Customer 74,Female,31,Thiruvananthapuram,Kerala,Office Supplies,Stationery,Marker Set,2,550,0.1,1058.14,387.09,Debit Card,Small Business
+ORD-10758,2025-01-08,CUST-1125,Customer 82,Male,31,Hyderabad,Telangana,Furniture,Chairs,Ergonomic Chair,1,12500,0.1,11368.78,2918.48,Net Banking,Corporate
+ORD-10759,2025-12-26,CUST-1027,Customer 137,Male,41,Kolkata,West Bengal,Office Supplies,Stationery,Marker Set,3,550,0.15,1465.72,532.49,Cash,Small Business
+ORD-10760,2025-05-19,CUST-1240,Customer 108,Female,25,Madurai,Tamil Nadu,Furniture,Tables,Study Table,7,7500,0.1,48390.81,12041.63,UPI,Corporate
+ORD-10761,2025-11-08,CUST-1108,Customer 1,Female,35,Delhi,Delhi,Electronics,Accessories,Wireless Mouse,2,1200,0.15,2155.32,601.04,Debit Card,Consumer
+ORD-10762,2025-10-20,CUST-1253,Customer 103,Female,44,Hyderabad,Telangana,Furniture,Chairs,Office Chair,5,8500,0.1,41038.22,9781.47,Debit Card,Small Business
+ORD-10763,2025-08-12,CUST-1123,Customer 128,Female,33,Coimbatore,Tamil Nadu,Office Supplies,Paper,A4 Paper Box,5,650,0.1,3110.56,1117.89,UPI,Consumer
+ORD-10764,2025-02-13,CUST-1107,Customer 241,Female,39,Hyderabad,Telangana,Electronics,Accessories,Keyboard,7,3200,0.2,16899.36,3412.48,Cash,Consumer
+ORD-10765,2025-11-10,CUST-1034,Customer 24,Male,44,Kolkata,West Bengal,Office Supplies,Paper,A4 Paper Box,2,650,0.1,1163.94,165.99,Net Banking,Corporate
+ORD-10766,2025-04-11,CUST-1072,Customer 148,Female,34,Pune,Maharashtra,Furniture,Tables,Conference Table,4,28000,0.15,88089.94,28757.48,Credit Card,Consumer
+ORD-10767,2025-09-13,CUST-1150,Customer 271,Female,39,Kolkata,West Bengal,Office Supplies,Stationery,Notebook Pack,5,450,0.05,1991.77,602.72,Cash,Consumer
+ORD-10768,2025-02-01,CUST-1166,Customer 164,Female,33,Delhi,Delhi,Electronics,Laptops,Laptop Air,6,52000,0.05,312617.03,68356.89,Cash,Consumer
+ORD-10769,2025-07-17,CUST-1167,Customer 87,Male,47,Ahmedabad,Gujarat,Electronics,Mobiles,Smartphone Z,4,18000,0.05,65012.07,22342.87,Credit Card,Consumer
+ORD-10770,2025-01-19,CUST-1109,Customer 271,Female,25,Hyderabad,Telangana,Appliances,Home,Room Heater,4,3200,0.1,11879.58,3395.43,Cash,Consumer
+ORD-10771,2025-09-21,CUST-1225,Customer 26,Female,36,Delhi,Delhi,Office Supplies,Paper,Premium Paper,4,850,0.0,3584.32,571.47,UPI,Small Business
+ORD-10772,2025-02-15,CUST-1134,Customer 141,Female,27,Kolkata,West Bengal,Electronics,Mobiles,Smartphone Y,3,22000,0.2,56257.95,10200.88,Credit Card,Small Business
+ORD-10773,2025-09-09,CUST-1018,Customer 60,Female,47,Coimbatore,Tamil Nadu,Electronics,Mobiles,Smartphone X,5,28000,0.05,123344.67,43304.56,Net Banking,Consumer
+ORD-10774,2025-08-27,CUST-1162,Customer 222,Male,28,Nagpur,Maharashtra,Furniture,Tables,Office Desk,7,14500,0.15,79716.65,25104.24,Credit Card,Small Business
+ORD-10775,2025-09-24,CUST-1086,Customer 94,Male,34,Kolkata,West Bengal,Electronics,Laptops,Laptop Air,5,52000,0.1,223835.94,54620.96,UPI,Corporate
+ORD-10776,2025-05-29,CUST-1022,Customer 233,Male,28,Thiruvananthapuram,Kerala,Electronics,Mobiles,Smartphone Y,1,22000,0.0,22782.31,6989.23,Cash,Consumer
+ORD-10777,2025-07-19,CUST-1143,Customer 106,Male,43,Delhi,Delhi,Office Supplies,Paper,Photo Paper,3,500,0.1,1267.91,357.92,Credit Card,Consumer
+ORD-10778,2025-04-06,CUST-1089,Customer 213,Female,42,Hyderabad,Telangana,Electronics,Laptops,Business Laptop,4,58000,0.0,221775.74,53688.68,Cash,Corporate
+ORD-10779,2025-03-23,CUST-1242,Customer 286,Male,19,Ahmedabad,Gujarat,Electronics,Laptops,Laptop Pro,2,65000,0.0,130975.28,26674.01,Credit Card,Small Business
+ORD-10780,2025-11-06,CUST-1260,Customer 122,Female,18,Nagpur,Maharashtra,Electronics,Laptops,Laptop Pro,7,65000,0.1,427275.71,116075.47,Net Banking,Consumer
+ORD-10781,2025-04-24,CUST-1196,Customer 100,Female,40,Tiruppur,Tamil Nadu,Appliances,Home,Air Purifier,3,14500,0.2,34094.08,9159.74,Credit Card,Consumer
+ORD-10782,2025-03-12,CUST-1284,Customer 152,Female,41,Mumbai,Maharashtra,Furniture,Tables,Study Table,2,7500,0.05,14008.59,2266.91,Net Banking,Consumer
+ORD-10783,2025-08-16,CUST-1127,Customer 119,Male,41,Tiruppur,Tamil Nadu,Office Supplies,Stationery,Premium Pens,3,300,0.1,758.24,168.47,Cash,Consumer
+ORD-10784,2025-04-23,CUST-1172,Customer 221,Male,28,Delhi,Delhi,Appliances,Kitchen,Air Fryer,6,6500,0.1,33095.57,6250.34,Net Banking,Corporate
+ORD-10785,2025-09-13,CUST-1238,Customer 229,Male,42,Hyderabad,Telangana,Office Supplies,Stationery,Marker Set,7,550,0.0,3825.68,735.97,Credit Card,Small Business
+ORD-10786,2025-10-05,CUST-1231,Customer 78,Female,47,Mysuru,Karnataka,Furniture,Tables,Conference Table,4,28000,0.05,102935.64,28796.76,Net Banking,Corporate
+ORD-10787,2025-12-11,CUST-1144,Customer 175,Female,40,Delhi,Delhi,Appliances,Kitchen,Mixer Grinder,1,4200,0.05,4069.83,1256.16,UPI,Consumer
+ORD-10788,2025-07-01,CUST-1274,Customer 134,Male,41,Kochi,Kerala,Electronics,Laptops,Laptop Air,3,52000,0.1,151356.84,44507.89,UPI,Corporate
+ORD-10789,2025-12-10,CUST-1007,Customer 232,Male,39,Kochi,Kerala,Electronics,Accessories,Keyboard,6,3200,0.1,16466.02,4907.47,Credit Card,Consumer
+ORD-10790,2025-05-07,CUST-1080,Customer 102,Female,26,Delhi,Delhi,Office Supplies,Paper,A4 Paper Box,1,650,0.1,563.01,86.31,UPI,Small Business
+ORD-10791,2025-01-01,CUST-1297,Customer 39,Male,18,Ahmedabad,Gujarat,Electronics,Mobiles,Smartphone Y,4,22000,0.05,85858.49,13372.68,Net Banking,Small Business
+ORD-10792,2025-01-22,CUST-1278,Customer 172,Female,41,Mumbai,Maharashtra,Office Supplies,Paper,A4 Paper Box,5,650,0.2,2568.47,521.24,Net Banking,Consumer
+ORD-10793,2025-06-08,CUST-1167,Customer 200,Male,40,Surat,Gujarat,Electronics,Mobiles,Smartphone Y,1,22000,0.15,19952.26,5338.75,Credit Card,Corporate
+ORD-10794,2025-09-10,CUST-1063,Customer 59,Female,29,Tiruppur,Tamil Nadu,Electronics,Laptops,Laptop Air,7,52000,0.2,290160.29,107609.94,UPI,Consumer
+ORD-10795,2025-06-02,CUST-1232,Customer 155,Female,54,Delhi,Delhi,Office Supplies,Paper,A4 Paper Box,4,650,0.1,2410.06,823.04,UPI,Small Business
+ORD-10796,2025-03-29,CUST-1151,Customer 141,Female,18,Surat,Gujarat,Electronics,Mobiles,Smartphone Z,2,18000,0.05,32841.87,10291.7,Net Banking,Consumer
+ORD-10797,2025-05-27,CUST-1149,Customer 105,Male,47,Delhi,Delhi,Furniture,Chairs,Visitor Chair,6,4500,0.0,25262.11,4941.94,UPI,Consumer
+ORD-10798,2025-07-24,CUST-1293,Customer 73,Female,34,Bengaluru,Karnataka,Office Supplies,Paper,Photo Paper,7,500,0.0,3686.26,753.48,Credit Card,Corporate
+ORD-10799,2025-08-24,CUST-1159,Customer 12,Male,46,Hyderabad,Telangana,Appliances,Kitchen,Electric Kettle,2,2200,0.05,4340.72,791.59,Cash,Corporate
+ORD-10800,2025-02-05,CUST-1088,Customer 171,Female,35,Hyderabad,Telangana,Office Supplies,Paper,Premium Paper,5,850,0.0,4271.49,1483.09,Cash,Consumer
+ORD-10801,2025-03-02,CUST-1192,Customer 188,Female,47,Hyderabad,Telangana,Furniture,Chairs,Ergonomic Chair,6,12500,0.05,70108.02,9849.05,Cash,Consumer
+ORD-10802,2025-11-12,CUST-1262,Customer 69,Female,37,Chennai,Tamil Nadu,Appliances,Home,Vacuum Cleaner,1,8500,0.0,8854.15,1426.98,Cash,Corporate
+ORD-10803,2025-12-25,CUST-1002,Customer 295,Female,31,Kolkata,West Bengal,Appliances,Home,Room Heater,5,3200,0.15,14461.76,3554.02,Debit Card,Consumer
+ORD-10804,2025-11-17,CUST-1295,Customer 265,Female,40,Pune,Maharashtra,Appliances,Kitchen,Electric Kettle,4,2200,0.15,7357.13,2377.17,UPI,Small Business
+ORD-10805,2025-11-08,CUST-1096,Customer 118,Male,21,Tiruppur,Tamil Nadu,Appliances,Home,Room Heater,2,3200,0.0,6212.62,1313.9,Credit Card,Corporate
+ORD-10806,2025-02-18,CUST-1155,Customer 95,Male,41,Mumbai,Maharashtra,Electronics,Mobiles,Smartphone Y,6,22000,0.1,127498.73,24604.89,Credit Card,Corporate
+ORD-10807,2025-05-02,CUST-1019,Customer 79,Male,28,Tiruppur,Tamil Nadu,Electronics,Laptops,Laptop Air,5,52000,0.1,235673.43,34434.0,Credit Card,Consumer
+ORD-10808,2025-03-21,CUST-1200,Customer 11,Male,42,Chennai,Tamil Nadu,Office Supplies,Paper,Premium Paper,1,850,0.15,749.41,110.3,Debit Card,Small Business
+ORD-10809,2025-11-07,CUST-1196,Customer 48,Male,26,Chennai,Tamil Nadu,Office Supplies,Paper,Premium Paper,3,850,0.15,2319.01,405.49,Cash,Small Business
+ORD-10810,2025-06-22,CUST-1159,Customer 175,Female,30,Bengaluru,Karnataka,Office Supplies,Paper,Photo Paper,3,500,0.15,1182.17,403.55,Debit Card,Consumer
+ORD-10811,2025-10-13,CUST-1030,Customer 151,Male,35,Coimbatore,Tamil Nadu,Appliances,Kitchen,Air Fryer,2,6500,0.15,11551.09,4332.67,Net Banking,Corporate
+ORD-10812,2025-06-26,CUST-1194,Customer 165,Male,20,Surat,Gujarat,Appliances,Kitchen,Air Fryer,5,6500,0.0,35070.09,6981.52,Net Banking,Corporate
+ORD-10813,2025-08-17,CUST-1111,Customer 115,Female,18,Nagpur,Maharashtra,Furniture,Chairs,Visitor Chair,6,4500,0.05,27123.56,4067.35,UPI,Corporate
+ORD-10814,2025-05-10,CUST-1196,Customer 273,Female,44,Delhi,Delhi,Furniture,Tables,Conference Table,6,28000,0.1,145545.42,54728.6,,Consumer
+ORD-10815,2025-05-13,CUST-1170,Customer 277,Male,38,Mumbai,Maharashtra,Office Supplies,Paper,A4 Paper Box,3,650,0.05,1898.62,343.77,Net Banking,Corporate
+ORD-10816,2025-10-26,CUST-1149,Customer 115,Male,34,Hyderabad,Telangana,Electronics,Accessories,USB Hub,6,1800,0.2,8986.9,1919.25,Debit Card,Corporate
+ORD-10817,2025-05-14,CUST-1173,Customer 172,Female,25,Surat,Gujarat,Office Supplies,Stationery,Premium Pens,4,300,0.2,1016.26,165.95,Cash,Consumer
+ORD-10818,2025-05-27,CUST-1004,Customer 285,Female,22,Kochi,Kerala,Furniture,Chairs,Ergonomic Chair,2,12500,0.15,22754.76,7122.51,Debit Card,Consumer
+ORD-10819,2025-01-28,CUST-1127,Customer 261,Male,40,Nagpur,Maharashtra,Office Supplies,Stationery,Marker Set,6,550,0.0,3325.45,544.52,UPI,Small Business
+ORD-10820,2025-06-11,CUST-1285,Customer 253,Male,36,Thiruvananthapuram,Kerala,Furniture,Chairs,Visitor Chair,6,4500,0.1,23100.16,7078.38,Cash,Corporate
+ORD-10821,2025-01-29,CUST-1178,Customer 223,Female,35,Surat,Gujarat,Electronics,Mobiles,Smartphone Z,4,18000,0.05,63662.82,22601.42,Debit Card,Corporate
+ORD-10822,2025-03-07,CUST-1149,Customer 11,Female,42,Mysuru,Karnataka,Appliances,Home,Air Purifier,5,14500,0.1,69199.28,25512.41,Net Banking,Corporate
+ORD-10823,2025-05-05,CUST-1228,Customer 290,Male,28,Hyderabad,Telangana,Electronics,Accessories,USB Hub,7,1800,0.05,12822.28,4135.47,Cash,Corporate
+ORD-10824,2025-01-06,CUST-1247,Customer 92,Female,18,Delhi,Delhi,Office Supplies,Paper,Premium Paper,3,850,0.15,2315.35,518.8,UPI,Corporate
+ORD-10825,2025-10-11,CUST-1268,Customer 65,Male,41,Delhi,Delhi,Furniture,Tables,Office Desk,7,14500,0.1,89426.5,14869.14,Credit Card,Small Business
+ORD-10826,2025-10-25,CUST-1196,Customer 135,Male,36,Pune,Maharashtra,Electronics,Mobiles,Smartphone X,5,28000,0.1,120709.07,18230.79,Credit Card,Consumer
+ORD-10827,2025-03-25,CUST-1165,Customer 115,Male,18,Delhi,Delhi,Appliances,Kitchen,Air Fryer,5,6500,0.0,34400.85,5258.84,Net Banking,Small Business
+ORD-10828,2025-01-11,CUST-1177,Customer 74,Male,26,Bengaluru,Karnataka,Appliances,Kitchen,Air Fryer,1,6500,0.1,6114.64,1298.8,UPI,Consumer
+ORD-10829,2025-12-22,CUST-1281,Customer 30,Male,34,Ahmedabad,Gujarat,Furniture,Chairs,Ergonomic Chair,7,12500,0.1,76410.17,20751.53,Credit Card,Corporate
+ORD-10830,2025-07-09,CUST-1173,Customer 214,Male,28,Mumbai,Maharashtra,Electronics,Accessories,Wireless Mouse,4,1200,0.15,3821.98,914.07,Net Banking,Small Business
+ORD-10831,2025-11-05,CUST-1062,Customer 117,Male,24,Ahmedabad,Gujarat,Electronics,Accessories,Keyboard,1,3200,0.05,2936.32,1003.64,Net Banking,Consumer
+ORD-10832,2025-01-06,CUST-1242,Customer 138,Female,41,Nagpur,Maharashtra,Furniture,Tables,Office Desk,5,14500,0.2,60485.53,22719.94,Debit Card,Small Business
+ORD-10833,2025-04-06,CUST-1204,Customer 292,Female,37,Thiruvananthapuram,Kerala,Furniture,Tables,Office Desk,4,14500,0.1,52564.93,17262.66,Net Banking,Corporate
+ORD-10834,2025-11-20,CUST-1193,Customer 155,Male,38,Ahmedabad,Gujarat,Office Supplies,Paper,A4 Paper Box,7,650,0.05,4357.56,1626.81,Cash,Corporate
+ORD-10835,2025-02-19,CUST-1147,Customer 12,Male,47,Hyderabad,Telangana,Appliances,Kitchen,Air Fryer,4,6500,0.1,22798.27,3864.43,Net Banking,Consumer
+ORD-10836,2025-11-24,CUST-1219,Customer 76,Female,37,Mysuru,Karnataka,Electronics,Laptops,Laptop Pro,7,65000,0.0,480649.52,93364.23,Debit Card,Corporate
+ORD-10837,2025-11-29,CUST-1005,Customer 203,Male,41,Madurai,Tamil Nadu,Electronics,Laptops,Laptop Air,3,52000,0.1,138486.6,28584.62,Net Banking,Consumer
+ORD-10838,2025-10-15,CUST-1170,Customer 110,Female,25,Kolkata,West Bengal,Appliances,Home,Air Purifier,5,14500,0.1,65071.2,17576.28,Cash,Small Business
+ORD-10839,2025-03-02,CUST-1156,Customer 51,Female,48,Bengaluru,Karnataka,Electronics,Mobiles,Smartphone X,6,28000,0.05,166772.0,39513.08,UPI,Consumer
+ORD-10840,2025-04-10,CUST-1215,Customer 47,Male,47,Mumbai,Maharashtra,Office Supplies,Stationery,Premium Pens,3,300,0.05,913.03,200.24,Net Banking,Consumer
+ORD-10841,2025-02-18,CUST-1076,Customer 1,Female,40,Kochi,Kerala,Appliances,Home,Vacuum Cleaner,2,8500,0.1,15923.02,4036.93,Cash,Corporate
+ORD-10842,2025-10-21,CUST-1113,Customer 292,Male,34,Madurai,Tamil Nadu,Office Supplies,Stationery,Premium Pens,3,300,0.05,897.95,147.21,,Consumer
+ORD-10843,2025-07-21,CUST-1235,Customer 213,Male,46,Surat,Gujarat,Appliances,Home,Air Purifier,1,14500,0.1,13865.44,4404.2,Debit Card,Corporate
+ORD-10844,2025-06-29,CUST-1216,Customer 105,Male,20,Delhi,Delhi,Appliances,Home,Vacuum Cleaner,2,8500,0.05,14935.43,2483.68,Cash,Consumer
+ORD-10845,2025-06-12,CUST-1214,Customer 209,Female,55,Bengaluru,Karnataka,Electronics,Accessories,Wireless Mouse,2,1200,0.15,2167.05,581.99,UPI,Consumer
+ORD-10846,2025-01-17,CUST-1165,Customer 98,Female,32,Tiruppur,Tamil Nadu,Electronics,Mobiles,Smartphone Z,6,18000,0.2,91138.94,25200.7,Net Banking,Small Business
+ORD-10847,2025-08-20,CUST-1079,Customer 240,Female,18,Kolkata,West Bengal,Office Supplies,Stationery,Premium Pens,4,300,0.05,1159.75,232.01,Net Banking,Corporate
+ORD-10848,2025-01-31,CUST-1110,Customer 260,Female,36,Kochi,Kerala,Office Supplies,Stationery,Marker Set,1,550,0.05,508.09,178.42,Net Banking,Small Business
+ORD-10849,2025-02-21,CUST-1299,Customer 275,Male,43,Mysuru,Karnataka,Furniture,Tables,Office Desk,5,14500,0.1,65715.78,13079.49,Cash,Consumer
+ORD-10850,2025-12-29,CUST-1250,Customer 76,Male,35,Tiruppur,Tamil Nadu,Furniture,Chairs,Office Chair,4,8500,0.15,29902.03,7144.98,Cash,Consumer
+ORD-10851,2025-04-15,CUST-1049,Customer 300,Male,31,Tiruppur,Tamil Nadu,Office Supplies,Stationery,Marker Set,7,550,0.2,3105.0,760.16,Debit Card,Consumer
+ORD-10852,2025-11-30,CUST-1058,Customer 164,Male,29,Bengaluru,Karnataka,Office Supplies,Paper,A4 Paper Box,3,650,0.1,1745.16,599.43,Credit Card,Consumer
+ORD-10853,2025-04-25,CUST-1083,Customer 201,Male,39,Mysuru,Karnataka,Office Supplies,Stationery,Marker Set,6,550,0.0,3215.56,1073.32,Net Banking,Corporate
+ORD-10854,2025-10-17,CUST-1221,Customer 12,Male,31,Ahmedabad,Gujarat,Electronics,Mobiles,Smartphone Y,2,22000,0.05,38549.95,13754.02,Cash,Small Business
+ORD-10855,2025-05-18,CUST-1295,Customer 152,Male,32,Delhi,Delhi,Furniture,Tables,Study Table,2,7500,0.0,15107.11,2246.11,Credit Card,Corporate
+ORD-10856,2025-09-06,CUST-1147,Customer 68,Other,23,Ahmedabad,Gujarat,Furniture,Chairs,Office Chair,6,8500,0.0,52933.28,17349.83,Credit Card,Corporate
+ORD-10857,2025-09-02,CUST-1116,Customer 272,Female,40,Surat,Gujarat,Electronics,Accessories,Keyboard,4,3200,0.1,11191.98,2501.94,Cash,Corporate
+ORD-10858,2025-01-01,CUST-1294,Customer 296,Female,44,Surat,Gujarat,Office Supplies,Paper,Photo Paper,2,500,0.2,741.7,276.65,Debit Card,Small Business
+ORD-10859,2025-01-02,CUST-1154,Customer 200,Female,40,Mysuru,Karnataka,Furniture,Tables,Study Table,3,7500,0.05,20038.23,7143.17,UPI,Consumer
+ORD-10860,2025-07-21,CUST-1276,Customer 58,Female,23,Thiruvananthapuram,Kerala,Office Supplies,Stationery,Notebook Pack,2,450,0.15,783.78,177.38,UPI,Consumer
+ORD-10861,2025-10-16,CUST-1044,Customer 27,Male,26,Kolkata,West Bengal,Electronics,Accessories,Keyboard,3,3200,0.1,9102.39,1443.93,Cash,Consumer
+ORD-10862,2025-09-17,CUST-1066,Customer 282,Female,38,Surat,Gujarat,Office Supplies,Paper,Photo Paper,7,500,0.1,3102.79,1043.65,Debit Card,Consumer
+ORD-10863,2025-01-01,CUST-1001,Customer 39,Male,50,Kochi,Kerala,Office Supplies,Stationery,Premium Pens,5,300,0.05,1493.35,367.56,Cash,Corporate
+ORD-10864,2025-08-06,CUST-1176,Customer 142,Female,39,Hyderabad,Telangana,Furniture,Chairs,Ergonomic Chair,6,12500,0.0,78693.83,24410.77,UPI,Consumer
+ORD-10865,2025-01-26,CUST-1235,Customer 137,Male,34,Kolkata,West Bengal,Electronics,Mobiles,Smartphone X,7,28000,0.1,173863.9,60068.18,UPI,Consumer
+ORD-10866,2025-05-14,CUST-1099,Customer 290,Female,28,Nagpur,Maharashtra,Furniture,Chairs,Office Chair,4,8500,0.15,29780.97,5319.16,Cash,Consumer
+ORD-10867,2025-04-01,CUST-1052,Customer 292,Female,28,Hyderabad,Telangana,Appliances,Kitchen,Mixer Grinder,3,4200,0.05,12103.7,3667.67,Credit Card,Consumer
+ORD-10868,2025-04-17,CUST-1103,Customer 165,Female,38,Kolkata,West Bengal,Electronics,Laptops,Laptop Air,4,52000,0.05,206431.57,37435.12,Debit Card,Small Business
+ORD-10869,2025-04-05,CUST-1048,Customer 215,Male,23,Hyderabad,Telangana,Office Supplies,Stationery,Marker Set,4,550,0.0,2341.37,473.78,UPI,Consumer
+ORD-10870,2025-07-11,CUST-1258,Customer 28,Male,44,Delhi,Delhi,Electronics,Mobiles,Smartphone Z,2,18000,0.1,29898.72,5050.87,Credit Card,Consumer
+ORD-10871,2025-12-30,CUST-1142,Customer 37,Female,29,Surat,Gujarat,Furniture,Tables,Conference Table,2,28000,0.05,54626.94,19291.13,Credit Card,Consumer
+ORD-10872,2025-08-20,CUST-1259,Customer 129,Male,45,Mumbai,Maharashtra,Office Supplies,Stationery,Premium Pens,7,300,0.15,1695.25,543.78,Net Banking,Consumer
+ORD-10873,2025-02-15,CUST-1150,Customer 91,Female,28,Ahmedabad,Gujarat,Electronics,Mobiles,Smartphone X,7,28000,0.1,166998.6,28341.83,Net Banking,Consumer
+ORD-10874,2025-06-08,CUST-1083,Customer 220,Male,35,Madurai,Tamil Nadu,Office Supplies,Paper,A4 Paper Box,5,650,0.1,3129.92,820.59,Debit Card,Small Business
+ORD-10875,2025-04-06,CUST-1019,Customer 50,Male,28,Ahmedabad,Gujarat,Office Supplies,Paper,Premium Paper,4,850,0.15,2891.73,436.52,UPI,Consumer
+ORD-10876,2025-09-04,CUST-1159,Customer 263,Male,52,Kolkata,West Bengal,Office Supplies,Paper,Premium Paper,5,850,0.0,4288.96,869.53,Net Banking,Consumer
+ORD-10877,2025-07-03,CUST-1142,Customer 155,Male,19,Kochi,Kerala,Office Supplies,Paper,Photo Paper,5,500,0.0,2385.75,391.42,Debit Card,Small Business
+ORD-10878,2025-02-09,CUST-1240,Customer 73,Female,35,Hyderabad,Telangana,Furniture,Tables,Office Desk,4,14500,0.0,62291.79,16016.99,Credit Card,Consumer
+ORD-10879,2025-06-25,CUST-1108,customer 223,Male,48,Nagpur,Maharashtra,Furniture,Chairs,Visitor Chair,3,4500,0.1,12461.39,2153.35,UPI,Small Business
+ORD-10880,2025-10-24,CUST-1129,Customer 183,Female,37,Kolkata,West Bengal,Furniture,Chairs,Visitor Chair,3,4500,0.05,12110.2,3708.54,UPI,Small Business
+ORD-10881,2025-05-29,CUST-1187,Customer 208,Female,35,Hyderabad,Telangana,Office Supplies,Paper,A4 Paper Box,7,650,0.05,4207.81,1509.53,Net Banking,Consumer
+ORD-10882,2025-06-14,CUST-1241,Customer 77,Male,22,Hyderabad,Telangana,Office Supplies,Paper,A4 Paper Box,1,650,0.0,608.27,104.29,Cash,Corporate
+ORD-10883,2025-03-14,CUST-1243,Customer 91,Female,19,Hyderabad,Telangana,Furniture,Tables,Office Desk,1,14500,0.05,13782.01,4188.51,Cash,Small Business
+ORD-10884,2025-10-26,CUST-1238,Customer 64,Female,28,Hyderabad,Telangana,Electronics,Laptops,Laptop Pro,4,65000,0.1,233757.08,36392.6,Cash,Consumer
+ORD-10885,2025-06-12,CUST-1058,Customer 270,Male,24,Thiruvananthapuram,Kerala,Furniture,Chairs,Visitor Chair,6,4500,0.05,26793.39,9647.83,Credit Card,Consumer
+ORD-10886,2025-10-30,CUST-1287,Customer 51,Female,42,Madurai,Tamil Nadu,Appliances,Kitchen,Electric Kettle,5,2200,0.1,10613.93,1802.14,Debit Card,Consumer
+ORD-10887,2025-09-21,CUST-1130,Customer 243,Male,46,Hyderabad,Telangana,Furniture,Tables,Conference Table,5,28000,0.0,145206.12,50570.3,UPI,Corporate
+ORD-10888,2025-08-03,CUST-1055,Customer 54,Female,25,Mumbai,Maharashtra,Electronics,Laptops,Laptop Pro,7,65000,0.05,451023.98,64052.89,Credit Card,Consumer
+ORD-10889,2025-09-13,CUST-1018,Customer 125,Male,32,Bengaluru,Karnataka,Electronics,Mobiles,Smartphone Y,6,22000,0.1,125981.55,31809.86,UPI,Consumer
+ORD-10890,2025-08-30,CUST-1196,Customer 234,Male,45,Kolkata,West Bengal,Office Supplies,Paper,A4 Paper Box,1,650,0.05,587.06,154.15,Cash,Consumer
+ORD-10891,2025-09-07,CUST-1098,Customer 97,Female,27,Hyderabad,Telangana,Electronics,Mobiles,Smartphone X,4,28000,0.1,93514.58,34501.96,Cash,Small Business
+ORD-10892,2025-11-02,CUST-1284,Customer 240,Female,21,Hyderabad,Telangana,Office Supplies,Paper,A4 Paper Box,7,650,0.05,4333.22,1423.1,Credit Card,Small Business
+ORD-10893,2025-06-21,CUST-1291,Customer 140,Female,22,Madurai,Tamil Nadu,Office Supplies,Paper,A4 Paper Box,2,650,0.0,1330.86,217.3,Credit Card,Small Business
+ORD-10894,2025-11-12,CUST-1268,Customer 66,Male,40,Nagpur,Maharashtra,Office Supplies,Stationery,Marker Set,4,550,0.05,2092.28,601.22,Debit Card,Consumer
+ORD-10895,2025-12-11,CUST-1127,Customer 220,Male,25,Surat,Gujarat,Electronics,Mobiles,Smartphone X,4,28000,0.1,93148.64,23727.54,Credit Card,Consumer
+ORD-10896,2025-03-03,CUST-1075,Customer 25,Male,24,Madurai,Tamil Nadu,Electronics,Laptops,Laptop Pro,3,65000,0.15,170873.38,52035.69,Cash,Consumer
+ORD-10897,2025-04-18,CUST-1203,Customer 71,Male,45,Delhi,Delhi,Furniture,Chairs,Visitor Chair,6,4500,0.05,27313.54,6954.89,Cash,Consumer
+ORD-10898,2025-03-03,CUST-1045,Customer 62,Female,56,Hyderabad,Telangana,Electronics,Accessories,USB Hub,6,1800,0.1,10158.23,2350.42,UPI,Corporate
+ORD-10899,2025-06-16,CUST-1237,Customer 110,Male,21,Hyderabad,Telangana,Appliances,Kitchen,Electric Kettle,2,2200,0.05,3845.66,1430.27,Net Banking,Corporate
+ORD-10900,2025-09-02,CUST-1281,Customer 81,Male,39,Kochi,Kerala,Electronics,Laptops,Laptop Pro,2,65000,0.2,103665.84,14579.0,Credit Card,Consumer
+ORD-10901,2025-11-26,CUST-1205,Customer 171,Female,32,Delhi,Delhi,Appliances,Kitchen,Mixer Grinder,6,4200,0.1,22436.95,3751.12,Debit Card,Consumer
+ORD-10902,2025-05-05,CUST-1101,Customer 280,Female,40,Hyderabad,Telangana,Office Supplies,Stationery,Premium Pens,5,300,0.2,1106.54,407.31,Debit Card,Corporate
+ORD-10903,2025-08-31,CUST-1110,Customer 49,Male,44,Kolkata,West Bengal,Electronics,Mobiles,Smartphone Y,6,22000,0.05,133195.15,35737.92,Net Banking,Consumer
+ORD-10904,2025-12-11,CUST-1177,Customer 97,Male,30,Ahmedabad,Gujarat,Electronics,Laptops,Laptop Pro,6,65000,0.05,351099.49,86985.19,Cash,Consumer
+ORD-10905,2025-02-25,CUST-1221,Customer 111,Female,22,Thiruvananthapuram,Kerala,Electronics,Laptops,Laptop Pro,1,65000,0.15,53414.02,20198.18,Credit Card,Consumer
+ORD-10906,2025-11-24,CUST-1148,Customer 294,Female,33,Kolkata,West Bengal,Electronics,Laptops,Business Laptop,5,58000,0.0,293003.87,84877.34,Credit Card,Corporate
+ORD-10907,2025-08-24,CUST-1098,Customer 296,Male,37,Ahmedabad,Gujarat,Appliances,Kitchen,Electric Kettle,1,2200,0.0,2024.63,412.98,UPI,Corporate
+ORD-10908,2025-07-27,CUST-1108,Customer 154,Male,26,Mysuru,Karnataka,Electronics,Accessories,Wireless Mouse,5,1200,0.1,5020.41,791.17,Net Banking,Corporate
+ORD-10909,2025-05-27,CUST-1012,Customer 271,Male,36,Hyderabad,Telangana,Appliances,Home,Vacuum Cleaner,3,8500,0.05,23088.98,4461.38,Credit Card,Corporate
+ORD-10910,2025-07-07,CUST-1182,Customer 100,Male,32,Madurai,Tamil Nadu,Furniture,Tables,Conference Table,3,28000,0.05,75860.18,13294.37,Net Banking,Consumer
+ORD-10911,2025-06-18,CUST-1056,Customer 23,Male,18,Delhi,Delhi,Appliances,Kitchen,Mixer Grinder,3,4200,0.15,10194.72,2884.23,Debit Card,Consumer
+ORD-10912,2025-12-21,CUST-1214,Customer 247,Male,27,Thiruvananthapuram,Kerala,Appliances,Home,Room Heater,3,3200,0.05,8596.0,2441.77,Credit Card,Corporate
+ORD-10913,2025-12-22,CUST-1237,Customer 157,Female,32,Kolkata,West Bengal,Furniture,Chairs,Visitor Chair,4,4500,0.1,17339.23,3516.56,Debit Card,Corporate
+ORD-10914,2025-05-11,CUST-1287,Customer 174,Male,41,Thiruvananthapuram,Kerala,Electronics,Mobiles,Smartphone X,5,28000,0.1,125229.31,38465.42,Debit Card,Corporate
+ORD-10915,2025-07-27,CUST-1226,Customer 234,Male,33,Thiruvananthapuram,Kerala,Appliances,Kitchen,Mixer Grinder,1,4200,0.05,4050.62,591.97,Debit Card,Consumer
+ORD-10916,2025-02-23,CUST-1068,Customer 160,Female,32,Thiruvananthapuram,Kerala,Office Supplies,Stationery,Notebook Pack,5,450,0.1,2065.17,650.21,Credit Card,Consumer
+ORD-10917,2025-07-18,CUST-1137,Customer 262,Female,33,Hyderabad,Telangana,Electronics,Mobiles,Smartphone X,6,28000,0.05,151223.01,49353.32,Net Banking,Consumer
+ORD-10918,2025-12-05,CUST-1105,Customer 176,Male,28,Thiruvananthapuram,Kerala,Electronics,Accessories,Keyboard,1,3200,0.05,3231.25,505.61,UPI,Consumer
+ORD-10919,2025-12-10,CUST-1136,Customer 274,Male,56,Madurai,Tamil Nadu,Furniture,Tables,Conference Table,4,28000,0.05,99472.97,30184.12,Cash,Consumer
+ORD-10920,2025-04-02,CUST-1287,Customer 250,Male,31,Pune,Maharashtra,Furniture,Tables,Office Desk,6,14500,0.05,79020.11,16074.24,Net Banking,Small Business
+ORD-10921,2025-11-17,CUST-1055,Customer 268,Female,43,Delhi,Delhi,Electronics,Mobiles,Smartphone X,6,28000,0.05,167314.81,39695.16,UPI,Consumer
+ORD-10922,2025-04-05,CUST-1263,Customer 120,Female,40,Tiruppur,Tamil Nadu,Furniture,Chairs,Ergonomic Chair,7,12500,0.1,74476.05,22462.34,Credit Card,Consumer
+ORD-10923,2025-11-03,CUST-1139,Customer 109,Male,18,Kochi,Kerala,Office Supplies,Paper,A4 Paper Box,1,650,0.1,554.43,205.29,Cash,Corporate
+ORD-10924,2025-10-28,CUST-1147,Customer 192,Other,37,Delhi,Delhi,Electronics,Laptops,Laptop Air,6,52000,0.05,289433.73,88292.09,Net Banking,Small Business
+ORD-10925,2025-07-19,CUST-1125,Customer 39,Male,41,Thiruvananthapuram,Kerala,Office Supplies,Stationery,Marker Set,1,550,0.15,496.22,116.38,Cash,Consumer
+ORD-10926,2025-11-10,CUST-1211,Customer 203,Female,32,Hyderabad,Telangana,Furniture,Tables,Conference Table,7,28000,0.05,199922.72,53466.1,Credit Card,Corporate
+ORD-10927,2025-02-08,CUST-1024,Customer 181,Male,26,Mysuru,Karnataka,Electronics,Laptops,Laptop Air,5,52000,0.0,246594.27,38122.52,Cash,Small Business
+ORD-10928,2025-06-17,CUST-1124,Customer 92,Male,37,Hyderabad,Telangana,Office Supplies,Paper,A4 Paper Box,7,650,0.0,4211.11,1176.61,Credit Card,Consumer
+ORD-10929,2025-06-22,CUST-1141,Customer 90,Male,22,Hyderabad,Telangana,Office Supplies,Paper,Photo Paper,5,500,0.15,2054.22,584.32,UPI,Corporate
+ORD-10930,2025-08-30,CUST-1234,Customer 57,Female,29,Mysuru,Karnataka,Electronics,Mobiles,Smartphone X,7,28000,0.15,166785.16,29277.23,Cash,Corporate
+ORD-10931,2025-10-13,CUST-1026,Customer 222,Female,28,Surat,Gujarat,Electronics,Accessories,Wireless Mouse,6,1200,0.05,7151.77,1421.07,UPI,Small Business
+ORD-10932,2025-12-23,CUST-1088,Customer 196,Female,44,Delhi,Delhi,Furniture,Tables,Study Table,1,7500,0.15,6091.25,1807.74,Debit Card,Corporate
+ORD-10933,2025-11-06,CUST-1262,Customer 139,Male,36,Thiruvananthapuram,Kerala,Furniture,Tables,Office Desk,5,14500,0.1,60826.54,15152.23,Credit Card,Consumer
+ORD-10934,2025-04-23,CUST-1259,Customer 165,Male,39,Mysuru,Karnataka,Furniture,Chairs,Ergonomic Chair,3,12500,0.1,31496.59,7746.39,Debit Card,Corporate
+ORD-10935,2025-09-02,CUST-1028,Customer 106,Male,28,Kolkata,West Bengal,Furniture,Tables,Study Table,4,7500,0.1,27046.77,4323.22,Cash,Consumer
+ORD-10936,2025-06-29,CUST-1050,Customer 73,Female,40,Delhi,Delhi,Electronics,Mobiles,Smartphone X,2,28000,0.0,60380.13,19057.26,Credit Card,Consumer
+ORD-10937,2025-12-21,CUST-1127,Customer 177,Male,29,Ahmedabad,Gujarat,Electronics,Laptops,Laptop Air,5,52000,0.0,264509.88,52139.31,UPI,Small Business
+ORD-10938,2025-10-28,CUST-1008,Customer 282,Other,34,Chennai,Tamil Nadu,Electronics,Mobiles,Smartphone X,1,28000,0.15,23039.52,4663.37,Credit Card,Consumer
+ORD-10939,2025-03-03,CUST-1044,Customer 39,Male,36,Kochi,Kerala,Office Supplies,Stationery,Premium Pens,5,300,0.05,1450.11,448.4,UPI,Corporate
+ORD-10940,2025-02-28,CUST-1271,Customer 297,Male,41,Thiruvananthapuram,Kerala,Furniture,Chairs,Ergonomic Chair,2,12500,0.05,25207.45,9271.04,Cash,Corporate
+ORD-10941,2025-05-18,CUST-1113,Customer 170,Female,37,Bengaluru,Karnataka,Electronics,Accessories,USB Hub,2,1800,0.15,3183.7,757.41,Credit Card,Corporate
+ORD-10942,2025-01-27,CUST-1247,Customer 292,Female,32,Delhi,Delhi,Appliances,Kitchen,Electric Kettle,4,2200,0.05,7733.47,2509.06,Credit Card,Consumer
+ORD-10943,2025-09-17,CUST-1143,Customer 175,Male,18,Tiruppur,Tamil Nadu,Appliances,Home,Air Purifier,7,14500,0.05,100846.84,16977.23,UPI,Consumer
+ORD-10944,2025-11-01,CUST-1194,Customer 103,Male,18,Chennai,Tamil Nadu,Appliances,Home,Room Heater,4,3200,0.1,11571.56,2428.93,Credit Card,Consumer
+ORD-10945,2025-10-30,CUST-1083,Customer 294,Male,39,Tiruppur,Tamil Nadu,Furniture,Chairs,Visitor Chair,6,4500,0.1,25313.81,9203.66,Cash,Small Business
+ORD-10946,2025-09-11,CUST-1294,Customer 212,Male,29,Surat,Gujarat,Electronics,Accessories,USB Hub,3,1800,0.05,5492.71,1991.04,Credit Card,Small Business
+ORD-10947,2025-01-04,CUST-1063,Customer 119,Male,36,Nagpur,Maharashtra,Electronics,Laptops,Laptop Pro,4,65000,0.05,258240.7,43353.96,Cash,Small Business
+ORD-10948,2025-07-24,CUST-1297,Customer 196,Male,44,Hyderabad,Telangana,Furniture,Tables,Study Table,4,7500,0.1,25162.12,7085.51,Credit Card,Consumer
+ORD-10949,2025-04-02,CUST-1163,Customer 219,Male,19,Chennai,Tamil Nadu,Furniture,Chairs,Office Chair,7,8500,0.2,43848.46,8093.38,Net Banking,Consumer
+ORD-10950,2025-06-23,CUST-1090,Customer 215,Other,34,Surat,Gujarat,Electronics,Mobiles,Smartphone Z,4,18000,0.15,59703.6,14891.09,Credit Card,Corporate
+ORD-10951,2025-05-23,CUST-1233,Customer 79,Male,35,Hyderabad,Telangana,Furniture,Tables,Study Table,6,7500,0.0,41631.3,10017.68,Net Banking,Consumer
+ORD-10952,2025-03-11,CUST-1049,Customer 50,Female,21,Mumbai,Maharashtra,Electronics,Mobiles,Smartphone Y,7,22000,0.15,141132.09,24126.53,Net Banking,Consumer
+ORD-10953,2025-11-29,CUST-1228,Customer 226,Female,33,Mumbai,Maharashtra,Furniture,Tables,Study Table,7,7500,0.05,48818.75,16264.1,Credit Card,Small Business
+ORD-10954,2025-12-21,CUST-1254,Customer 227,Male,40,Delhi,Delhi,Electronics,Laptops,Laptop Air,7,52000,0.1,324635.79,50452.5,Net Banking,Corporate
+ORD-10955,2025-01-16,CUST-1067,Customer 271,Female,24,Surat,Gujarat,Furniture,Chairs,Visitor Chair,7,4500,0.15,28737.67,10302.23,Net Banking,Corporate
+ORD-10956,2025-06-28,CUST-1037,Customer 270,Male,37,Kochi,Kerala,Furniture,Chairs,Visitor Chair,6,4500,0.05,26952.14,9655.78,Net Banking,Consumer
+ORD-10957,2025-06-08,CUST-1122,Customer 223,Female,25,Coimbatore,Tamil Nadu,Office Supplies,Stationery,Marker Set,3,550,0.15,1413.71,346.64,Net Banking,Consumer
+ORD-10958,2025-06-23,CUST-1146,Customer 117,Female,45,Pune,Maharashtra,Electronics,Accessories,Keyboard,5,3200,0.1,14121.56,4616.09,Credit Card,Small Business
+ORD-10959,2025-08-10,CUST-1062,Customer 83,Female,45,Pune,Maharashtra,Electronics,Mobiles,Smartphone X,2,28000,0.0,53953.45,12144.21,Cash,Small Business
+ORD-10960,2025-12-03,CUST-1146,Customer 168,Female,50,Mysuru,Karnataka,Office Supplies,Stationery,Marker Set,7,550,0.05,3665.97,1265.99,Net Banking,Corporate
+ORD-10961,2025-09-26,CUST-1280,Customer 181,Male,20,Hyderabad,Telangana,Office Supplies,Paper,A4 Paper Box,5,650,0.15,2792.58,440.93,Debit Card,Corporate
+ORD-10962,2025-12-02,CUST-1053,Customer 79,Male,40,Delhi,Delhi,Furniture,Chairs,Visitor Chair,4,4500,0.05,16179.62,5907.92,Cash,Consumer
+ORD-10963,2025-05-11,CUST-1258,Customer 13,Female,26,Mysuru,Karnataka,Furniture,Tables,Study Table,1,7500,0.1,6572.21,1695.48,UPI,Consumer
+ORD-10964,2025-01-17,CUST-1178,Customer 153,Female,44,Tiruppur,Tamil Nadu,Electronics,Mobiles,Smartphone Y,1,22000,0.0,23466.43,4755.2,UPI,Consumer
+ORD-10965,2025-08-28,CUST-1131,Customer 161,Female,38,Kolkata,West Bengal,Furniture,Tables,Conference Table,1,28000,0.2,20687.93,3821.6,UPI,Consumer
+ORD-10966,2025-01-27,CUST-1239,Customer 201,Male,34,Nagpur,Maharashtra,Furniture,Chairs,Ergonomic Chair,1,12500,0.2,10774.48,3482.98,UPI,Consumer
+ORD-10967,2025-11-28,CUST-1254,Customer 189,Male,37,Delhi,Delhi,Office Supplies,Paper,Premium Paper,4,850,0.1,3239.32,524.69,Debit Card,Small Business
+ORD-10968,2025-05-24,CUST-1298,Customer 234,Male,28,Hyderabad,Telangana,Furniture,Tables,Study Table,5,7500,0.1,34357.59,7690.15,Net Banking,Consumer
+ORD-10969,2025-01-30,CUST-1215,Customer 99,Female,40,Delhi,Delhi,Electronics,Laptops,Business Laptop,1,58000,0.05,55331.99,15058.66,Cash,Corporate
+ORD-10970,2025-05-24,CUST-1266,Customer 5,Male,51,Hyderabad,Telangana,Electronics,Accessories,Wireless Mouse,4,1200,0.15,4324.48,1432.74,Credit Card,Small Business
+ORD-10971,2025-04-21,CUST-1205,Customer 110,Male,30,Coimbatore,Tamil Nadu,Electronics,Mobiles,Smartphone Z,5,18000,0.15,79652.35,16854.74,UPI,Consumer
+ORD-10972,2025-09-01,CUST-1131,Customer 52,Male,29,Mumbai,Maharashtra,Appliances,Home,Air Purifier,4,14500,0.05,55716.3,20130.47,Cash,Small Business
+ORD-10973,2025-08-27,CUST-1004,Customer 273,Female,32,Kochi,Kerala,Electronics,Mobiles,Smartphone Z,7,18000,0.1,116473.79,38868.82,UPI,Corporate
+ORD-10974,2025-11-01,CUST-1115,Customer 108,Female,44,Kochi,Kerala,Furniture,Tables,Office Desk,4,14500,0.1,53846.72,9823.86,Debit Card,Small Business
+ORD-10975,2025-11-06,CUST-1022,Customer 37,Male,37,Surat,Gujarat,Electronics,Accessories,USB Hub,3,1800,0.0,5169.09,874.49,Debit Card,Small Business
+ORD-10976,2025-09-27,CUST-1013,Customer 293,Male,48,Nagpur,Maharashtra,Electronics,Laptops,Laptop Pro,3,65000,0.2,163249.54,50670.19,UPI,Consumer
+ORD-10977,2025-10-27,CUST-1166,Customer 79,Male,35,Bengaluru,Karnataka,Electronics,Accessories,Keyboard,3,3200,0.05,9088.72,1280.03,Debit Card,Corporate
+ORD-10978,2025-05-14,CUST-1298,Customer 273,Male,23,Kolkata,West Bengal,Furniture,Chairs,Ergonomic Chair,1,12500,0.2,9973.37,3182.04,Net Banking,Corporate
+ORD-10979,2025-05-14,CUST-1083,Customer 167,Female,43,Delhi,Delhi,Appliances,Kitchen,Mixer Grinder,7,4200,0.1,28359.03,8591.55,Credit Card,Small Business
+ORD-10980,2025-03-18,CUST-1164,Customer 167,Male,40,Ahmedabad,Gujarat,Furniture,Tables,Conference Table,1,28000,0.15,23541.39,8716.29,Cash,Consumer
+ORD-10981,2025-01-21,CUST-1118,Customer 69,Female,21,Nagpur,Maharashtra,Office Supplies,Paper,Photo Paper,7,500,0.1,3002.99,543.48,Net Banking,Consumer
+ORD-10982,2025-04-10,CUST-1191,Customer 196,Female,22,Delhi,Delhi,Appliances,Kitchen,Electric Kettle,7,2200,0.05,14931.84,5044.02,Debit Card,Consumer
+ORD-10983,2025-12-19,CUST-1020,Customer 71,Other,42,Chennai,Tamil Nadu,Electronics,Laptops,Business Laptop,3,58000,0.1,154707.76,57205.93,UPI,Small Business
+ORD-10984,2025-11-18,CUST-1270,Customer 149,Male,34,Thiruvananthapuram,Kerala,Appliances,Kitchen,Electric Kettle,4,2200,0.05,8825.36,2818.96,Cash,Consumer
+ORD-10985,2025-12-24,CUST-1264,Customer 112,Male,28,Mysuru,Karnataka,Office Supplies,Stationery,Notebook Pack,5,450,0.2,1893.15,328.29,UPI,Consumer
+ORD-10986,2025-12-17,CUST-1247,Customer 10,Male,34,Kochi,Kerala,Electronics,Mobiles,Smartphone Z,1,18000,0.05,17927.28,5550.65,Credit Card,Corporate
+ORD-10987,2025-02-12,CUST-1032,Customer 32,Female,21,Coimbatore,Tamil Nadu,Office Supplies,Paper,Photo Paper,4,500,0.0,1940.61,348.74,Net Banking,Corporate
+ORD-10988,2025-01-26,CUST-1193,Customer 90,Female,27,Kochi,Kerala,Electronics,Accessories,Wireless Mouse,4,1200,0.1,4058.03,589.88,Debit Card,Consumer
+ORD-10989,2025-08-16,CUST-1183,Customer 200,Male,34,Hyderabad,Telangana,Office Supplies,Paper,Premium Paper,1,850,0.2,652.98,128.78,Debit Card,Consumer
+ORD-10990,2025-11-20,CUST-1082,Customer 279,Female,38,Surat,Gujarat,Electronics,Laptops,Laptop Pro,7,65000,0.05,406139.83,114034.0,Cash,Consumer
+ORD-10991,2025-05-19,CUST-1236,Customer 275,Male,53,Surat,Gujarat,Electronics,Mobiles,Smartphone Y,7,22000,0.15,141131.27,49316.57,Debit Card,Consumer
+ORD-10992,2025-02-20,CUST-1171,Customer 137,Female,42,Tiruppur,Tamil Nadu,Office Supplies,Paper,Premium Paper,2,850,0.2,1449.43,308.44,Debit Card,Corporate
+ORD-10993,2025-09-29,CUST-1004,Customer 169,Male,47,Ahmedabad,Gujarat,Office Supplies,Paper,A4 Paper Box,1,650,0.0,662.83,149.13,Credit Card,Consumer
+ORD-10994,2025-11-23,CUST-1076,Customer 119,Male,27,Delhi,Delhi,Electronics,Accessories,Keyboard,4,3200,0.05,12517.96,2254.09,Cash,Corporate
+ORD-10995,2025-06-03,CUST-1094,Customer 85,Female,20,Ahmedabad,Gujarat,Furniture,Chairs,Visitor Chair,4,4500,0.0,19160.17,3192.6,Net Banking,Consumer
+ORD-10996,2025-04-27,CUST-1148,Customer 82,Male,33,Kochi,Kerala,Office Supplies,Stationery,Notebook Pack,5,450,0.1,1996.83,703.46,Net Banking,Consumer
+ORD-10997,2025-12-30,CUST-1028,Customer 15,Male,28,Delhi,Delhi,Office Supplies,Stationery,Notebook Pack,6,450,0.15,2348.98,383.57,Net Banking,Consumer
+ORD-10998,2025-04-10,CUST-1279,Customer 120,Male,32,Kochi,Kerala,Furniture,Tables,Study Table,6,7500,0.0,45399.68,10676.09,Debit Card,Corporate
+ORD-10999,2025-06-03,CUST-1222,Customer 141,Male,38,Surat,Gujarat,Electronics,Accessories,USB Hub,2,1800,0.1,3118.86,612.14,Cash,Consumer
+ORD-11000,2025-08-16,CUST-1079,Customer 102,Female,43,Kolkata,West Bengal,Office Supplies,Paper,A4 Paper Box,2,650,0.05,1272.82,320.68,Credit Card,Small Business
+ORD-11001,2025-05-14,CUST-1274,Customer 216,Female,25,Kochi,Kerala,Furniture,Chairs,Ergonomic Chair,7,12500,0.0,83348.2,15583.31,Cash,Consumer
+ORD-11002,2025-07-11,CUST-1225,Customer 156,Male,43,Delhi,Delhi,Office Supplies,Stationery,Marker Set,3,550,0.05,1463.25,262.2,Debit Card,Small Business
+ORD-11003,2025-07-04,CUST-1007,Customer 166,Male,32,Hyderabad,Telangana,Office Supplies,Paper,Premium Paper,5,850,0.0,4373.79,1511.51,Cash,Corporate
+ORD-11004,2025-01-21,CUST-1022,Customer 96,Female,33,Mumbai,Maharashtra,Electronics,Mobiles,Smartphone Z,2,18000,0.05,36131.61,7000.05,Net Banking,Corporate
+ORD-11005,2025-03-18,CUST-1072,Customer 50,Female,38,Kochi,Kerala,Appliances,Kitchen,Air Fryer,4,6500,0.05,23019.17,7931.32,Net Banking,Consumer
+ORD-11006,2025-09-16,CUST-1251,Customer 185,Female,26,Delhi,Delhi,Furniture,Chairs,Ergonomic Chair,4,12500,0.1,43484.68,7843.27,Cash,Small Business
+ORD-11007,2025-03-27,CUST-1075,Customer 10,Female,39,Kolkata,West Bengal,Furniture,Tables,Study Table,7,7500,0.1,50021.83,9236.32,Debit Card,Consumer
+ORD-11008,2025-07-27,CUST-1010,Customer 53,Male,27,Delhi,Delhi,Appliances,Kitchen,Air Fryer,1,6500,0.1,5528.88,1614.36,,Corporate
+ORD-11009,2025-10-12,CUST-1153,Customer 284,Female,49,Mumbai,Maharashtra,Office Supplies,Paper,Photo Paper,5,500,0.1,2320.36,571.91,Credit Card,Consumer
+ORD-11010,2025-10-26,CUST-1163,Customer 37,Female,35,Delhi,Delhi,Electronics,Mobiles,Smartphone X,3,28000,0.1,75098.72,15835.7,Net Banking,Consumer
+ORD-11011,2025-08-25,CUST-1140,Customer 88,Female,41,Hyderabad,Telangana,Appliances,Home,Room Heater,5,3200,0.0,15774.47,4568.03,Cash,Consumer
+ORD-11012,2025-02-28,CUST-1155,Customer 264,Male,32,Kolkata,West Bengal,Appliances,Kitchen,Electric Kettle,6,2200,0.1,12189.68,2848.5,Credit Card,Small Business
+ORD-11013,2025-07-21,CUST-1027,Customer 22,Female,37,Bengaluru,Karnataka,Furniture,Chairs,Visitor Chair,3,4500,0.1,12093.64,1879.56,Credit Card,Consumer
+ORD-11014,2025-05-28,CUST-1050,Customer 70,Male,36,Chennai,Tamil Nadu,Office Supplies,Paper,Premium Paper,2,850,0.0,1806.22,255.63,Cash,Consumer
+ORD-11015,2025-02-20,CUST-1181,Customer 281,Male,28,Surat,Gujarat,Appliances,Kitchen,Mixer Grinder,3,4200,0.05,12740.15,2658.79,Cash,Small Business
+ORD-11016,2025-05-22,CUST-1099,Customer 49,Male,32,Kochi,Kerala,Appliances,Kitchen,Mixer Grinder,1,4200,0.05,3910.45,1258.95,Debit Card,Consumer
+ORD-11017,2025-01-27,CUST-1271,Customer 198,Male,25,Mysuru,Karnataka,Electronics,Accessories,Keyboard,3,3200,0.05,9294.86,1446.72,Credit Card,Corporate
+ORD-11018,2025-07-05,CUST-1226,Customer 159,Male,34,Bengaluru,Karnataka,Appliances,Home,Air Purifier,4,14500,0.1,48607.58,13394.26,UPI,Corporate
+ORD-11019,2025-05-17,CUST-1119,Customer 62,Male,20,Hyderabad,Telangana,Furniture,Tables,Conference Table,2,28000,0.1,53816.08,14880.63,Net Banking,Consumer
+ORD-11020,2025-04-12,CUST-1196,Customer 114,Female,36,Delhi,Delhi,Office Supplies,Paper,A4 Paper Box,2,650,0.05,1326.12,385.18,Net Banking,Consumer
+ORD-11021,2025-11-02,CUST-1073,Customer 35,Male,38,Coimbatore,Tamil Nadu,Electronics,Accessories,Keyboard,6,3200,0.15,15203.58,5262.45,Debit Card,Corporate
+ORD-11022,2025-02-07,CUST-1130,Customer 146,Female,18,Kolkata,West Bengal,Office Supplies,Stationery,Premium Pens,4,300,0.1,1117.33,252.9,Credit Card,Corporate
+ORD-11023,2025-06-21,CUST-1014,Customer 16,Male,29,Surat,Gujarat,Furniture,Chairs,Office Chair,3,8500,0.0,26003.47,5498.27,Net Banking,Corporate
+ORD-11024,2025-04-27,CUST-1160,Customer 11,Male,39,Bengaluru,Karnataka,Electronics,Accessories,Keyboard,1,3200,0.2,2714.71,991.16,Debit Card,Corporate
+ORD-11025,2025-11-03,CUST-1091,Customer 236,Male,49,Pune,Maharashtra,Furniture,Tables,Study Table,3,7500,0.1,21847.01,5925.02,Cash,Consumer
+ORD-11026,2025-12-14,CUST-1089,Customer 211,Male,37,Delhi,Delhi,Office Supplies,Paper,Premium Paper,3,850,0.05,2235.52,837.91,UPI,Small Business
+ORD-11027,2025-07-12,CUST-1010,Customer 101,Male,34,Nagpur,Maharashtra,Electronics,Mobiles,Smartphone Z,6,18000,0.0,114118.49,30570.64,UPI,Consumer
+ORD-11028,2025-08-26,CUST-1186,Customer 298,Male,29,Bengaluru,Karnataka,Furniture,Tables,Study Table,6,7500,0.05,41896.43,12929.86,Net Banking,Consumer
+ORD-11029,2025-10-07,CUST-1263,Customer 87,Other,26,Pune,Maharashtra,Appliances,Kitchen,Air Fryer,2,6500,0.0,13142.35,4054.36,Credit Card,Consumer
+ORD-11030,2025-10-23,CUST-1094,Customer 179,Male,20,Delhi,Delhi,Office Supplies,Stationery,Marker Set,3,550,0.05,1613.54,258.76,Cash,Small Business
+ORD-11031,2025-04-24,CUST-1053,Customer 14,Female,33,Delhi,Delhi,Appliances,Kitchen,Mixer Grinder,2,4200,0.05,7814.39,2127.14,Debit Card,Corporate
+ORD-11032,2025-11-05,CUST-1142,Customer 139,Male,31,Thiruvananthapuram,Kerala,Office Supplies,Paper,Premium Paper,4,850,0.0,3323.54,762.71,Net Banking,Consumer
+ORD-11033,2025-07-24,CUST-1246,Customer 121,Female,49,Hyderabad,Telangana,Office Supplies,Stationery,Premium Pens,3,300,0.15,824.62,129.53,Debit Card,Consumer
+ORD-11034,2025-02-16,CUST-1245,Customer 112,Female,18,Surat,Gujarat,Office Supplies,Stationery,Premium Pens,1,300,0.1,278.03,64.6,UPI,Consumer
+ORD-11035,2025-07-05,CUST-1149,Customer 23,Male,43,Thiruvananthapuram,Kerala,Office Supplies,Paper,Photo Paper,4,500,0.0,2101.69,320.94,Cash,Corporate
+ORD-11036,2025-08-27,CUST-1244,Customer 202,Female,38,Delhi,Delhi,Office Supplies,Stationery,Marker Set,4,550,0.1,1906.55,370.35,UPI,Consumer
+ORD-11037,2025-12-29,CUST-1221,Customer 140,Male,31,Delhi,Delhi,Appliances,Home,Room Heater,7,3200,0.05,22159.15,7935.52,UPI,Small Business
+ORD-11038,2025-03-26,CUST-1174,Customer 147,Male,44,Hyderabad,Telangana,Electronics,Laptops,Laptop Pro,5,65000,0.15,261498.22,91891.62,Debit Card,Consumer
+ORD-11039,2025-10-15,CUST-1010,Customer 12,Female,22,Pune,Maharashtra,Furniture,Tables,Office Desk,2,14500,0.1,25858.04,9207.48,Net Banking,Consumer
+ORD-11040,2025-05-22,CUST-1256,Customer 130,Female,34,Mysuru,Karnataka,Electronics,Mobiles,Smartphone Y,4,22000,0.1,82319.29,14502.03,Cash,Consumer
+ORD-11041,2025-10-09,CUST-1214,Customer 278,Female,26,Ahmedabad,Gujarat,Office Supplies,Paper,Photo Paper,3,500,0.05,1323.43,202.92,Debit Card,Consumer
+ORD-11042,2025-10-26,CUST-1215,Customer 128,Male,46,Delhi,Delhi,Electronics,Laptops,Laptop Air,1,52000,0.0,49019.76,13802.45,UPI,Small Business
+ORD-11043,2025-12-11,CUST-1195,Customer 202,Male,32,Thiruvananthapuram,Kerala,Furniture,Chairs,Visitor Chair,4,4500,0.1,17349.65,2804.66,Credit Card,Corporate
+ORD-11044,2025-02-12,CUST-1066,Customer 79,Male,35,Madurai,Tamil Nadu,Furniture,Tables,Conference Table,7,28000,0.2,154572.38,32045.38,UPI,Corporate
+ORD-11045,2025-08-06,CUST-1207,Customer 175,Male,26,Chennai,Tamil Nadu,Appliances,Home,Vacuum Cleaner,3,8500,0.05,22951.61,6923.02,Credit Card,Small Business
+ORD-11046,2025-05-15,CUST-1267,Customer 141,Male,39,Delhi,Delhi,Electronics,Accessories,Wireless Mouse,3,1200,0.05,3541.12,532.31,Debit Card,Corporate
+ORD-11047,2025-04-25,CUST-1220,Customer 71,Female,38,Kochi,Kerala,Appliances,Kitchen,Electric Kettle,2,2200,0.1,4244.0,1534.11,Net Banking,Consumer
+ORD-11048,2025-04-04,CUST-1055,Customer 61,Female,24,Bengaluru,Karnataka,Appliances,Kitchen,Electric Kettle,1,2200,0.0,2173.13,601.82,Credit Card,Consumer
+ORD-11049,2025-04-20,CUST-1040,Customer 215,Male,33,Delhi,Delhi,Office Supplies,Paper,A4 Paper Box,2,650,0.1,1259.86,278.0,Cash,Corporate
+ORD-11050,2025-08-04,CUST-1231,Customer 106,Male,24,Surat,Gujarat,Office Supplies,Stationery,Premium Pens,1,300,0.05,301.87,62.1,Cash,Consumer
+ORD-11051,2025-05-26,CUST-1291,Customer 32,Male,49,Ahmedabad,Gujarat,Appliances,Kitchen,Air Fryer,7,6500,0.2,38437.22,9151.74,Cash,Small Business
+ORD-11052,2025-05-27,CUST-1288,Customer 144,Male,27,Kolkata,West Bengal,Electronics,Laptops,Laptop Pro,2,65000,0.1,114502.15,35304.6,Net Banking,Corporate
+ORD-11053,2025-06-17,CUST-1093,Customer 176,Female,19,Mumbai,Maharashtra,Appliances,Home,Air Purifier,6,14500,0.2,73182.94,19947.53,Net Banking,Consumer
+ORD-11054,2025-09-28,CUST-1089,Customer 50,Female,18,Hyderabad,Telangana,Electronics,Laptops,Business Laptop,2,58000,0.2,97394.58,25547.69,Cash,Small Business
+ORD-11055,2025-12-15,CUST-1157,Customer 203,Female,27,Coimbatore,Tamil Nadu,Appliances,Kitchen,Air Fryer,2,6500,0.0,13581.65,2634.61,Cash,Consumer
+ORD-11056,2025-01-15,CUST-1146,Customer 40,Male,18,Kolkata,West Bengal,Furniture,Tables,Conference Table,3,28000,0.05,79188.35,23088.07,Credit Card,Corporate
+ORD-11057,2025-08-21,CUST-1217,Customer 171,Male,32,Hyderabad,Telangana,Appliances,Home,Room Heater,1,3200,0.0,3171.09,717.55,Net Banking,Small Business
+ORD-11058,2025-12-27,CUST-1279,Customer 96,Female,47,Kolkata,West Bengal,Office Supplies,Paper,Photo Paper,4,500,0.0,2105.47,532.95,Credit Card,Consumer
+ORD-11059,2025-02-27,CUST-1059,Customer 66,Female,20,Mysuru,Karnataka,Office Supplies,Paper,A4 Paper Box,7,650,0.2,3761.24,1035.08,Net Banking,Consumer
+ORD-11060,2025-10-29,CUST-1123,Customer 282,Female,32,Surat,Gujarat,Electronics,Accessories,USB Hub,1,1800,0.0,1859.68,595.4,Debit Card,Small Business
+ORD-11061,2025-03-12,CUST-1063,Customer 82,Male,35,Bengaluru,Karnataka,Electronics,Accessories,Wireless Mouse,5,1200,0.05,5912.6,1152.12,Cash,Consumer
+ORD-11062,2025-04-25,CUST-1269,Customer 266,Male,21,,Maharashtra,Office Supplies,Stationery,Notebook Pack,5,450,0.0,2302.82,543.55,Net Banking,Consumer
+ORD-11063,2025-06-24,CUST-1030,Customer 278,Male,23,Mumbai,Maharashtra,Electronics,Accessories,USB Hub,1,1800,0.05,1818.13,369.05,UPI,Corporate
+ORD-11064,2025-07-09,CUST-1179,Customer 217,Female,46,Kochi,Kerala,Appliances,Kitchen,Air Fryer,4,6500,0.1,23839.48,4959.67,Net Banking,Corporate
+ORD-11065,2025-02-28,CUST-1255,Customer 142,Female,32,Delhi,Delhi,Office Supplies,Stationery,Marker Set,5,550,0.15,2434.33,392.46,Cash,Small Business
+ORD-11066,2025-07-22,CUST-1064,Customer 45,Female,29,Kochi,Kerala,Electronics,Accessories,Keyboard,2,3200,0.05,5708.49,2167.23,Cash,Corporate
+ORD-11067,2025-01-28,CUST-1232,Customer 238,Female,25,Ahmedabad,Gujarat,Electronics,Laptops,Laptop Air,7,52000,0.0,342882.4,87980.23,UPI,Consumer
+ORD-11068,2025-08-09,CUST-1218,Customer 48,Male,41,Kochi,Kerala,Appliances,Home,Vacuum Cleaner,2,8500,0.15,14114.58,2508.91,UPI,Corporate
+ORD-11069,2025-02-24,CUST-1125,Customer 181,Male,30,Delhi,Delhi,Electronics,Accessories,Wireless Mouse,5,1200,0.05,5685.9,866.56,Debit Card,Corporate
+ORD-11070,2025-12-05,CUST-1126,Customer 145,Male,28,Thiruvananthapuram,Kerala,Electronics,Accessories,USB Hub,2,1800,0.15,3054.32,696.35,Debit Card,Corporate
+ORD-11071,2025-06-10,CUST-1234,Customer 163,Male,31,Madurai,Tamil Nadu,Furniture,Tables,Study Table,5,7500,0.1,32627.62,7497.14,Net Banking,Consumer
+ORD-11072,2025-11-29,CUST-1084,Customer 275,Male,18,Nagpur,Maharashtra,Electronics,Laptops,Business Laptop,6,58000,0.2,280652.84,92741.32,Debit Card,Small Business
+ORD-11073,2025-05-22,CUST-1257,Customer 135,Male,37,Mysuru,Karnataka,Electronics,Laptops,Business Laptop,5,58000,0.1,257767.59,69392.42,Credit Card,Consumer
+ORD-11074,2025-12-10,CUST-1223,Customer 201,Female,38,Hyderabad,Telangana,Office Supplies,Paper,Premium Paper,2,850,0.05,1524.14,486.67,UPI,Consumer
+ORD-11075,2025-04-26,CUST-1298,Customer 287,Male,45,Thiruvananthapuram,Kerala,Office Supplies,Paper,Photo Paper,3,500,0.0,1475.52,284.26,Debit Card,Consumer
+ORD-11076,2025-08-14,CUST-1262,Customer 19,Male,33,Kolkata,West Bengal,Appliances,Home,Vacuum Cleaner,1,8500,0.1,7489.99,2840.56,UPI,Corporate
+ORD-11077,2025-11-08,CUST-1022,Customer 88,Male,28,Thiruvananthapuram,Kerala,Electronics,Laptops,Business Laptop,5,58000,0.1,245569.09,53001.51,Cash,Consumer
+ORD-11078,2025-08-17,CUST-1050,Customer 202,Male,40,Surat,Gujarat,Furniture,Tables,Conference Table,6,28000,0.05,148073.25,51997.01,Net Banking,Consumer
+ORD-11079,2025-12-27,CUST-1243,Customer 26,Female,43,Mumbai,Maharashtra,Furniture,Chairs,Visitor Chair,4,4500,0.1,16553.09,2768.88,UPI,Consumer
+ORD-11080,2025-09-04,CUST-1044,Customer 23,Male,29,Surat,Gujarat,Appliances,Kitchen,Mixer Grinder,6,4200,0.05,24660.89,4045.34,Credit Card,Corporate
+ORD-11081,2025-07-26,CUST-1125,Customer 58,Male,25,Kolkata,West Bengal,Office Supplies,Paper,Photo Paper,3,500,0.15,1317.69,455.29,Cash,Consumer
+ORD-11082,2025-10-07,CUST-1269,Customer 192,Male,39,Ahmedabad,Gujarat,Appliances,Kitchen,Electric Kettle,1,2200,0.1,2107.08,555.48,Net Banking,Corporate
+ORD-11083,2025-06-05,CUST-1284,Customer 245,Female,19,Delhi,Delhi,Furniture,Tables,Office Desk,1,14500,0.1,13243.44,4866.19,Cash,Consumer
+ORD-11084,2025-01-20,CUST-1038,Customer 285,Female,42,Kolkata, West Bengal ,Electronics,Mobiles,Smartphone Y,5,22000,0.0,109487.12,35208.28,Cash,Consumer
+ORD-11085,2025-07-02,CUST-1178,Customer 254,Female,28,Surat,Gujarat,Electronics,Mobiles,Smartphone Z,5,18000,0.15,75369.35,21924.58,UPI,Small Business
+ORD-11086,2025-03-28,CUST-1075,Customer 170,Female,30,Ahmedabad,Gujarat,Electronics,Laptops,Laptop Air,4,52000,0.05,187318.9,68588.07,Debit Card,Small Business
+ORD-11087,2025-01-29,CUST-1285,Customer 236,Female,31,Kolkata,West Bengal,Appliances,Home,Vacuum Cleaner,6,8500,0.0,54732.38,17742.77,Net Banking,Corporate
+ORD-11088,2025-03-16,CUST-1286,Customer 139,Male,48,Mumbai,Maharashtra,Furniture,Chairs,Office Chair,6,8500,0.0,54706.79,17507.67,UPI,Corporate
+ORD-11089,2025-05-12,CUST-1001,Customer 295,Male,45,Kochi,Kerala,Furniture,Tables,Office Desk,3,14500,0.15,38806.04,9659.46,Net Banking,Corporate
+ORD-11090,2025-12-21,CUST-1143,Customer 250,Male,18,Kochi,Kerala,Appliances,Home,Vacuum Cleaner,2,8500,0.0,16493.46,5224.14,Credit Card,Consumer
+ORD-11091,2025-06-06,CUST-1151,Customer 69,Female,29,Hyderabad,Telangana,Electronics,Laptops,Laptop Air,7,52000,0.05,342496.26,61966.54,Debit Card,Consumer
+ORD-11092,2025-12-10,CUST-1270,Customer 175,Male,28,Delhi,Delhi,Electronics,Laptops,Business Laptop,6,58000,0.1,330120.68,107730.46,Debit Card,Corporate
+ORD-11093,2025-08-15,CUST-1153,Customer 100,Male,18,Delhi,Delhi,Electronics,Laptops,Laptop Air,6,52000,0.1,261666.35,51076.74,Debit Card,Corporate
+ORD-11094,2025-06-24,CUST-1030,Customer 30,Male,44,Kochi,Kerala,Electronics,Accessories,USB Hub,1,1800,0.1,1744.97,559.45,Debit Card,Small Business
+ORD-11095,2025-06-06,CUST-1292,Customer 179,Male,26,Nagpur,Maharashtra,Furniture,Tables,Study Table,3,7500,0.15,18191.97,6580.04,UPI,Consumer
+ORD-11096,2025-04-05,CUST-1290,Customer 179,Male,26,Mysuru,Karnataka,Appliances,Kitchen,Electric Kettle,7,2200,0.1,13463.66,3624.87,Credit Card,Small Business
+ORD-11097,2025-02-26,CUST-1201,Customer 60,Male,30,Kochi,Kerala,Office Supplies,Stationery,Premium Pens,3,300,0.0,869.57,224.16,Debit Card,Consumer
+ORD-11098,2025-03-28,CUST-1020,Customer 261,Female,35,Surat,Gujarat,Appliances,Home,Air Purifier,4,14500,0.0,60995.02,14411.28,Net Banking,Small Business
+ORD-11099,2025-08-14,CUST-1217,Customer 290,Male,18,Surat,Gujarat,Appliances,Kitchen,Mixer Grinder,3,4200,0.05,12212.0,2362.87,UPI,Small Business
+ORD-11100,2025-06-27,CUST-1255,Customer 220,Female,34,Hyderabad,Telangana,Office Supplies,Stationery,Marker Set,3,550,0.05,1586.49,570.59,Net Banking,Corporate
+ORD-11101,2025-08-28,CUST-1263,Customer 132,Female,45,Delhi,Delhi,Furniture,Tables,Study Table,3,7500,0.05,22460.07,7076.53,Credit Card,Consumer
+ORD-11102,2025-12-18,CUST-1013,Customer 192,Male,26,Thiruvananthapuram,Kerala,Office Supplies,Paper,Photo Paper,6,500,0.05,3022.94,859.64,Cash,Corporate
+ORD-11103,2025-07-20,CUST-1167,Customer 273,Male,20,Kolkata,West Bengal,Furniture,Chairs,Ergonomic Chair,4,12500,0.2,38301.17,7122.61,Cash,Consumer
+ORD-11104,2025-08-08,CUST-1026,Customer 18,Male,41,Chennai,Tamil Nadu,Electronics,Mobiles,Smartphone Z,1,18000,0.1,15229.15,2249.97,Debit Card,Consumer
+ORD-11105,2025-09-30,CUST-1030,Customer 45,Male,18,Kolkata,West Bengal,Furniture,Tables,Office Desk,4,14500,0.15,52055.1,12898.36,Cash,Consumer
+ORD-11106,2025-02-17,CUST-1295,Customer 128,Male,28,Mysuru,Karnataka,Appliances,Kitchen,Mixer Grinder,7,4200,0.0,31590.18,4750.21,Net Banking,Consumer
+ORD-11107,2025-05-17,CUST-1092,Customer 271,Male,20,Mysuru,Karnataka,Furniture,Tables,Study Table,6,7500,0.15,40887.28,14455.02,Cash,Consumer
+ORD-11108,2025-02-02,CUST-1002,Customer 273,Female,46,Bengaluru,Karnataka,Office Supplies,Paper,A4 Paper Box,4,650,0.15,2164.25,428.22,UPI,Corporate
+ORD-11109,2025-01-14,CUST-1052,Customer 107,Female,32,Kochi,Kerala,Appliances,Kitchen,Air Fryer,4,6500,0.0,27490.96,9587.01,Net Banking,Consumer
+ORD-11110,2025-11-08,CUST-1087,Customer 259,Female,50,Hyderabad,Telangana,Furniture,Chairs,Office Chair,6,8500,0.0,54048.14,11034.27,UPI,Consumer
+ORD-11111,2025-01-25,CUST-1154,Customer 290,Male,29,,West Bengal,Furniture,Chairs,Visitor Chair,4,4500,0.1,16314.79,2663.56,Net Banking,Corporate
+ORD-11112,2025-09-10,CUST-1287,Customer 225,Female,45,Delhi,Delhi,Office Supplies,Paper,Photo Paper,1,500,0.2,372.87,72.7,UPI,Corporate
+ORD-11113,2025-07-21,CUST-1263,Customer 169,Female,31,Mysuru,Karnataka,Furniture,Chairs,Visitor Chair,3,4500,0.1,12013.58,4481.11,Credit Card,Corporate
+ORD-11114,2025-08-05,CUST-1063,Customer 90,Female,36,Nagpur,Maharashtra,Furniture,Tables,Conference Table,2,28000,0.05,51084.59,10355.3,Debit Card,Consumer
+ORD-11115,2025-06-17,CUST-1187,Customer 139,Female,29,Ahmedabad,Gujarat,Furniture,Chairs,Office Chair,5,8500,0.0,45695.4,8397.21,Debit Card,Consumer
+ORD-11116,2025-10-10,CUST-1216,Customer 76,Male,33,Kochi,Kerala,Electronics,Accessories,Wireless Mouse,1,1200,0.1,1102.61,330.32,Credit Card,Consumer
+ORD-11117,2025-08-21,CUST-1192,Customer 89,Female,35,Madurai,Tamil Nadu,Furniture,Chairs,Ergonomic Chair,7,12500,0.15,75306.82,16634.3,Cash,Consumer
+ORD-11118,2025-11-24,CUST-1071,Customer 289,Female,47,Kolkata,West Bengal,Office Supplies,Paper,Premium Paper,1,850,0.0,893.57,149.14,Credit Card,Consumer
+ORD-11119,2025-03-02,CUST-1063,Customer 44,Female,44,Madurai,Tamil Nadu,Electronics,Laptops,Business Laptop,1,58000,0.15,50428.14,10145.27,UPI,Corporate
+ORD-11120,2025-05-27,CUST-1230,Customer 27,Female,20,Hyderabad,Telangana,Office Supplies,Stationery,Premium Pens,3,300,0.2,727.73,266.92,Debit Card,Consumer
+ORD-11121,2025-12-20,CUST-1274,Customer 150,Male,33,Tiruppur,Tamil Nadu,Furniture,Tables,Study Table,5,7500,0.0,37835.54,12227.5,Credit Card,Consumer
+ORD-11122,2025-05-11,CUST-1135,Customer 98,Female,33,Coimbatore,Tamil Nadu,Electronics,Laptops,Laptop Air,1,52000,0.15,46934.17,10967.09,Credit Card,Corporate
+ORD-11123,2025-07-21,CUST-1238,Customer 2,Male,21,Delhi,Delhi,Electronics,Mobiles,Smartphone Y,4,22000,0.05,78291.03,12542.01,Credit Card,Corporate
+ORD-11124,2025-02-02,CUST-1171,Customer 298,Male,28,Nagpur,Maharashtra,Electronics,Mobiles,Smartphone X,4,28000,0.0,106470.63,24821.46,Net Banking,Consumer
+ORD-11125,2025-01-03,CUST-1212,Customer 225,Female,22,Delhi,Delhi,Furniture,Tables,Study Table,6,7500,0.1,38378.41,12519.83,Net Banking,Small Business
+ORD-11126,2025-06-29,CUST-1280,Customer 298,Female,45,Nagpur,Maharashtra,Electronics,Laptops,Business Laptop,3,58000,0.1,159874.66,24087.58,UPI,Corporate
+ORD-11127,2025-11-27,CUST-1017,Customer 228,Male,52,Delhi,Delhi,Electronics,Laptops,Business Laptop,7,58000,0.2,322140.68,117974.28,UPI,Consumer
+ORD-11128,2025-05-05,CUST-1131,Customer 194,Female,42,Nagpur,Maharashtra,Office Supplies,Stationery,Notebook Pack,4,450,0.2,1551.22,548.57,Debit Card,Corporate
+ORD-11129,2025-03-21,CUST-1225,Customer 38,Male,39,Surat,Gujarat,Furniture,Tables,Conference Table,2,28000,0.2,47349.6,12287.16,UPI,Corporate
+ORD-11130,2025-07-06,CUST-1038,Customer 40,Female,46,Hyderabad,Telangana,Furniture,Chairs,Ergonomic Chair,3,12500,0.1,33484.55,9159.13,Net Banking,Consumer
+ORD-11131,2025-10-24,CUST-1262,Customer 213,Male,37,Kolkata,West Bengal,Electronics,Laptops,Laptop Air,1,52000,0.05,47376.39,12508.65,Debit Card,Corporate
+ORD-11132,2025-11-21,CUST-1123,Customer 187,Male,40,Thiruvananthapuram,Kerala,Electronics,Laptops,Laptop Pro,5,65000,0.1,289478.26,92399.66,UPI,Small Business
+ORD-11133,2025-03-24,CUST-1286,Customer 75,Female,25,Hyderabad,Telangana,Appliances,Home,Vacuum Cleaner,4,8500,0.1,29928.95,8502.04,Credit Card,Consumer
+ORD-11134,2025-04-14,CUST-1188,Customer 202,Male,34,Hyderabad,Telangana,Furniture,Tables,Office Desk,2,14500,0.15,24163.9,5777.79,UPI,Corporate
+ORD-11135,2025-08-26,CUST-1079,Customer 204,Female,21,Bengaluru,Karnataka,Appliances,Kitchen,Electric Kettle,3,2200,0.0,6436.24,1316.03,Debit Card,Corporate
+ORD-11136,2025-11-07,CUST-1255,Customer 300,Female,44,Nagpur,Maharashtra,Appliances,Kitchen,Mixer Grinder,2,4200,0.05,7351.43,2519.24,Credit Card,Corporate
+ORD-11137,2025-02-22,CUST-1152,Customer 238,Female,24,Mumbai,Maharashtra,Electronics,Accessories,USB Hub,7,1800,0.1,10796.54,3343.89,Net Banking,Consumer
+ORD-11138,2025-11-27,CUST-1293,Customer 130,Female,21,Surat,Gujarat,Electronics,Accessories,USB Hub,5,1800,0.15,8164.92,2786.95,Cash,Consumer
+ORD-11139,2025-08-21,CUST-1141,Customer 30,Female,34,Hyderabad,Telangana,Appliances,Kitchen,Electric Kettle,2,2200,0.0,4217.43,1065.35,Debit Card,Corporate
+ORD-11140,2025-05-18,CUST-1069,Customer 174,Male,29,Kochi,Kerala,Office Supplies,Stationery,Notebook Pack,2,450,0.05,922.62,296.83,Net Banking,Corporate
+ORD-11141,2025-01-12,CUST-1128,Customer 260,Male,38,Hyderabad,Telangana,Electronics,Laptops,Laptop Pro,5,65000,0.05,324151.25,51984.69,Net Banking,Corporate
+ORD-11142,2025-02-08,CUST-1221,Customer 223,Male,50,Madurai,Tamil Nadu,Office Supplies,Paper,A4 Paper Box,1,650,0.15,530.16,124.0,Debit Card,Small Business
+ORD-11143,2025-04-28,CUST-1013,Customer 167,Male,29,Pune,Maharashtra,Electronics,Laptops,Laptop Pro,3,65000,0.05,184174.91,66095.67,Debit Card,Small Business
+ORD-11144,2025-09-25,CUST-1038,Customer 48,Female,26,Hyderabad,Telangana,Furniture,Tables,Office Desk,6,14500,0.05,84037.88,16938.07,Cash,Corporate
+ORD-11145,2025-02-21,CUST-1232,Customer 135,Male,28,Tiruppur,Tamil Nadu,Furniture,Chairs,Office Chair,3,8500,0.05,23488.52,3695.9,Cash,Small Business
+ORD-11146,2025-06-30,CUST-1157,Customer 141,Female,22,Kolkata,West Bengal,Electronics,Accessories,Wireless Mouse,5,1200,0.1,5185.77,771.65,Debit Card,Small Business
+ORD-11147,2025-10-29,CUST-1147,Customer 3,Male,34,Kochi,Kerala,Electronics,Accessories,Keyboard,2,3200,0.1,5389.48,1283.15,Credit Card,Small Business
+ORD-11148,2025-04-13,CUST-1023,Customer 285,Male,32,Kolkata,West Bengal,Appliances,Kitchen,Air Fryer,3,6500,0.0,21043.74,2963.09,Cash,Small Business
+ORD-11149,2025-06-02,CUST-1250,Customer 138,Male,31,Tiruppur,Tamil Nadu,Appliances,Home,Room Heater,5,3200,0.1,15067.85,2218.19,Cash,Corporate
+ORD-11150,2025-09-01,CUST-1245,Customer 4,Female,45,Bengaluru,Karnataka,Electronics,Laptops,Business Laptop,3,58000,0.15,151826.99,57241.12,Debit Card,Small Business
+ORD-11151,2025-02-10,CUST-1026,Customer 199,Female,35,Pune,Maharashtra,Electronics,Mobiles,Smartphone Z,6,18000,0.0,105423.62,17047.39,Cash,Consumer
+ORD-11152,2025-05-15,CUST-1027,Customer 177,Male,36,Delhi,Delhi,Furniture,Chairs,Ergonomic Chair,2,12500,0.1,22617.89,7744.68,Debit Card,Corporate
+ORD-11153,2025-02-25,CUST-1205,Customer 292,Female,35,Thiruvananthapuram,Kerala,Furniture,Tables,Conference Table,2,28000,0.15,46079.57,7831.19,Debit Card,Consumer
+ORD-11154,2025-05-21,CUST-1184,Customer 191,Male,43,Kolkata,West Bengal,Furniture,Tables,Office Desk,4,14500,0.05,53964.99,16013.22,Debit Card,Small Business
+ORD-11155,2025-09-05,CUST-1004,Customer 204,Male,22,Delhi,Delhi,Appliances,Home,Vacuum Cleaner,1,8500,0.1,7337.17,2617.01,Credit Card,Consumer
+ORD-11156,2025-12-07,CUST-1140,Customer 132,Female,34,Hyderabad,Telangana,Electronics,Mobiles,Smartphone X,5,28000,0.05,143551.18,43040.23,Cash,Consumer
+ORD-11157,2025-01-16,CUST-1140,Customer 126,Female,43,Delhi,Delhi,Furniture,Chairs,Visitor Chair,3,4500,0.0,13367.83,2649.19,Cash,Small Business
+ORD-11158,2025-11-11,CUST-1145,Customer 11,Male,22,Hyderabad,Telangana,Furniture,Chairs,Ergonomic Chair,5,12500,0.05,56003.84,19202.4,UPI,Consumer
+ORD-11159,2025-04-02,CUST-1070,Customer 292,Male,41,Delhi,Delhi,Electronics,Laptops,Laptop Air,5,52000,0.15,212546.29,69564.14,Credit Card,Corporate
+ORD-11160,2025-12-09,CUST-1098,Customer 295,Male,48,Pune,Maharashtra,Electronics,Laptops,Business Laptop,3,58000,0.1,168819.42,39056.29,Net Banking,Consumer
+ORD-11161,2025-02-14,CUST-1005,Customer 10,Male,18,Tiruppur,Tamil Nadu,Furniture,Tables,Study Table,7,7500,0.0,56645.49,12468.05,Net Banking,Consumer
+ORD-11162,2025-03-28,CUST-1084,Customer 71,Male,36,Kolkata,West Bengal,Furniture,Chairs,Office Chair,1,8500,0.2,6418.72,1386.11,Net Banking,Corporate
+ORD-11163,2025-02-18,CUST-1108,Customer 82,Female,26,Pune,Maharashtra,Furniture,Chairs,Visitor Chair,7,4500,0.15,28512.78,8713.03,Debit Card,Consumer
+ORD-11164,2025-10-09,CUST-1155,Customer 279,Male,53,Coimbatore,Tamil Nadu,Electronics,Mobiles,Smartphone Y,4,22000,0.1,74338.66,17311.65,UPI,Consumer
+ORD-11165,2025-05-26,CUST-1052,Customer 90,Male,42,Madurai,Tamil Nadu,Appliances,Home,Room Heater,1,3200,0.1,2795.15,1027.73,UPI,Corporate
+ORD-11166,2025-10-20,CUST-1038,Customer 231,Female,42,Coimbatore,Tamil Nadu,Furniture,Chairs,Visitor Chair,7,4500,0.15,26693.62,4379.26,Net Banking,Small Business
+ORD-11167,2025-04-26,CUST-1201,Customer 271,Female,18,Nagpur,Maharashtra,Office Supplies,Stationery,Marker Set,7,550,0.05,3930.43,1479.16,Net Banking,Consumer
+ORD-11168,2025-08-04,CUST-1142,Customer 212,Female,44,Hyderabad,Telangana,Electronics,Accessories,Keyboard,1,3200,0.2,2547.54,750.83,Net Banking,Corporate
+ORD-11169,2025-03-18,CUST-1017,Customer 233,Female,28,Ahmedabad,Gujarat,Office Supplies,Paper,Premium Paper,3,850,0.0,2398.6,488.15,Credit Card,Corporate
+ORD-11170,2025-01-02,CUST-1134,Customer 122,Male,36,Ahmedabad,Gujarat,Furniture,Tables,Office Desk,1,14500,0.1,12300.51,4388.33,Cash,Consumer
+ORD-11171,2025-10-06,CUST-1156,Customer 244,Female,35,Mysuru,Karnataka,Appliances,Home,Air Purifier,6,14500,0.15,76418.25,23003.85,Net Banking,Corporate
+ORD-11172,2025-02-03,CUST-1134,Customer 36,Female,32,Delhi,Delhi,Electronics,Laptops,Laptop Pro,7,65000,0.15,404622.67,108376.22,Net Banking,Corporate
+ORD-11173,2025-11-08,CUST-1052,Customer 138,Male,18,Delhi,Delhi,Appliances,Home,Vacuum Cleaner,4,8500,0.1,30860.24,6237.41,Cash,Consumer
+ORD-11174,2025-12-23,CUST-1129,Customer 91,Female,39,Kolkata,West Bengal,Electronics,Laptops,Laptop Pro,1,65000,0.0,65848.53,17180.64,Credit Card,Corporate
+ORD-11175,2025-07-20,CUST-1218,Customer 68,Female,22,Surat,Gujarat,Electronics,Accessories,Keyboard,6,3200,0.15,16753.15,2757.67,UPI,Small Business
+ORD-11176,2025-12-01,CUST-1065,Customer 44,Female,18,Delhi,Delhi,Furniture,Tables,Conference Table,1,28000,0.05,26338.07,6322.4,UPI,Consumer
+ORD-11177,2025-04-20,CUST-1175,Customer 90,Female,41,Coimbatore,Tamil Nadu,Electronics,Laptops,Laptop Air,5,52000,0.05,258134.63,58999.73,Net Banking,Corporate
+ORD-11178,2025-11-20,CUST-1103,Customer 142,Female,30,Kolkata,West Bengal,Office Supplies,Paper,Photo Paper,3,500,0.1,1314.96,461.16,UPI,Consumer
+ORD-11179,2025-08-01,CUST-1295,Customer 256,Male,37,Pune,Maharashtra,Furniture,Chairs,Visitor Chair,4,4500,0.0,16956.19,4022.79,Cash,Consumer
+ORD-11180,2025-05-27,CUST-1094,Customer 192,Male,29,Kolkata,West Bengal,Furniture,Chairs,Office Chair,2,8500,0.1,15060.41,5242.97,Credit Card,Corporate
+ORD-11181,2025-05-06,CUST-1076,Customer 139,Male,39,Coimbatore,Tamil Nadu,Office Supplies,Paper,A4 Paper Box,1,650,0.1,567.51,149.7,Net Banking,Consumer
+ORD-11182,2025-03-02,CUST-1045,Customer 214,Female,20,Mysuru,Karnataka,Furniture,Tables,Study Table,1,7500,0.1,7225.17,2692.81,UPI,Corporate
+ORD-11183,2025-04-04,CUST-1180,Customer 194,Female,31,Thiruvananthapuram,Kerala,Electronics,Laptops,Business Laptop,4,58000,0.05,217182.21,48446.61,UPI,Consumer
+ORD-11184,2025-02-19,CUST-1094,Customer 145,Male,28,Kochi,Kerala,Electronics,Laptops,Business Laptop,3,58000,0.0,168804.95,46417.13,UPI,Consumer
+ORD-11185,2025-03-14,CUST-1235,Customer 100,Male,29,,Gujarat,Electronics,Mobiles,Smartphone Z,4,18000,0.0,73697.94,22174.42,Cash,Small Business
+ORD-11186,2025-08-27,CUST-1200,Customer 109,Male,35,Surat,Gujarat,Appliances,Kitchen,Mixer Grinder,7,4200,0.1,28049.06,10186.94,UPI,Consumer
+ORD-11187,2025-05-27,CUST-1205,Customer 243,Female,29,Thiruvananthapuram,Kerala,Electronics,Mobiles,Smartphone Y,6,22000,0.2,112849.83,36470.39,Net Banking,Corporate
+ORD-11188,2025-01-04,CUST-1062,Customer 57,Female,34,Mysuru,Karnataka,Furniture,Chairs,Office Chair,6,8500,0.0,52750.95,11684.13,Cash,Small Business
+ORD-11189,2025-04-15,CUST-1138,Customer 116,Female,30,Bengaluru,Karnataka,Electronics,Accessories,USB Hub,7,1800,0.0,11640.94,3303.53,UPI,Small Business
+ORD-11190,2025-08-09,CUST-1111,Customer 246,Male,23,Mumbai,Maharashtra,Electronics,Accessories,Keyboard,7,3200,0.2,17431.04,6446.59,Credit Card,Corporate
+ORD-11191,2025-03-08,CUST-1140,Customer 268,Male,55,Coimbatore,Tamil Nadu,Electronics,Mobiles,Smartphone Y,5,22000,0.05,107971.55,38280.03,Debit Card,Corporate
+ORD-11192,2025-03-26,CUST-1159,Customer 181,Male,27,Nagpur,Maharashtra,Office Supplies,Stationery,Notebook Pack,4,450,0.1,1634.49,495.33,Debit Card,Consumer
+ORD-11193,2025-10-26,CUST-1239,Customer 253,Male,31,Mumbai,Maharashtra,Appliances,Kitchen,Electric Kettle,4,2200,0.0,8874.15,2401.97,Debit Card,Consumer
+ORD-11194,2025-05-04,CUST-1098,Customer 251,Male,39,Hyderabad,Telangana,Furniture,Chairs,Ergonomic Chair,7,12500,0.1,74623.93,20734.6,Credit Card,Consumer
+ORD-11195,2025-06-11,CUST-1166,Customer 65,Male,26,Mysuru,Karnataka,Appliances,Home,Vacuum Cleaner,6,8500,0.1,44723.62,16523.77,UPI,Small Business
+ORD-11196,2025-10-26,CUST-1046,Customer 188,Female,24,Surat,Gujarat,Electronics,Accessories,Wireless Mouse,7,1200,0.05,8133.79,2225.79,Debit Card,Consumer
+ORD-11197,2025-11-02,CUST-1031,Customer 300,Female,21,Delhi,Delhi,Electronics,Laptops,Laptop Air,1,52000,0.15,40759.52,14726.1,Cash,Corporate
+ORD-11198,2025-03-02,CUST-1163,Customer 74,Female,36,Hyderabad,Telangana,Electronics,Accessories,Wireless Mouse,1,1200,0.15,964.71,253.17,Debit Card,Corporate
+ORD-11199,2025-05-10,CUST-1168,Customer 114,Male,25,Bengaluru,Karnataka,Appliances,Kitchen,Electric Kettle,1,2200,0.15,1917.04,657.53,Debit Card,Consumer
+ORD-11200,2025-01-14,CUST-1192,Customer 164,Male,27,Hyderabad,Telangana,Furniture,Chairs,Ergonomic Chair,4,12500,0.0,49600.0,16057.97,UPI,Consumer
+ORD-10823,2025-05-05,CUST-1228,Customer 290,Male,28,Hyderabad,Telangana,Electronics,Accessories,USB Hub,7,1800,0.05,12822.28,4135.47,Cash,Corporate
+ORD-10449,2025-05-04,CUST-1022,Customer 256,Female,44,Thiruvananthapuram,Kerala,Furniture,Chairs,Visitor Chair,7,4500,0.1,26244.16,8985.29,,Small Business
+ORD-10807,2025-05-02,CUST-1019,Customer 79,Male,28,Tiruppur,Tamil Nadu,Electronics,Laptops,Laptop Air,5,52000,0.1,235673.43,34434.0,Credit Card,Consumer
+ORD-10416,2025-11-05,CUST-1141,Customer 208,Male,35,Thiruvananthapuram,Kerala,Electronics,Laptops,Laptop Pro,3,65000,0.15,167107.75,29630.92,Credit Card,Consumer
+ORD-10291,2025-02-25,CUST-1111,Customer 122,Male,40,Tiruppur,Tamil Nadu,Appliances,Kitchen,Air Fryer,7,6500,0.1,38829.12,8743.68,Credit Card,Small Business
+ORD-10620,2025-10-25,CUST-1259,Customer 244,Female,31,Delhi,Delhi,Furniture,Chairs,Ergonomic Chair,2,12500,0.2,21135.17,4724.55,Net Banking,Corporate
+ORD-11118,2025-11-24,CUST-1071,Customer 289,Female,47,Kolkata,West Bengal,Office Supplies,Paper,Premium Paper,1,850,0.0,893.57,149.14,Credit Card,Consumer
+ORD-10344,2025-08-02,CUST-1290,Customer 279,Female,41,Nagpur,Maharashtra,Electronics,Mobiles,Smartphone Z,5,18000,0.1,74707.94,14107.43,Credit Card,Consumer
+ORD-10361,2025-02-04,CUST-1061,Customer 81,Female,38,Delhi,Delhi,Furniture,Tables,Office Desk,3,14500,0.0,46742.74,15914.95,Net Banking,Consumer
+ORD-11148,2025-04-13,CUST-1023,Customer 285,Male,32,Kolkata,West Bengal,Appliances,Kitchen,Air Fryer,3,6500,0.0,21043.74,2963.09,Cash,Small Business
+ORD-10853,2025-04-25,CUST-1083,Customer 201,Male,39,Mysuru,Karnataka,Office Supplies,Stationery,Marker Set,6,550,0.0,3215.56,1073.32,Net Banking,Corporate
+ORD-10270,2025-11-10,CUST-1274,Customer 51,Female,36,Pune,Maharashtra,Office Supplies,Stationery,Premium Pens,6,300,0.05,1836.67,506.98,Credit Card,Consumer
+ORD-10884,2025-10-26,CUST-1238,Customer 64,Female,28,Hyderabad,Telangana,Electronics,Laptops,Laptop Pro,4,65000,0.1,233757.08,36392.6,Cash,Consumer
+ORD-10701,2025-10-03,CUST-1182,Customer 4,Male,31,Kolkata,West Bengal,Electronics,Mobiles,Smartphone X,4,28000,0.05,101268.96,23552.36,Net Banking,Small Business
+ORD-10575,2025-04-08,CUST-1115,Customer 290,Female,41,Hyderabad,Telangana,Electronics,Laptops,Business Laptop,1,58000,0.05,53592.58,15007.69,Debit Card,Consumer
